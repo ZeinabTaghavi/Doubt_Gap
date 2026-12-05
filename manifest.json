@@ -14,15 +14,33 @@
    ]
   },
   "S1": {
-   "status": "running",
+   "status": "done",
    "start": "2026-12-05T16:07+01:00",
-   "end": null,
+   "end": "2026-12-05T18:21+01:00",
    "outputs": [
     "cases_for_human_check.md",
     "data/dev_L0.json",
     "data/dev_L1.json",
     "data/main_L1.json",
     "data/premise_L1.json"
+   ]
+  },
+  "S2": {
+   "status": "done",
+   "start": "2026-12-05T18:21+01:00",
+   "end": "2026-12-05T18:21+01:00",
+   "outputs": [
+    "data/premise_L1.json",
+    "data/premise_L2.json"
+   ]
+  },
+  "S3": {
+   "status": "done",
+   "start": "2026-12-05T18:21+01:00",
+   "end": "2026-12-05T18:21+01:00",
+   "outputs": [
+    "PREREG.md",
+    "data/main_L2.json"
    ]
   }
  }
