@@ -1,19 +1,33 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sat 5 Dec 2026, 21:25 CET — hour 5.9 of about 72
-ROUND: 1 — main run (S4): user-turn and handoff boundaries, 300 cases per model, all arms + dose.
-HEALTH: YELLOW — recovered from the disk failure; main re-run on track, ~2 h behind the first attempt.
-FOUND SO FAR: gpt-oss (main re-run, 270–300 cases): elicited doubt gap −0.11 [−0.13, −0.09] (2% of cases ≥0.15); the visible note alone reads +0.09 [+0.08, +0.11] more confident than the private belief (32% ≥0.15). At the user-turn boundary revision on E″ is 89–92% in every arm, equal to a fresh agent (92%); carry − placebo +1 point [−4, +5]. Replicates the lost first run.
+STATUS NOW — Sat 5 Dec 2026, 23:10 CET — hour 7.6 of about 72
+ROUND: 1 — main run (S4): gpt-oss core done; Qwen core running on two replicas.
+HEALTH: YELLOW — recovered from the disk failure; ~2 h behind the first attempt, still well inside the plan.
+FOUND SO FAR: P1 fails in both models (elicited gap: gpt-oss −0.11, Qwen −0.01; ≥0.15 in 2% / 14% of cases). But the carried confidence is causally potent: at the handoff, stating H at 55% vs 90% changes gpt-oss revision on E″ by 17 points [13, 22] (P3 holds). Carry-forward at the true belief adds little because the native record does no harm: agents revise at the fresh-agent rate (~92%).
 REVIEWER SAID (last round): —
 WHAT I CHANGE NOW: —
-RUNNING: Qwen main (beliefs) on GPU 2,3; gpt-oss main (handoff) on GPU 4 and 5 (two replicas)
-NEXT: gpt-oss core ~23:10, then a second Qwen replica on GPU 4,5; Qwen core ~04:00 CET; then review round 1
+RUNNING: Qwen main chain (turn 2) on GPU 2,3 + GPU 4,5
+NEXT: Qwen core ~05:00 CET; then review round 1; then gpt-oss extensions
 DEVIATIONS SO FAR: 9; newest: second gpt-oss replica on GPU 5
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+**23:10 — gpt-oss core complete (B2 handoff, dose). Confirmatory/secondary as pre-registered.**
+| gpt-oss | B1 user-turn | B2 handoff |
+|---|---|---|
+| E″ revise: fresh / drop / placebo / carry / keep / raw | 93 / 92 / 89 / 90 / 91 / — % | 93 / 92 / 91 / 94 / 92 / 93 % |
+| carry − placebo, E″ revise | +1 [−4, +5] | +4 [0, +7] |
+| E0 switch: fresh / drop / placebo / carry / keep / raw | 9 / 10 / 9 / 9 / 1 / — % | 9 / 21 / 19 / 14 / 1 / 8 % |
+| dose: revise at stated 55 / 75 / 90% | 92 / 90 / 87% | 97 / 88 / 80% |
+| dose55 − dose90 | +6 [+1, +10] | +17 [+13, +22] |
+- P3 holds at both boundaries (GLMM slope on stated P(H): B1 −1.29 [−1.60, −0.98]; B2 −4.40 [−4.69, −4.12]).
+- H-B2 (gpt-oss): G2 fails narrowly (+4, interval touches 0); G3 fails (92%); G4 holds. H-STAB fails narrowly (carry − placebo −5 [−11, +1]); without the raw evidence the orchestrator switches on neutral evidence more than a fresh agent (21% vs 9%); full reasoning notes (keep) remove it (1%).
+- Sanity: carry and dose_true are the same line on different seeds: 90% vs 91%.
+- Qwen P1 (main, 278 cases): gap −0.01 [−0.03, +0.01], 14% ≥0.15; record gap +0.01 [−0.01, +0.04]. Qwen is privately overconfident (P(H) 73% vs exact 64%), so its visible turn adds little. G1 fails in both models.
+
 
 **21:25 — gpt-oss B1 (main re-run, confirmatory).**
 | gpt-oss B1 | E″ revise | E0 switch |
