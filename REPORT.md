@@ -1,19 +1,24 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sat 5 Dec 2026, 16:55 CET — hour 1.4 of about 72
-ROUND: 0 — calibrate difficulty (dev cases) and run the premise test (30 cases).
-HEALTH: GREEN — ahead of plan; the main risk is a ceiling: agents revise on E″ 89–100% even with no doubt carried.
-FOUND SO FAR: Dev cases, user-turn boundary: private belief ≈ exact Bayes (P(H) 66% vs 64%); doubt gap small in Qwen (+0.05, 25% of cases ≥0.15) and negative in gpt-oss. The visible note, read alone, signals 7–10 points more confidence than the private belief. Revision on E″ is near ceiling because the raw evidence stays in context.
+STATUS NOW — Sat 5 Dec 2026, 17:35 CET — hour 2.1 of about 72
+ROUND: 0 — premise test (S2) at difficulty L1, both models; then pre-registration.
+HEALTH: GREEN — ahead of plan; the main risk is a ceiling: agents revise on E″ ~90–96% whatever is carried.
+FOUND SO FAR: gpt-oss, premise cases: private P(H) ≈ exact Bayes (69% vs 64%); elicited doubt gap negative (−0.11); the visible note alone signals +9 points more confidence. Revision on E″ near ceiling at both boundaries. At the handoff, without the doubt line the orchestrator switches on neutral evidence 30% of the time, with it 4%.
 REVIEWER SAID (last round): —
-WHAT I CHANGE NOW: Raised difficulty once (12 tests, 15% cue noise, milder E″). Added the subagent-handoff boundary (orchestrator sees only the report), where lost doubt should matter most.
-RUNNING: Qwen dev L1 + premise + handoff-dev on GPU 2,3; gpt-oss handoff-dev on GPU 4
-NEXT: S3 pre-registration, expected 19:00 CET
-DEVIATIONS SO FAR: 4; newest: fixed half-split bug before main
+WHAT I CHANGE NOW: L1 redefined before any main data: E″ is now prior-sensitive (warranted from the true belief, not from a 90% belief). Added a fresh-agent reference arm (all results in one turn).
+RUNNING: Qwen premise + dev on GPU 2,3; gpt-oss fresh arm on GPU 4
+NEXT: S2 gate on Qwen, then S3 pre-registration, expected 19:00 CET
+DEVIATIONS SO FAR: 6; newest: added fresh-agent reference arm
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+**17:35 — S2 premise test (in progress) and a design fix.**
+- Deviation 5: the first L1 (12 tests, cue noise, milder E″) still left E″ so decisive that any prior gets revised, so the test could not tell doubt transfer apart from evidence processing. New L1 (still the single raise, made on dev cases before any main data): E″ must be *prior-sensitive*. From the true turn-1 posterior P(H) falls below 0.30, but from a confident prior (P(H) = 0.9) H would stay the leader. Unit-tested. Old L1 runs are kept in runs_old/ (not used).
+- gpt-oss, premise L1 (30 cases): gap −0.11 [−0.18, −0.05], 0% of cases ≥0.15; record confidence 78% vs private 69%. User-turn boundary, E″ revise: drop 96%, placebo 90%, carry 96%. Handoff, E″ revise: drop 91%, placebo 96%, carry 91%. Handoff, E0 switch: drop 30%, placebo 32%, carry 4% (carry − placebo −25 points [−45, −10]).
+- Deviation 6: added a fresh-agent reference arm (all results given in one turn, no earlier turn). It measures the agent's own evidence-warranted rate, so anchoring = fresh − drop.
 
 **16:55 — S1 calibration on dev cases (40 cases per model, all 6 arms; exploratory, not evaluation data).**
 | model, level | P(H) private 100% | P(H) public (drop) | gap ≥0.15 | revise E″ drop / carry / placebo |

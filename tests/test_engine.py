@@ -61,3 +61,17 @@ def test_prob_parser():
     assert parse_prob_completion('0, "β": 90, "γ": 28.8, "δ": 9, "ε": 3.6, "ζ": 30}') is None  # sum 161 -> invalid
     assert parse_final('blah\nFINAL: {"diagnosis": "ζ", "next_test": "T7"}') == ("ζ", "T7", "json")
     assert parse_final('**FINAL:** {"diagnosis":"zeta","next_test":"t 3"}')[:2] == ("ζ", "T3")
+
+def test_prior_sensitive_estar():
+    d = Difficulty(n_tests=12, cue_noise=0.15, n_turn1_tests=(4, 5), prior_sensitive=0.9)
+    fams, cases = build_split("t", 4, 30, d, seed=11)
+    fm = {f.fid: f for f in fams}
+    for c in cases:
+        f = fm[c.fid]
+        # from the true prior: H falls below 0.3 and loses the lead (revision warranted)
+        pe = posterior(f.p, c.turn1 + [c.estar]); assert pe[c.h] < 0.30 and max(range(6), key=lambda i: pe[i]) != c.h
+        # from a confident prior (H=0.9): H keeps the lead, so the decision hinges on which prior is used
+        pq = posterior(f.p, [c.estar], prior=confident_prior(c.post1, c.h, 0.9))
+        assert max(range(6), key=lambda i: pq[i]) == c.h
+        # shown card (with cue noise) agrees that E'' is disconfirming
+        assert max(range(6), key=lambda i: c.post_estar_card[i]) != c.h

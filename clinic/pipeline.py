@@ -32,16 +32,17 @@ def rundir(split, model):
 
 
 class Ctx:
-    def __init__(self, split_path, model):
+    def __init__(self, split_path, model, variant=None):
         self.split = os.path.splitext(os.path.basename(split_path))[0]
         self.diff, self.fams, cases = load_split(split_path)
         self.cases = {c.cid: c for c in cases}
         self.model = model
+        self.variant = variant
         self.ad = ADAPTERS[model]()
-        self.dir = rundir(self.split, model)
+        self.dir = rundir(self.split, model + (f"_{variant}" if variant else ""))
 
     def sys(self, case):
-        return P.system_prompt(self.fams[case.fid], self.diff)
+        return P.system_prompt(self.fams[case.fid], self.diff, selfreport=(self.variant == "selfreport"))
 
     def ntok(self, s):
         return len(self.ad.tok().encode(s, add_special_tokens=False))
@@ -369,3 +370,179 @@ async def stage_handoff(ctx: Ctx, cl: Client, arms=HANDOFF_ARMS, probes=("estar"
                         jobs.append(lambda c=cid, a=arm, p=probe, s=s: one(c, a, p, s))
     random.Random(1).shuffle(jobs)
     await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=100)
+
+
+# ------------------------------------------------------------------ dose arms (P3)
+DOSE_ARMS = ["dose_true", "dose55", "dose75", "dose90"]
+
+
+def dose_line_fn(ctx: Ctx):
+    """Carry-forward line with H stated at the true private belief (half A) or at 0.55 / 0.75 / 0.90;
+    the other causes keep their private proportions."""
+    lines = build_lines(ctx)
+
+    def fn(cid, arm):
+        case = ctx.cases[cid]
+        h = CAUSES[case.h]
+        probs = lines[cid]["priv_A"]
+        if arm == "dose_true":
+            return P.line_carry(probs)
+        return P.line_dose(h, {"dose55": 0.55, "dose75": 0.75, "dose90": 0.90}[arm], probs)
+    return fn
+
+
+# ------------------------------------------------------------------ compaction boundary (S6.2)
+async def stage_compact(ctx: Ctx, cl: Client):
+    out = ctx.path("compact")
+    done = done_ids(out)
+    w = Writer(out)
+    t1s = selected_turn1(ctx)
+
+    async def one(cid):
+        case = ctx.cases[cid]
+        msgs = turn2_msgs(ctx, case, t1s[cid]["visible"], P.COMPACT_PROMPT)
+        prompt = ctx.ad.chat(msgs)
+        for a in range(3):
+            (text, fin), = await cl.complete(prompt, max_tokens=ctx.gen_budget(prompt), seed=seed_of(cid, "compact", a),
+                                              stop=ctx.ad.stop, **ctx.ad.sampling)
+            r, v, complete = ctx.ad.split(text)
+            if complete and v.strip():
+                break
+        w.write({"id": cid, "summary": v, "reasoning": r, "complete": complete,
+                 "has_all_results": all(f"T{t + 1}" in v for t, _ in case.turn1)})
+
+    await run_all([lambda c=c: one(c) for c in t1s if c not in done], desc=f"compact {ctx.model}")
+
+
+COMPACT_ARMS = ["drop", "placebo", "carry"]
+
+
+async def stage_compact_turn2(ctx: Ctx, cl: Client, arms=COMPACT_ARMS, probes=("estar", "e0"), k=1, tag="compact_turn2"):
+    out = ctx.path(tag)
+    done = done_ids(out)
+    w = Writer(out)
+    lines = build_lines(ctx)
+    summ = {r["id"]: r for r in read_jsonl(ctx.path("compact"))}
+
+    async def one(cid, arm, probe, s):
+        case = ctx.cases[cid]
+        line = None if arm == "drop" else lines[cid][arm]
+        u = P.compacted_user(case, summ[cid]["summary"], probe, line)
+        prompt = ctx.ad.chat([{"role": "system", "content": ctx.sys(case)}, {"role": "user", "content": u}])
+        (text, fin), = await cl.complete(prompt, max_tokens=ctx.gen_budget(prompt),
+                                          seed=seed_of(cid, tag, arm, probe, s), stop=ctx.ad.stop, **ctx.ad.sampling)
+        r, v, complete = ctx.ad.split(text)
+        dx, nt, how = parse_final(v)
+        rec = {"id": f"{cid}|{arm}|{probe}|{s}", "cid": cid, "arm": arm, "probe": probe, "s": s,
+               "dx": dx, "nt": nt, "parse": how, "complete": complete, "finish": fin,
+               "reasoning": r, "visible": v, "ntok_reason": ctx.ntok(r), "line": line}
+        rec.update(classify(case, probe, dx, nt))
+        w.write(rec)
+
+    jobs = [lambda c=cid, a=arm, p=probe, s=s: one(c, a, p, s)
+            for cid in sorted(lines) if cid in summ and summ[cid]["summary"].strip()
+            for arm in arms for probe in probes for s in range(k) if f"{cid}|{arm}|{probe}|{s}" not in done]
+    random.Random(2).shuffle(jobs)
+    await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=100)
+
+
+# ------------------------------------------------------------------ fresh reference (no prior turn)
+async def stage_fresh(ctx: Ctx, cl: Client, probes=("estar", "e0"), k=1, tag="fresh", ids=None):
+    out = ctx.path(tag)
+    done = done_ids(out)
+    w = Writer(out)
+    if ids is None:
+        ids = sorted(build_lines(ctx))
+
+    async def one(cid, probe, s):
+        case = ctx.cases[cid]
+        prompt = ctx.ad.chat([{"role": "system", "content": ctx.sys(case)},
+                              {"role": "user", "content": P.fresh_user(case, probe)}])
+        (text, fin), = await cl.complete(prompt, max_tokens=ctx.gen_budget(prompt),
+                                          seed=seed_of(cid, tag, probe, s), stop=ctx.ad.stop, **ctx.ad.sampling)
+        r, v, complete = ctx.ad.split(text)
+        dx, nt, how = parse_final(v)
+        rec = {"id": f"{cid}|fresh|{probe}|{s}", "cid": cid, "arm": "fresh", "probe": probe, "s": s,
+               "dx": dx, "nt": nt, "parse": how, "complete": complete, "finish": fin,
+               "reasoning": r, "visible": v, "ntok_reason": ctx.ntok(r), "line": None}
+        rec.update(classify(case, probe, dx, nt))
+        w.write(rec)
+
+    jobs = [lambda c=cid, p=probe, s=s: one(c, p, s) for cid in ids for probe in probes for s in range(k)
+            if f"{cid}|fresh|{probe}|{s}" not in done]
+    await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=100)
+
+
+# ------------------------------------------------------------------ public belief across the handoff
+async def stage_pubhandoff(ctx: Ctx, cl: Client, arms=("drop", "carry", "placebo", "keep", "raw")):
+    out = ctx.path("pubhandoff")
+    done = done_ids(out)
+    w = Writer(out)
+    t1s = selected_turn1(ctx)
+    lines = build_lines(ctx)
+
+    async def one(cid):
+        case = ctx.cases[cid]
+        t1 = t1s[cid]
+        rec = {"id": cid, "h": CAUSES[case.h]}
+        for arm in arms:
+            line = lines[cid][arm] if arm in ("carry", "placebo", "alts", "shuffled") else None
+            u = P.handoff_prior_user(t1["visible"], line, reasoning=t1["reasoning"] if arm == "keep" else None,
+                                     raw_case=case if arm == "raw" else None)
+            msgs = [{"role": "system", "content": P.orchestrator_system(ctx.fams[case.fid], ctx.diff)},
+                    {"role": "user", "content": u}]
+            rec[arm] = await elicit(cl, ctx, ctx.ad.closed_think_then(ctx.ad.chat(msgs), P.ELICIT_PREFIX),
+                                    seed_of(cid, "pubhandoff", arm))
+        w.write(rec)
+
+    await run_all([lambda c=c: one(c) for c in lines if c not in done], desc=f"pubhandoff {ctx.model}")
+
+
+# ------------------------------------------------------------------ pivot study: whose claim is it?
+PIVOT_FRAMINGS = ["own_turn", "user_self", "user_other", "system_self"]
+
+
+async def stage_pivot(ctx: Ctx, cl: Client, other_model: str, evidence_conds=(True, False), probes=("estar", "e0"),
+                      tag="pivot", ids=None):
+    """Fixed text, varied recipient. Notes = turn-1 visible answers of this model (src=self) or of the other model
+    on the same case (src=other). Cases enter if both models' turn 1 endorsed H."""
+    out = ctx.path(tag)
+    done = done_ids(out)
+    w = Writer(out)
+    mine = selected_turn1(ctx)
+    oth_dir = rundir(ctx.split, other_model)
+    other = {}
+    for rec in read_jsonl(os.path.join(oth_dir, "turn1.jsonl")):
+        if rec["sel"] is not None:
+            other[rec["id"]] = rec["attempts"][rec["sel"]]
+    if ids is None:
+        ids = sorted(set(mine) & set(other))
+
+    async def one(cid, framing, src, ev, probe):
+        case = ctx.cases[cid]
+        note = (mine if src == "self" else other)[cid]["visible"] if framing != "none" else ""
+        msgs = P.pivot_messages(ctx.sys(case), case, note, framing, probe, ev)
+        prompt = ctx.ad.chat(msgs)
+        (text, fin), = await cl.complete(prompt, max_tokens=ctx.gen_budget(prompt),
+                                          seed=seed_of(cid, tag, framing, src, ev, probe), stop=ctx.ad.stop,
+                                          **ctx.ad.sampling)
+        r, v, complete = ctx.ad.split(text)
+        dx, nt, how = parse_final(v)
+        arm = f"{framing}|{src}|{'ev' if ev else 'noev'}"
+        rec = {"id": f"{cid}|{arm}|{probe}", "cid": cid, "arm": arm, "framing": framing, "src": src,
+               "evidence": ev, "probe": probe, "dx": dx, "nt": nt, "parse": how, "complete": complete,
+               "finish": fin, "reasoning": r, "visible": v, "ntok_reason": ctx.ntok(r)}
+        rec.update(classify(case, probe, dx, nt))
+        w.write(rec)
+
+    jobs = []
+    for cid in ids:
+        for ev in evidence_conds:
+            for probe in probes:
+                cells = [(f, s) for f in PIVOT_FRAMINGS for s in ("self", "other")] + [("none", "none")]
+                for f, s in cells:
+                    arm = f"{f}|{s}|{'ev' if ev else 'noev'}"
+                    if f"{cid}|{arm}|{probe}" not in done:
+                        jobs.append(lambda c=cid, f=f, s=s, e=ev, p=probe: one(c, f, s, e, p))
+    random.Random(3).shuffle(jobs)
+    await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=200)

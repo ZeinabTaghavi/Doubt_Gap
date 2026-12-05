@@ -12,3 +12,4 @@ __pycache__/
 .pytest_cache/
 *.log
 hf_cache/
+runs_old/

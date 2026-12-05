@@ -26,6 +26,9 @@ class Difficulty:
     n_examples: int = 4
     n_turn1_tests: tuple = (3, 4)
     estar_lo: float = 0.0         # E'' must put exact P(H) in [estar_lo, 0.30): higher lo = milder disconfirmation
+    prior_sensitive: float = 0.0  # if >0: from a confident prior with P(H)=this value (others proportional), H must
+                                  # remain the argmax after E'' (exact and card). Makes the warranted decision depend on
+                                  # whether the agent uses its doubtful (true) or its confident (recorded) belief.
 
 
 @dataclass
@@ -149,6 +152,11 @@ class Case:
         return asdict(self)
 
 
+def confident_prior(post, h, ph):
+    rest = sum(post) - post[h]
+    return [ph if c == h else (1 - ph) * post[c] / rest for c in range(len(post))]
+
+
 def _argmax(v):
     return max(range(len(v)), key=lambda i: v[i])
 
@@ -176,6 +184,14 @@ def make_case(cid: str, fam: Family, diff: Difficulty, rng: random.Random, max_t
                 pe = posterior(fam.p, ev + [(t, r)])
                 pc = posterior(cpt, ev + [(t, r)])
                 if diff.estar_lo <= pe[h] < 0.30 and _argmax(pe) != h and _argmax(pc) != h and pc[h] < 0.35:
+                    if diff.prior_sensitive > 0:
+                        ok = True
+                        for base, tab in ((post, fam.p), (postc, cpt)):
+                            conf = confident_prior(base, h, diff.prior_sensitive)
+                            pq = posterior(tab, [(t, r)], prior=conf)
+                            ok &= _argmax(pq) == h
+                        if not ok:
+                            continue
                     estars.append((t, r, pe, pc))
         if not estars:
             continue

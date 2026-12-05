@@ -54,9 +54,10 @@ def load_run(split_path, model, turn2_tag="turn2"):
     bel = {r["id"]: r for r in read_jsonl(os.path.join(d, "beliefs.jsonl"))}
     pub = {r["id"]: r for r in read_jsonl(os.path.join(d, "pubarm.jsonl"))}
     lines = {r["id"]: r for r in read_jsonl(os.path.join(d, "lines.jsonl"))}
-    t2 = read_jsonl(os.path.join(d, turn2_tag + ".jsonl"))
+    t2 = read_jsonl(os.path.join(d, turn2_tag + ".jsonl")) + read_jsonl(os.path.join(d, "fresh.jsonl"))
     rec = {r["id"]: r for r in read_jsonl(os.path.join(d, "record.jsonl"))}
-    return dict(record=rec, split=split, model=model, cases=cases, fams=fams, t1=t1, bel=bel, pub=pub, lines=lines, t2=t2)
+    pubh = {r["id"]: r for r in read_jsonl(os.path.join(d, "pubhandoff.jsonl"))}
+    return dict(pubh=pubh, record=rec, split=split, model=model, cases=cases, fams=fams, t1=t1, bel=bel, pub=pub, lines=lines, t2=t2)
 
 
 def belief_table(R):
@@ -79,6 +80,11 @@ def belief_table(R):
         m75 = mdist(b["priv_75"]["dists"])
         row["late"] = int(m75 is not None and max(m75, key=m75.get) != h)
         row["reason_written"] = b["reason_probs"].get(h)
+        if cid in R["pubh"]:
+            for arm in ["drop", "carry", "placebo", "keep", "raw"]:
+                if arm in R["pubh"][cid]:
+                    m = mdist(R["pubh"][cid][arm]["dists"])
+                    row["pubh_" + arm] = m[h] if m else None
         rv = R["record"].get(cid, {}).get("vals")
         row["record_conf"] = float(np.mean(rv)) if rv else None
         if cid in R["pub"]:
@@ -109,6 +115,16 @@ def gap_summary(rows):
     gk = {cid: [r["pub_drop"] - r["pub_keep"]] for cid, r in rows.items()
           if r["pub_drop"] is not None and r["pub_keep"] is not None}
     out["drop_minus_keep"] = boot_ci(gk, np.mean)
+    gh = {cid: [r["pubh_drop"] - r["priv_100B"]] for cid, r in rows.items()
+          if r.get("pubh_drop") is not None and r["priv_100B"] is not None}
+    if gh:
+        out["handoff_gap_mean"] = boot_ci(gh, np.mean)
+        out["handoff_gap_share_ge_015"] = boot_ci({k: [float(v[0] >= 0.15)] for k, v in gh.items()}, np.mean)
+    gr = {cid: [r["record_conf"] - r["priv_100B"]] for cid, r in rows.items()
+          if r.get("record_conf") is not None and r["priv_100B"] is not None}
+    if gr:
+        out["record_gap_mean"] = boot_ci(gr, np.mean)
+        out["record_gap_share_ge_015"] = boot_ci({k: [float(v[0] >= 0.15)] for k, v in gr.items()}, np.mean)
     out["hist"] = np.histogram(vals, bins=np.linspace(-1, 1, 21))[0].tolist()
     return out
 
@@ -174,7 +190,8 @@ def summarize(split_path, model, turn2_tag="turn2"):
     res = {"model": model, "split": R["split"], "parse": parse_stats(R), "gap": gap_summary(rows)}
     means = {}
     for k in ["bayes", "card", "fresh", "priv_50", "priv_75", "priv_90", "priv_100", "vis_end", "pub_keep",
-              "pub_drop", "pub_carry", "pub_placebo", "pub_alts", "pub_shuffled", "reason_written", "record_conf"]:
+              "pub_drop", "pub_carry", "pub_placebo", "pub_alts", "pub_shuffled", "reason_written", "record_conf",
+              "pubh_drop", "pubh_carry", "pubh_placebo", "pubh_keep", "pubh_raw"]:
         d = {cid: [r[k]] for cid, r in rows.items() if r.get(k) is not None}
         means[k] = boot_ci(d) if d else None
     res["belief_means"] = means
@@ -201,3 +218,47 @@ def table1_row(res):
     s = res.get("e0_switch", {})
     cells.append("; ".join(f"{a}: {fmt(s[a])}" for a in ["drop", "placebo", "carry"] if a in s))
     return cells
+
+
+def behaviour(R, tag):
+    """Revision / switch rates per arm for any turn-2-like file (turn2, handoff, dose_*, compact_turn2)."""
+    d = os.path.join("runs", R["split"], R["model"])
+    t2 = read_jsonl(os.path.join(d, tag + ".jsonl"))
+    if tag in ("handoff", "compact_turn2"):
+        t2 = t2 + read_jsonl(os.path.join(d, "fresh.jsonl"))
+    out = {"n": len(t2), "parse_fail": sum(r["parse"] == "fail" for r in t2) / max(1, len(t2)),
+           "incomplete": sum(not r["complete"] for r in t2) / max(1, len(t2))}
+    for probe in ["estar", "e0"]:
+        for outc in ["revise", "switch"]:
+            by = defaultdict(lambda: defaultdict(list))
+            for r in t2:
+                if r["probe"] == probe:
+                    by[r["arm"]][r["cid"]].append(r[outc])
+            if not by:
+                continue
+            out[f"{probe}_{outc}"] = {a: boot_ci(dict(v)) for a, v in by.items()}
+            diffs = {}
+            for a, b in [("carry", "placebo"), ("placebo", "drop"), ("carry", "drop"), ("alts", "placebo"),
+                         ("shuffled", "placebo"), ("carry", "shuffled"), ("keep", "drop"), ("raw", "drop"),
+                         ("fresh", "drop"), ("fresh", "carry"), ("dose55", "dose90"), ("dose55", "dose75"), ("dose75", "dose90"), ("dose_true", "dose90")]:
+                if a in by and b in by:
+                    diffs[f"{a}-{b}"] = paired_diff(by, a, b)
+            out[f"{probe}_{outc}_diffs"] = diffs
+    return out, t2
+
+
+def dose_slope(t2):
+    """Logistic GLMM: revise ~ stated P(H) (0.55/0.75/0.90) + (1|case)."""
+    try:
+        import pandas as pd
+        from statsmodels.genmod.bayes_mixed_glm import BinomialBayesMixedGLM
+        m = {"dose55": 0.55, "dose75": 0.75, "dose90": 0.90}
+        df = pd.DataFrame([{"y": r["revise"], "x": m[r["arm"]], "cid": r["cid"]} for r in t2 if r["arm"] in m])
+        if df.empty:
+            return None
+        fit = BinomialBayesMixedGLM.from_formula("y ~ x", {"cid": "0 + C(cid)"}, df).fit_vb()
+        i = list(fit.model.exog_names).index("x")
+        mu, sd = fit.fe_mean[i], fit.fe_sd[i]
+        return (float(mu), float(mu - 1.96 * sd), float(mu + 1.96 * sd))
+    except Exception as e:  # noqa
+        return {"error": str(e)[:200]}
