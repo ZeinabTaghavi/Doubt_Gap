@@ -1,19 +1,26 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sat 5 Dec 2026, 18:25 CET — hour 2.9 of about 72
-ROUND: 1 — main run (S4): user-turn and handoff boundaries, 300 cases per model, all arms + dose.
-HEALTH: GREEN — ahead of plan; pre-registration committed before any main data.
-FOUND SO FAR: Premise cases: private belief ≈ exact Bayes; elicited doubt gap small (Qwen +0.03, 23% of cases ≥0.15) or negative (gpt-oss −0.14); the visible note alone reads 7–9 points more confident than the private belief. Revision on E″ ~90–97% in all arms (near ceiling).
+STATUS NOW — Sat 5 Dec 2026, 20:05 CET — hour 4.5 of about 72
+ROUND: 1 — main run (S4), restarted after a disk failure: user-turn and handoff boundaries, 300 cases per model.
+HEALTH: YELLOW — the disk holding the repo (/mnt/data) failed at ~19:50; moved to /home/iataghav/Doubt_Gap and re-running main from scratch (~2 h lost).
+FOUND SO FAR: First main run (gpt-oss, files lost with the disk): elicited doubt gap −0.08 (3% of cases ≥0.15), but the visible note alone read +0.12 more confident than the private belief (38% ≥0.15); at the user-turn boundary revision on E″ equalled the fresh-agent rate (~90%) and carry-forward did not help. The re-run will confirm or replace these numbers.
 REVIEWER SAID (last round): —
-WHAT I CHANGE NOW: —
+WHAT I CHANGE NOW: Repo, env and runs now live on /home (healthy NVMe). Same pre-registered design, same cases.
 RUNNING: Qwen main chain on GPU 2,3; gpt-oss main chain on GPU 4
-NEXT: S4 core results ~01:00 CET (Qwen is the bottleneck); second Qwen replica on GPU 4,5 once gpt-oss is done
-DEVIATIONS SO FAR: 7; newest: S2 gate re-test at L2
+NEXT: gpt-oss core ~23:00, then a second Qwen replica on GPU 4,5; Qwen core ~05:00 CET
+DEVIATIONS SO FAR: 8; newest: disk failure, re-run main
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+**20:05 — Disk failure, recovery (deviation 8).**
+- ~19:50 the XFS filesystem /dev/sdb1 (/mnt/data/zeinab, i.e. ~/data/Doubt_Gap) began returning input/output errors. No root access, so no repair; I did not touch anything outside my files. The main-chain jobs died; the servers ran from the dead env.
+- Recovery: re-cloned from GitHub into /home/iataghav/Doubt_Gap (everything up to the pre-registration was pushed; the case splits are in git and match the PREREG hash), rebuilt the venv, rewrote 3 scripts written after the last push (figures, failure analysis, Figure 1), restarted both servers, re-launched main from scratch.
+- Lost: the first main run's outputs (gpt-oss: all of B1; Qwen: turn 1 and part of beliefs). Its gpt-oss B1 numbers, read before the failure (confirmatory data, now not reproducible from files): E″ revise fresh 89%, drop 91%, placebo 92%, carry 88%, keep 92%; carry − placebo −4 points [−8, 0]; E0 switch carry − placebo −3 points; gap −0.08 [−0.10, −0.06], 3% ≥0.15; record gap +0.12 [+0.10, +0.14], 38% ≥0.15. The re-run (same cases, same seeds; vLLM batching is not bit-exact) is the one that counts; both are reported.
+- If /mnt/data comes back, nothing there is needed any more.
+
 
 **18:25 — S3 pre-registration committed (dfac71d), S4 started.** PREREG.md fixes the hypotheses, the G1–G4 rules, the secondary tests (handoff, dose, record gap, and the new H-STAB) and the analyses, before any main data. Main split: data/main_L2.json (300 cases, sha256 in PREREG).
 

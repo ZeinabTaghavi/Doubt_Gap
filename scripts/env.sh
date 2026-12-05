@@ -4,5 +4,5 @@ export HF_HUB_CACHE="${HF_HUB_CACHE:-$HF_HOME/hub}"
 export TRANSFORMERS_CACHE="${TRANSFORMERS_CACHE:-$HF_HOME/transformers}"
 export HF_DATASETS_CACHE="${HF_DATASETS_CACHE:-$HF_HOME/datasets}"
 export CUDA_DEVICE_ORDER=PCI_BUS_ID
-DG_ROOT=/mnt/data/zeinab/Doubt_Gap
+DG_ROOT=/home/iataghav/Doubt_Gap
 source $DG_ROOT/envs/serve/bin/activate
