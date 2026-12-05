@@ -1,0 +1,23 @@
+{
+ "t0": "2026-12-05T15:32:00+01:00",
+ "stages": {
+  "S0": {
+   "status": "done",
+   "start": "2026-12-05T16:07+01:00",
+   "end": "2026-12-05T16:07+01:00",
+   "outputs": [
+    "logs/template_check.txt",
+    "results/template_check.txt",
+    "scripts/env.sh",
+    "scripts/serve_gptoss.sh",
+    "scripts/serve_qwen.sh"
+   ]
+  },
+  "S1": {
+   "status": "running",
+   "start": "2026-12-05T16:07+01:00",
+   "end": null,
+   "outputs": []
+  }
+ }
+}

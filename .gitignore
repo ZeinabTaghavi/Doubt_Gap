@@ -1,0 +1,14 @@
+envs/
+runs/
+outputs/
+logs/
+*.safetensors
+*.bin
+*.pt
+.env
+*.token
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+hf_cache/

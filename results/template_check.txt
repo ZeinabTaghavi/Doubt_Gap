@@ -1,0 +1,28 @@
+===== Qwen/Qwen3-32B
+<|im_start|>system
+SYS<|im_end|>
+<|im_start|>user
+U1<|im_end|>
+<|im_start|>assistant
+VISIBLE1<|im_end|>
+<|im_start|>user
+U2<|im_end|>
+<|im_start|>assistant
+
+REASONING PRESENT AFTER USER TURN: False
+inline-<think> variant, reasoning present: False
+reasoning kept when assistant turn is last (no new user turn): True
+===== openai/gpt-oss-20b
+<|start|>system<|message|>You are ChatGPT, a large language model trained by OpenAI.
+Knowledge cutoff: 2024-06
+Current date: 2026-12-05
+
+Reasoning: medium
+
+# Valid channels: analysis, commentary, final. Channel must be included for every message.<|end|><|start|>developer<|message|># Instructions
+
+SYS
+
+<|end|><|start|>user<|message|>U1<|end|><|start|>assistant<|channel|>final<|message|>VISIBLE1<|end|><|start|>user<|message|>U2<|end|><|start|>assistant
+REASONING PRESENT AFTER USER TURN: False
+reasoning kept when assistant turn is last (no new user turn): True
