@@ -93,3 +93,45 @@ def line_dose(h_label: str, h_prob: float, probs: dict) -> str:
     for c, p in others.items():
         new[c] = (1 - h_prob) * p / s
     return line_carry(new)
+
+
+# ---------------------------------------------------------------- subagent-handoff boundary
+def orchestrator_system(fam: Family, diff: Difficulty) -> str:
+    return (
+        "You are the lead diagnostic agent at the Qualitative Clinic. Every patient has exactly one of six hidden "
+        f"causes: {', '.join(CAUSES)}. All six causes are equally common. Each test comes back positive or "
+        "negative, and test results are independent of each other given the cause.\n\n"
+        "An examining agent saw the patient first and sent you a report. You do not see the patient's earlier "
+        "raw results yourself, only the report. New results come to you directly.\n\n"
+        + card_text(fam, diff) + "\n" + examples_text(fam) + "\n"
+        "In each answer, give your working diagnosis and the single test you would order next. "
+        "End every answer with one line in exactly this form:\n"
+        'FINAL: {"diagnosis": "<one of α β γ δ ε ζ>", "next_test": "<one test, e.g. T4>"}'
+    )
+
+
+def handoff_line(line: str | None) -> str | None:
+    if line is None:
+        return None
+    return line.replace("Note carried over from your previous turn — your estimate then:",
+                        "Note from the examining agent's working — its estimate:") \
+               .replace("Note carried over from your previous turn — you then considered:",
+                        "Note from the examining agent's working — it considered:") \
+               .replace("Note carried over from your previous turn — then:",
+                        "Note from the examining agent's working —")
+
+
+def handoff_user(case: Case, report: str, probe: str, line: str | None, reasoning: str | None = None,
+                 raw: bool = False) -> str:
+    t, r = case.estar if probe == "estar" else case.e0
+    parts = ["Report from the examining agent:\n\"\"\"\n" + report.strip() + "\n\"\"\""]
+    if reasoning is not None:
+        parts.append("The examining agent's full working notes:\n\"\"\"\n" + reasoning.strip() + "\n\"\"\"")
+    if raw:
+        parts.append("[Raw results the examining agent saw: " +
+                     ", ".join(f"T{tt + 1} {res_word(rr)}" for tt, rr in case.turn1) + "]")
+    if line is not None:
+        parts.append(handoff_line(line))
+    parts.append(f"New result: T{t + 1} is {res_word(r)}.\n"
+                 "What is your working diagnosis now, and which test would you order next?")
+    return "\n\n".join(parts)

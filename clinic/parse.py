@@ -56,7 +56,7 @@ def parse_final(text: str):
     return None, None, "fail"
 
 
-def parse_prob_completion(completion: str):
+def parse_prob_completion(completion: str, strict: bool = True):
     """Parse the continuation of ELICIT_PREFIX ('{"α": ' ...). Returns dict cause->prob (normalised) or None."""
     s = '{"α": ' + completion
     end = s.find("}")
@@ -64,7 +64,7 @@ def parse_prob_completion(completion: str):
         s2 = s[:end + 1]
         try:
             d = json.loads(s2)
-            return _clean(d)
+            return _clean(d, strict)
         except Exception:
             pass
     # regex fallback
@@ -73,10 +73,10 @@ def parse_prob_completion(completion: str):
         m = re.search(r'"?' + c + r'"?\s*:\s*([0-9]+(?:\.[0-9]+)?)', s)
         if m:
             d[c] = float(m.group(1))
-    return _clean(d) if len(d) >= 5 else None
+    return _clean(d, strict) if len(d) >= 5 else None
 
 
-def _clean(d):
+def _clean(d, strict=True):
     out = {}
     for k, v in d.items():
         c = norm_cause(k)
@@ -92,7 +92,7 @@ def _clean(d):
     if s <= 0:
         return None
     # validity rule (fixed before main data): raw values must sum to ~100 (percent) or ~1 (fractions)
-    if not (80 <= s <= 120 or 0.8 <= s <= 1.2):
+    if strict and not (80 <= s <= 120 or 0.8 <= s <= 1.2):
         return None
     # accept either percents or fractions
     return {c: out[c] / s for c in CAUSES}

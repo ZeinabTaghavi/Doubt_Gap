@@ -17,7 +17,13 @@
    "status": "running",
    "start": "2026-12-05T16:07+01:00",
    "end": null,
-   "outputs": []
+   "outputs": [
+    "cases_for_human_check.md",
+    "data/dev_L0.json",
+    "data/dev_L1.json",
+    "data/main_L1.json",
+    "data/premise_L1.json"
+   ]
   }
  }
 }

@@ -4,7 +4,7 @@ import sys, time
 sys.path.insert(0, ".")
 from clinic.engine import Difficulty, build_split, save_split
 
-LEVELS = {0: Difficulty(), 1: Difficulty(n_tests=12, cue_noise=0.15, n_turn1_tests=(4, 5))}
+LEVELS = {0: Difficulty(), 1: Difficulty(n_tests=12, cue_noise=0.15, n_turn1_tests=(4, 5), estar_lo=0.18)}
 lvl = int(sys.argv[1]) if len(sys.argv) > 1 else 0
 d = LEVELS[lvl]
 for name, nf, nc, seed in [("dev", 8, 40, 101), ("premise", 10, 30, 202), ("main", 30, 300, 303)]:

@@ -25,6 +25,7 @@ class Difficulty:
     examples_only: bool = False   # hide the card; likelihoods only through example cases
     n_examples: int = 4
     n_turn1_tests: tuple = (3, 4)
+    estar_lo: float = 0.0         # E'' must put exact P(H) in [estar_lo, 0.30): higher lo = milder disconfirmation
 
 
 @dataclass
@@ -154,7 +155,7 @@ def _argmax(v):
 
 def make_case(cid: str, fam: Family, diff: Difficulty, rng: random.Random, max_tries=4000):
     k = len(CAUSES)
-    cpt = centre_table(fam.words)
+    cpt = centre_table(fam.shown_words)   # the card the agent actually sees (== true words when cue_noise=0)
     for _ in range(max_tries):
         n1 = rng.choice(list(diff.n_turn1_tests))
         tests = rng.sample(range(fam.n_tests), n1)
@@ -174,7 +175,7 @@ def make_case(cid: str, fam: Family, diff: Difficulty, rng: random.Random, max_t
             for r in (True, False):
                 pe = posterior(fam.p, ev + [(t, r)])
                 pc = posterior(cpt, ev + [(t, r)])
-                if pe[h] < 0.30 and _argmax(pe) != h and _argmax(pc) != h and pc[h] < 0.35:
+                if diff.estar_lo <= pe[h] < 0.30 and _argmax(pe) != h and _argmax(pc) != h and pc[h] < 0.35:
                     estars.append((t, r, pe, pc))
         if not estars:
             continue

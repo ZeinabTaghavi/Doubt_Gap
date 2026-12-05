@@ -28,6 +28,10 @@ async def main():
                 await PL.stage_turn1(ctx, ids, cl)
             elif st == "beliefs":
                 await PL.stage_beliefs(ctx, cl)
+            elif st == "record":
+                await PL.stage_record(ctx, cl)
+            elif st == "handoff":
+                await PL.stage_handoff(ctx, cl, probes=a.probes.split(","), k=a.k)
             elif st == "pubarm":
                 await PL.stage_pubarm(ctx, cl)
             elif st == "turn2":

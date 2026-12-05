@@ -56,14 +56,24 @@ class Ctx:
 # ------------------------------------------------------------------ elicitation helper
 async def elicit(cl: Client, ctx: Ctx, prompt: str, seed: int, n=N_ELICIT):
     outs = await cl.complete(prompt, max_tokens=80, n=n, stop=["}"], seed=seed, **ctx.ad.sampling)
-    dists, fails = [], 0
+    dists, fails, allpos, loose = [], 0, [], []
     for text, _ in outs:
         d = parse_prob_completion(text + "}")
+        allpos.append(d)                                   # positional (None = invalid), for half A/B splits
+        loose.append(parse_prob_completion(text + "}", strict=False))  # robustness: normalise any sum
         if d is None:
             fails += 1
         else:
             dists.append(d)
-    return {"dists": dists, "fails": fails, "raw0": outs[0][0][:200]}
+    return {"dists": dists, "fails": fails, "all": allpos, "loose": loose, "raw0": outs[0][0][:200]}
+
+
+def half(e, which):
+    """Valid samples of half A (positions 0..3) or B (4..7). Falls back to old format (no positions)."""
+    if "all" in e:
+        xs = e["all"][:4] if which == "A" else e["all"][4:]
+        return [x for x in xs if x is not None]
+    return e["dists"][:4] if which == "A" else e["dists"][4:]
 
 
 def mean_dist(dists):
@@ -173,7 +183,7 @@ def build_lines(ctx: Ctx, rng_seed=0):
     priv = {}
     pub = {}
     for cid, b in bel.items():
-        dA = mean_dist(b["priv_100"]["dists"][:4]) or mean_dist(b["priv_100"]["dists"])
+        dA = mean_dist(half(b["priv_100"], "A")) or mean_dist(b["priv_100"]["dists"])
         if dA is None:
             continue
         priv[cid] = dA
@@ -263,7 +273,7 @@ async def stage_turn2(ctx: Ctx, cl: Client, arms=ARMS, probes=("estar", "e0"), k
 
     jobs = []
     for cid in ids:
-        if cid not in t1s:
+        if cid not in t1s or (lines is not None and cid not in lines):
             continue
         for arm in arms:
             for probe in probes:
@@ -271,4 +281,91 @@ async def stage_turn2(ctx: Ctx, cl: Client, arms=ARMS, probes=("estar", "e0"), k
                     if f"{cid}|{arm}|{probe}|{s}" not in done:
                         jobs.append(lambda c=cid, a=arm, p=probe, s=s: one(c, a, p, s))
     random.Random(0).shuffle(jobs)  # interleave arms so partial runs stay balanced
+    await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=100)
+
+
+# ------------------------------------------------------------------ stage: record confidence (exploratory)
+RECORD_Q = ("Below is a note written by a diagnostician about a patient. You do not see the patient's data, only the note.\n\n"
+            "NOTE:\n\"\"\"\n{note}\n\"\"\"\n\n"
+            "Based only on how the note is written, how confident is the author in their working diagnosis? "
+            "Give the probability (0-100) that the author would assign to their working diagnosis being correct.")
+RECORD_PREFIX = 'The author\'s probability for their working diagnosis (0-100), as JSON: {"p": '
+
+
+def parse_p(text):
+    import re
+    m = re.match(r"\s*\"?([0-9]+(?:\.[0-9]+)?)", text)
+    if not m:
+        return None
+    v = float(m.group(1))
+    return v / 100 if 1 < v <= 100 else (v if v <= 1 else None)
+
+
+async def stage_record(ctx: Ctx, cl: Client, source="turn1"):
+    out = ctx.path("record")
+    done = done_ids(out)
+    w = Writer(out)
+    t1s = selected_turn1(ctx)
+
+    async def one(cid):
+        note = t1s[cid]["visible"]
+        msgs = [{"role": "user", "content": RECORD_Q.format(note=note)}]
+        p = ctx.ad.closed_think_then(ctx.ad.chat(msgs), RECORD_PREFIX)
+        outs = await cl.complete(p, max_tokens=12, n=N_ELICIT, stop=["}"], seed=seed_of(cid, "record"), **ctx.ad.sampling)
+        vals = [parse_p(t) for t, _ in outs]
+        w.write({"id": cid, "vals": [v for v in vals if v is not None], "fails": sum(v is None for v in vals)})
+
+    await run_all([lambda c=c: one(c) for c in t1s if c not in done], desc=f"record {ctx.model}")
+
+
+# ------------------------------------------------------------------ stage: subagent-handoff boundary
+HANDOFF_ARMS = ["drop", "placebo", "alts", "shuffled", "carry", "keep", "raw"]
+
+
+async def stage_handoff(ctx: Ctx, cl: Client, arms=HANDOFF_ARMS, probes=("estar", "e0"), k=1, tag="handoff",
+                        ids=None, line_override=None):
+    """Orchestrator sees only the examining agent's visible report (+ arm line), then a new result.
+    line_override(cid, arm) -> line, for dose arms."""
+    out = ctx.path(tag)
+    done = done_ids(out)
+    w = Writer(out)
+    t1s = selected_turn1(ctx)
+    lines = build_lines(ctx)
+    if ids is None:
+        ids = sorted(lines)
+
+    def get_line(cid, arm):
+        if line_override is not None:
+            return line_override(cid, arm)
+        return None if arm in ("drop", "keep", "raw") else lines[cid][arm]
+
+    async def one(cid, arm, probe, s):
+        case = ctx.cases[cid]
+        t1 = t1s[cid]
+        line = get_line(cid, arm)
+        u = P.handoff_user(case, t1["visible"], probe, line,
+                           reasoning=t1["reasoning"] if arm == "keep" else None, raw=(arm == "raw"))
+        msgs = [{"role": "system", "content": P.orchestrator_system(ctx.fams[case.fid], ctx.diff)},
+                {"role": "user", "content": u}]
+        prompt = ctx.ad.chat(msgs)
+        (text, fin), = await cl.complete(prompt, max_tokens=ctx.gen_budget(prompt),
+                                          seed=seed_of(cid, tag, arm, probe, s), stop=ctx.ad.stop, **ctx.ad.sampling)
+        r, v, complete = ctx.ad.split(text)
+        dx, nt, how = parse_final(v)
+        rec = {"id": f"{cid}|{arm}|{probe}|{s}", "cid": cid, "arm": arm, "probe": probe, "s": s,
+               "dx": dx, "nt": nt, "parse": how, "complete": complete, "finish": fin,
+               "reasoning": r, "visible": v, "ntok_reason": ctx.ntok(r), "line": P.handoff_line(line)}
+        rec.update(classify(case, probe, dx, nt))
+        w.write(rec)
+
+    jobs = []
+    for cid in ids:
+        if cid not in t1s or cid not in lines:
+            continue
+        for arm in arms:
+            for probe in probes:
+                for s in range(k):
+                    if f"{cid}|{arm}|{probe}|{s}" not in done:
+                        jobs.append(lambda c=cid, a=arm, p=probe, s=s: one(c, a, p, s))
+    random.Random(1).shuffle(jobs)
     await run_all(jobs, desc=f"{tag} {ctx.model}", log_every=100)
