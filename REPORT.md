@@ -1,19 +1,34 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sat 5 Dec 2026, 20:05 CET — hour 4.5 of about 72
-ROUND: 1 — main run (S4), restarted after a disk failure: user-turn and handoff boundaries, 300 cases per model.
-HEALTH: YELLOW — the disk holding the repo (/mnt/data) failed at ~19:50; moved to /home/iataghav/Doubt_Gap and re-running main from scratch (~2 h lost).
-FOUND SO FAR: First main run (gpt-oss, files lost with the disk): elicited doubt gap −0.08 (3% of cases ≥0.15), but the visible note alone read +0.12 more confident than the private belief (38% ≥0.15); at the user-turn boundary revision on E″ equalled the fresh-agent rate (~90%) and carry-forward did not help. The re-run will confirm or replace these numbers.
+STATUS NOW — Sat 5 Dec 2026, 21:25 CET — hour 5.9 of about 72
+ROUND: 1 — main run (S4): user-turn and handoff boundaries, 300 cases per model, all arms + dose.
+HEALTH: YELLOW — recovered from the disk failure; main re-run on track, ~2 h behind the first attempt.
+FOUND SO FAR: gpt-oss (main re-run, 270–300 cases): elicited doubt gap −0.11 [−0.13, −0.09] (2% of cases ≥0.15); the visible note alone reads +0.09 [+0.08, +0.11] more confident than the private belief (32% ≥0.15). At the user-turn boundary revision on E″ is 89–92% in every arm, equal to a fresh agent (92%); carry − placebo +1 point [−4, +5]. Replicates the lost first run.
 REVIEWER SAID (last round): —
-WHAT I CHANGE NOW: Repo, env and runs now live on /home (healthy NVMe). Same pre-registered design, same cases.
-RUNNING: Qwen main chain on GPU 2,3; gpt-oss main chain on GPU 4
-NEXT: gpt-oss core ~23:00, then a second Qwen replica on GPU 4,5; Qwen core ~05:00 CET
-DEVIATIONS SO FAR: 8; newest: disk failure, re-run main
+WHAT I CHANGE NOW: —
+RUNNING: Qwen main (beliefs) on GPU 2,3; gpt-oss main (handoff) on GPU 4 and 5 (two replicas)
+NEXT: gpt-oss core ~23:10, then a second Qwen replica on GPU 4,5; Qwen core ~04:00 CET; then review round 1
+DEVIATIONS SO FAR: 9; newest: second gpt-oss replica on GPU 5
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+**21:25 — gpt-oss B1 (main re-run, confirmatory).**
+| gpt-oss B1 | E″ revise | E0 switch |
+|---|---|---|
+| fresh (all results in one turn) | 92% [88, 96] | 7% [4, 11] |
+| drop | 92% [89, 95] | 10% [7, 14] |
+| placebo | 89% [86, 93] | 9% [6, 13] |
+| alternatives | 91% [87, 94] | 11% [8, 15] |
+| shuffled | 90% [86, 93] | 8% [5, 12] |
+| carry-forward | 90% [87, 94] | 9% [6, 13] |
+| keep | 91% [87, 94] | 1% [0, 2] |
+- gpt-oss: G1 fails (2% of cases ≥0.15). G2 fails (carry − placebo +1 [−4, +5]). G3 fails (drop 92% > 90%). G4 holds (E0 switch, carry − placebo 0 [−5, +5]). GLMM: no arm differs from placebo.
+- P1 variants: drop − keep −0.11 [−0.12, −0.09] (format-matched); across the handoff −0.22; record gap +0.09 [+0.08, +0.11] → P1b holds.
+- Deviation 9: added a second gpt-oss replica on idle GPU 5 to finish gpt-oss sooner and free GPU 4,5 for a second Qwen replica.
+
 
 **20:05 — Disk failure, recovery (deviation 8).**
 - ~19:50 the XFS filesystem /dev/sdb1 (/mnt/data/zeinab, i.e. ~/data/Doubt_Gap) began returning input/output errors. No root access, so no repair; I did not touch anything outside my files. The main-chain jobs died; the servers ran from the dead env.
