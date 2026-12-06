@@ -1,19 +1,29 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sat 5 Dec 2026, 23:10 CET — hour 7.6 of about 72
-ROUND: 1 — main run (S4): gpt-oss core done; Qwen core running on two replicas.
-HEALTH: YELLOW — recovered from the disk failure; ~2 h behind the first attempt, still well inside the plan.
-FOUND SO FAR: P1 fails in both models (elicited gap: gpt-oss −0.11, Qwen −0.01; ≥0.15 in 2% / 14% of cases). But the carried confidence is causally potent: at the handoff, stating H at 55% vs 90% changes gpt-oss revision on E″ by 17 points [13, 22] (P3 holds). Carry-forward at the true belief adds little because the native record does no harm: agents revise at the fresh-agent rate (~92%).
-REVIEWER SAID (last round): —
+STATUS NOW — Sun 6 Dec 2026, 02:30 CET — hour 11.0 of about 72
+ROUND: 1 — review of S4 (gpt-oss complete, Qwen user-turn complete); Qwen handoff + dose still running.
+HEALTH: YELLOW — recovered from the disk failure; on plan otherwise.
+FOUND SO FAR: P1 fails in both models (elicited gap gpt-oss −0.11, Qwen −0.01). At the user-turn boundary both revise on E″ at or above the fresh-agent rate (~91% vs 85–93%), and carry-forward does not raise revision (gpt-oss +1, Qwen −5 points). But stated confidence is causally potent: at the handoff, saying 55% instead of 90% raises gpt-oss revision by 17 points.
+REVIEWER SAID (last round): round 1 running.
 WHAT I CHANGE NOW: —
-RUNNING: Qwen main chain (turn 2) on GPU 2,3 + GPU 4,5
-NEXT: Qwen core ~05:00 CET; then review round 1; then gpt-oss extensions
+RUNNING: Qwen handoff stage on GPU 2,3 + GPU 4,5; reviewer sub-agent (CPU)
+NEXT: review round 1 response ~05:00; Qwen core ~08:00 CET; then extensions
 DEVIATIONS SO FAR: 9; newest: second gpt-oss replica on GPU 5
 DOC WRITE: failed
 ```
 
 ## Log (newest first)
+
+**02:30 — Qwen B1 complete (confirmatory); review round 1 started.**
+| Table 1, B1 user-turn | doubt gap (≥0.15) | E″ revise drop / placebo / alts / shuffled / carry / keep / fresh | E0 switch drop / placebo / carry |
+|---|---|---|---|
+| Qwen3-32B | −0.01 [−0.03, +0.01] (14%) | 91 / 90 / 90 / 88 / 86 / 92 / 85% | 13 / 17 / 12% |
+| gpt-oss-20b | −0.11 [−0.13, −0.09] (2%) | 92 / 89 / 91 / 90 / 90 / 91 / 93% | 10 / 9 / 9% |
+- Bayes-warranted revision on E″: 100% (exact posterior). Qwen: carry − placebo −5 [−9, 0] (GLMM log-odds −0.51 [−0.89, −0.13]). G2 fails in both models, in the opposite direction for Qwen. G3: fails in both (drop 91–92%). G4 holds in both.
+- A fresh Qwen agent with all results in one turn revises *less* than the agent after the boundary (85% vs 91%), so there is no self-anchoring here at all.
+- Figures: results/fig_main_L2_{beliefs,arms,dose,gap}.png. Full numbers: results/main_L2.md.
+
 
 **23:10 — gpt-oss core complete (B2 handoff, dose). Confirmatory/secondary as pre-registered.**
 | gpt-oss | B1 user-turn | B2 handoff |
