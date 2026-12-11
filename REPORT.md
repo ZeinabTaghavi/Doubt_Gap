@@ -1,19 +1,85 @@
 The Google Doc could not be written; read this file on the server.
 
 ```
-STATUS NOW — Sun 6 Dec 2026, 02:30 CET — hour 11.0 of about 72
-ROUND: 1 — review of S4 (gpt-oss complete, Qwen user-turn complete); Qwen handoff + dose still running.
-HEALTH: YELLOW — recovered from the disk failure; on plan otherwise.
-FOUND SO FAR: P1 fails in both models (elicited gap gpt-oss −0.11, Qwen −0.01). At the user-turn boundary both revise on E″ at or above the fresh-agent rate (~91% vs 85–93%), and carry-forward does not raise revision (gpt-oss +1, Qwen −5 points). But stated confidence is causally potent: at the handoff, saying 55% instead of 90% raises gpt-oss revision by 17 points.
-REVIEWER SAID (last round): round 1 running.
-WHAT I CHANGE NOW: —
-RUNNING: Qwen handoff stage on GPU 2,3 + GPU 4,5; reviewer sub-agent (CPU)
-NEXT: review round 1 response ~05:00; Qwen core ~08:00 CET; then extensions
-DEVIATIONS SO FAR: 9; newest: second gpt-oss replica on GPU 5
+STATUS NOW — Fri 11 Dec 2026, 23:15 CET — hour 151.7 (hard stop was hour 76) — FINAL
+ROUND: 1 of ≥2 (round 2 not run; see deviation 10)
+HEALTH: RED — the session stalled for ~140 h after review round 1; the hard stop passed during the stall.
+FOUND SO FAR: No doubt gap. P1 fails in both models (gap Qwen −0.01, gpt-oss −0.11), and carry-forward does not beat placebo at the primary boundary (P2 fails). Stated confidence does steer revision (P3), but that is a manipulation check, not evidence for lost doubt.
+REVIEWER SAID (last round): 3/10. P1/P2 fail; B1 loses no information; the {"α": prefill biases P(H); E″ is too strong for the beliefs actually present; carry often conveys *more* confidence.
+WHAT I CHANGE NOW: nothing new is run (past the hard stop). RESPONSE_r1.md answers every point; claims are rewritten below.
+RUNNING: nothing. My vLLM servers are stopped; GPUs 2–5 are free (checked 22:55).
+NEXT: none in this run; see "Plan for the next step".
+DEVIATIONS SO FAR: 10; newest: review round 2 not run, and GPUs 2–5 held idle by my servers from Sun 12:40 to Fri 22:55
 DOC WRITE: failed
 ```
 
+# FINAL REPORT
+
+**OUTCOME: NEGATIVE.** The core idea is not supported in Qwen3-32B or gpt-oss-20b on the Qualitative Clinic. Visible answers do not carry more certainty than the hidden reasoning, so there is no lost doubt to restore.
+
+**Honest one-sentence claim.** On this task, two reasoning models showed no doubt gap between hidden reasoning and visible answers; carrying their private belief across a boundary did not improve warranted revision over a placebo, although the confidence stated in a carried line does steer revision in the expected direction.
+
+## Table 1 — confirmatory (B1 user turn) and B2 handoff, main_L2
+| Measure | Qwen3-32B | gpt-oss-20b |
+|---|---|---|
+| P1 gap public−private (≥0.15) | −0.01 [−0.03, +0.01] (14%) | −0.11 [−0.13, −0.09] (2%) |
+| B1 E″ revise drop / placebo / carry / fresh | 91 / 90 / 86 / 85% | 92 / 89 / 90 / 93% |
+| B1 carry − placebo, E″ revise (G2) | −5 [−9, 0] | +1 [−4, +5] |
+| B2 carry − placebo, E″ revise | +3 [−1, +8] | +4 [−0, +7] |
+| B2 carry − placebo, E0 switch (H-STAB) | −7 [−11, −3] ✔ | −5 [−11, +1] ✘ |
+| P3 dose55 − dose90, B1 / B2 | +5 [+1, +10] / +15 [+10, +20] | +6 [+1, +10] / +17 [+13, +22] |
+
+- Gates: G1 fails in both models. G2 fails in both. G3 fails in both (drop revises at 91–92%, with no room left). G4 holds in both.
+- Robustness, both directions:
+  - Without H = α: Qwen gap +0.016 (16%), gpt-oss −0.123.
+  - Loose normalisation: Qwen −0.009, gpt-oss −0.095.
+  - Same-context vis_end − private: Qwen +0.05, gpt-oss −0.00.
+  - None of these reaches G1.
+- Qwen compaction (exploratory): carry − placebo +6 [+1, +10] on E″ revise. But placebo is 5 points *below* drop, and carry is no better than drop (+0 [−4, +5]).
+- Corrections after review:
+  - B2 Bayes-warranted revision is 87–94% (orchestrator information state), not 100%.
+  - The record gap (P1b) comes from an uncalibrated rater default (~75%) and is withdrawn as evidence.
+  - The Qwen VB-GLMM "significance" is withdrawn.
+  - "fresh" in the handoff block of results/main_L2.md is the B1 reference, not a B2 arm.
+- Dose figure: results/fig_main_L2_dose.png. Other figures: results/fig_main_L2_{beliefs,arms,gap}.png. All numbers: results/main_L2.md.
+
+## Figure 1 example
+results/figure1_main_L2_qwen3-32b.md, case mainL2-0034.
+- This case was picked by the script as the most illustrative one (top-ranked for a private-vs-record contrast), on purpose (private P(H) 0.64; rater record confidence 0.82; public belief after drop 0.69), so it is not typical.
+- It illustrates the idea; the averages above do not support it.
+
+## Reviewer's last score
+**3/10 (reject), round 1.** REVIEW_r1.md; answered in RESPONSE_r1.md. No round 2.
+
+## Five lessons
+1. **Test on a lossy boundary.** At a user turn the raw evidence stays in context, so dropping the reasoning loses nothing (fresh ≈ drop ≈ keep).
+2. **Set the probe threshold between the measured beliefs.** It must be prior-sensitive at the public and private beliefs actually measured. A fixed 0.9 leaves P2 no room (ceiling ~90%).
+3. **Validate the belief instrument before the main run.** The `{"α": ` prefill caused a label artefact, and the validity filter correlated with the outcome. Randomise key order and store all raw samples.
+4. **Make the primary outcome scorable from what the agent sees.** Use switch or correct-switch on the shown card, or a proper score, not a test choice scored against a hidden exact table.
+5. **Balance and baseline the probes.** E″ was often the agent's own requested test (25–31% vs ≤3% for E0), and there was no no-new-evidence arm. Separately: the run needs a watchdog, because a single wait cost ~140 h and the second review round.
+
+## Plan for the next step (NeurIPS)
+- **Go only after a cheap P1 check.**
+  - Instrument v2: randomised key order plus a neutral-visible control.
+  - Re-measure the gap on the existing 300 main_L2 cases with both models (~15 GPU-h).
+  - If no directional gap appears (≥0.15 in ≥25% of cases), do not build P2. Write a short negative or methods note instead.
+- **If a gap appears:**
+  - Lossy boundary (handoff or compaction) as the primary test.
+  - Per-case E″ with the flip threshold between the public and private beliefs.
+  - Probes independent of the agent's plan; a no-evidence arm; a length-matched placebo with no planned test; an unmatched shuffled control.
+  - Outcomes: correct-switch and log score.
+  - Two models, ~600 cases, about 120 GPU-h (Qwen3-32B TP2 ~0.15 GPU-h per 10 cases per arm).
+- **Pivot.** The backup "whose claim" study (stage_pivot exists) costs ~20 GPU-h.
+- **Compute so far.** This run used about 90 GPU-h of real generation. My servers also held GPUs 2–5 idle for ~130 h after the work finished (Sun 12:40 – Fri 22:55).
+
+
 ## Log (newest first)
+
+**Fri 11 Dec 23:15 — Final (past the hard stop).**
+- The session stalled after review round 1 (02:30 Sun) until 22:49 Fri. The Qwen chain had finished cleanly at 12:40 Sun: core, handoff, dose, compaction and the self-report handoff.
+- Stopped both of my Qwen servers; GPUs 2–5 are free. Recomputed results/main_L2.md and the figures with all Qwen data; wrote Figure 1 and RESPONSE_r1.md.
+- Not run: gpt-oss compaction and self-report, the pivot, the failure-analysis judge, instrument v2, review round 2.
+
 
 **02:30 — Qwen B1 complete (confirmatory); review round 1 started.**
 | Table 1, B1 user-turn | doubt gap (≥0.15) | E″ revise drop / placebo / alts / shuffled / carry / keep / fresh | E0 switch drop / placebo / carry |

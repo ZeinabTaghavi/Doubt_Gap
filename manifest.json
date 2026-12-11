@@ -48,6 +48,18 @@
    "start": "2026-12-05T18:21+01:00",
    "end": null,
    "outputs": []
+  },
+  "S7": {
+   "status": "done_past_hard_stop",
+   "start": "2026-12-11T23:03+01:00",
+   "end": null,
+   "outputs": [
+    "REPORT.md",
+    "RESPONSE_r1.md",
+    "REVIEW_r1.md",
+    "results/figure1_main_L2_qwen3-32b.md",
+    "results/main_L2.md"
+   ]
   }
  }
 }

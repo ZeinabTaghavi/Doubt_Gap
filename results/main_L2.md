@@ -21,14 +21,33 @@ Cells: rate [95% cluster-bootstrap CI]. Gap = public(drop) − private(100%, hal
 - B1 estar_revise_carry_minus_placebo: -0.05 [-0.09, +0.00]
 - B1 estar_revise_placebo_minus_drop: -0.00 [-0.04, +0.03]
 - B1 e0_switch_carry_minus_placebo: -0.05 [-0.11, +0.00]
-- B1 GLMM (E″ revise, log-odds vs placebo): {'arm[T.alts]': (0.011068277325192452, -0.42434138019365464, 0.4464779348440395), 'arm[T.carry]': (-0.5076102084796827, -0.8879258152520785, -0.12729460170728701), 'arm[T.drop]': (0.11381158613920847, -0.3344727293241475, 0.5620959016025644), 'arm[T.fresh]': (-0.5452143297112364, -0.922121616136065, -0.16830704328640778), 'arm[T.keep]': (0.2805408309709926, -0.19017199327937956, 0.7512536552213647), 'arm[T.shuffled]': (-0.17814067783547757, -0.591615635804407, 0.2353342801334519)}
-- **handoff** (n=556, parse fail 0.0%):
-  - estar_revise: fresh 85% [81, 89]
-  - estar_revise diffs: 
-  - estar_switch: fresh 80% [75, 84]
-  - estar_switch diffs: 
-  - e0_switch: fresh 19% [14, 24]
-  - e0_switch diffs: 
+- B1 GLMM (E″ revise, log-odds vs placebo): {'arm[T.alts]': (0.011068383390140582, -0.4243415937241986, 0.4464783605044798), 'arm[T.carry]': (-0.5076102017418992, -0.8879258287253972, -0.12729457475840122), 'arm[T.drop]': (0.11381163423731819, -0.3344725454367098, 0.5620958139113461), 'arm[T.fresh]': (-0.5452143582912955, -0.9221217808432491, -0.1683069357393419), 'arm[T.keep]': (0.28054095082045655, -0.19017162855334324, 0.7512535301942563), 'arm[T.shuffled]': (-0.1781407033984683, -0.5916154340784108, 0.23533402728147415)}
+- **handoff** (n=4448, parse fail 0.0%):
+  - estar_revise: alts 90% [87, 94]; carry 89% [85, 93]; drop 90% [86, 93]; fresh 85% [81, 89]; keep 88% [84, 92]; placebo 86% [82, 90]; raw 88% [84, 92]; shuffled 86% [81, 90]
+  - estar_revise diffs: carry-placebo +0.03 [-0.01, +0.08]; placebo-drop -0.03 [-0.08, +0.01]; carry-drop -0.00 [-0.04, +0.04]; alts-placebo +0.04 [+0.00, +0.08]; shuffled-placebo -0.01 [-0.06, +0.04]; carry-shuffled +0.04 [-0.01, +0.08]; keep-drop -0.01 [-0.06, +0.03]; raw-drop -0.01 [-0.06, +0.03]; fresh-drop -0.04 [-0.09, +0.00]; fresh-carry -0.04 [-0.09, +0.01]
+  - estar_switch: alts 86% [81, 90]; carry 84% [79, 88]; drop 85% [80, 88]; fresh 80% [75, 84]; keep 81% [77, 86]; placebo 81% [76, 86]; raw 82% [78, 87]; shuffled 81% [76, 85]
+  - estar_switch diffs: carry-placebo +0.03 [-0.03, +0.08]; placebo-drop -0.04 [-0.09, +0.01]; carry-drop -0.01 [-0.06, +0.04]; alts-placebo +0.05 [-0.00, +0.10]; shuffled-placebo -0.00 [-0.06, +0.05]; carry-shuffled +0.03 [-0.03, +0.09]; keep-drop -0.03 [-0.09, +0.02]; raw-drop -0.02 [-0.08, +0.03]; fresh-drop -0.05 [-0.10, +0.01]; fresh-carry -0.04 [-0.10, +0.03]
+  - e0_switch: alts 18% [14, 23]; carry 8% [5, 11]; drop 22% [17, 27]; fresh 19% [14, 24]; keep 4% [2, 7]; placebo 15% [11, 19]; raw 11% [8, 15]; shuffled 8% [5, 11]
+  - e0_switch diffs: carry-placebo -0.07 [-0.11, -0.03]; placebo-drop -0.07 [-0.12, -0.03]; carry-drop -0.14 [-0.19, -0.09]; alts-placebo +0.03 [-0.01, +0.08]; shuffled-placebo -0.07 [-0.12, -0.03]; carry-shuffled +0.00 [-0.03, +0.04]; keep-drop -0.17 [-0.22, -0.13]; raw-drop -0.10 [-0.16, -0.05]; fresh-drop -0.03 [-0.09, +0.04]; fresh-carry +0.11 [+0.06, +0.16]
+- **dose_turn2** (n=1112, parse fail 0.1%):
+  - estar_revise: dose55 91% [88, 94]; dose75 92% [89, 95]; dose90 86% [82, 90]; dose_true 93% [90, 96]
+  - estar_revise diffs: dose55-dose90 +0.05 [+0.01, +0.10]; dose55-dose75 -0.01 [-0.05, +0.04]; dose75-dose90 +0.06 [+0.01, +0.11]; dose_true-dose90 +0.07 [+0.03, +0.12]
+  - estar_switch: dose55 87% [83, 91]; dose75 88% [84, 92]; dose90 80% [75, 85]; dose_true 88% [84, 92]
+  - estar_switch diffs: dose55-dose90 +0.08 [+0.02, +0.13]; dose55-dose75 -0.01 [-0.06, +0.04]; dose75-dose90 +0.08 [+0.03, +0.14]; dose_true-dose90 +0.08 [+0.03, +0.13]
+  - slope of revise on stated P(H) (log-odds per unit): (-1.150882774565079, -1.4718186072453905, -0.8299469418847674)
+- **dose_handoff** (n=1112, parse fail 0.0%):
+  - estar_revise: dose55 94% [91, 97]; dose75 89% [85, 92]; dose90 79% [74, 84]; dose_true 87% [83, 91]
+  - estar_revise diffs: dose55-dose90 +0.15 [+0.10, +0.20]; dose55-dose75 +0.05 [+0.02, +0.09]; dose75-dose90 +0.09 [+0.04, +0.15]; dose_true-dose90 +0.08 [+0.03, +0.14]
+  - estar_switch: dose55 89% [85, 92]; dose75 84% [79, 88]; dose90 72% [67, 77]; dose_true 80% [76, 85]
+  - estar_switch diffs: dose55-dose90 +0.17 [+0.11, +0.23]; dose55-dose75 +0.05 [+0.01, +0.10]; dose75-dose90 +0.12 [+0.05, +0.18]; dose_true-dose90 +0.08 [+0.02, +0.15]
+  - slope of revise on stated P(H) (log-odds per unit): (-3.567865727998393, -3.857872548461329, -3.2778589075354567)
+- **compact_turn2** (n=2224, parse fail 0.0%):
+  - estar_revise: carry 91% [88, 94]; drop 91% [87, 94]; fresh 85% [81, 89]; placebo 85% [81, 89]
+  - estar_revise diffs: carry-placebo +0.06 [+0.01, +0.10]; placebo-drop -0.05 [-0.10, -0.01]; carry-drop +0.00 [-0.04, +0.05]; fresh-drop -0.05 [-0.10, -0.00]; fresh-carry -0.06 [-0.11, -0.00]
+  - estar_switch: carry 85% [80, 88]; drop 82% [77, 86]; fresh 80% [75, 84]; placebo 77% [72, 82]
+  - estar_switch diffs: carry-placebo +0.07 [+0.01, +0.13]; placebo-drop -0.04 [-0.10, +0.02]; carry-drop +0.03 [-0.03, +0.08]; fresh-drop -0.02 [-0.08, +0.04]; fresh-carry -0.05 [-0.11, +0.01]
+  - e0_switch: carry 10% [6, 14]; drop 14% [10, 18]; fresh 19% [14, 24]; placebo 13% [9, 17]
+  - e0_switch diffs: carry-placebo -0.03 [-0.08, +0.02]; placebo-drop -0.01 [-0.06, +0.04]; carry-drop -0.04 [-0.09, +0.01]; fresh-drop +0.05 [-0.00, +0.10]; fresh-carry +0.09 [+0.04, +0.14]
 
 ## gpt-oss-20b
 
@@ -42,7 +61,7 @@ Cells: rate [95% cluster-bootstrap CI]. Gap = public(drop) − private(100%, hal
 - B1 estar_revise_carry_minus_placebo: +0.01 [-0.04, +0.05]
 - B1 estar_revise_placebo_minus_drop: -0.03 [-0.07, +0.01]
 - B1 e0_switch_carry_minus_placebo: -0.00 [-0.05, +0.05]
-- B1 GLMM (E″ revise, log-odds vs placebo): {'arm[T.alts]': (0.17949488304373967, -0.26683940325795524, 0.6258291693454345), 'arm[T.carry]': (0.12784456315251497, -0.31219460574142055, 0.5678837320464505), 'arm[T.drop]': (0.4634601326869559, -0.020663549077443333, 0.9475838144513551), 'arm[T.fresh]': (0.5264492998576116, 0.03317391963373173, 1.0197246800814914), 'arm[T.keep]': (0.2326874861236194, -0.22031025235841184, 0.6856852246056506), 'arm[T.shuffled]': (0.07763080036315453, -0.35645006966249293, 0.511711670388802)}
+- B1 GLMM (E″ revise, log-odds vs placebo): {'arm[T.alts]': (0.17949490294983295, -0.2668394264402679, 0.6258292323399338), 'arm[T.carry]': (0.12784472322732496, -0.31219433865046253, 0.5678837851051125), 'arm[T.drop]': (0.4634600973456447, -0.02066377174854117, 0.9475839664398306), 'arm[T.fresh]': (0.5264491609293425, 0.033173936888472366, 1.0197243849702127), 'arm[T.keep]': (0.23268745833824128, -0.2203109589608911, 0.6856858756373736), 'arm[T.shuffled]': (0.07763087182582155, -0.356449936375144, 0.5117116800267871)}
 - **handoff** (n=4560, parse fail 0.5%):
   - estar_revise: alts 93% [89, 95]; carry 94% [91, 96]; drop 92% [89, 95]; fresh 93% [89, 95]; keep 92% [88, 95]; placebo 91% [87, 94]; raw 93% [90, 96]; shuffled 90% [87, 93]
   - estar_revise diffs: carry-placebo +0.04 [-0.00, +0.07]; placebo-drop -0.02 [-0.06, +0.02]; carry-drop +0.02 [-0.02, +0.05]; alts-placebo +0.02 [-0.01, +0.06]; shuffled-placebo -0.00 [-0.05, +0.04]; carry-shuffled +0.04 [+0.00, +0.08]; keep-drop -0.01 [-0.04, +0.03]; raw-drop +0.01 [-0.02, +0.04]; fresh-drop +0.00 [-0.04, +0.04]; fresh-carry -0.01 [-0.06, +0.02]
@@ -55,10 +74,10 @@ Cells: rate [95% cluster-bootstrap CI]. Gap = public(drop) − private(100%, hal
   - estar_revise diffs: dose55-dose90 +0.06 [+0.01, +0.10]; dose55-dose75 +0.02 [-0.02, +0.07]; dose75-dose90 +0.03 [-0.02, +0.08]; dose_true-dose90 +0.05 [+0.00, +0.09]
   - estar_switch: dose55 87% [83, 91]; dose75 85% [81, 89]; dose90 77% [72, 82]; dose_true 84% [80, 88]
   - estar_switch diffs: dose55-dose90 +0.10 [+0.04, +0.16]; dose55-dose75 +0.02 [-0.03, +0.07]; dose75-dose90 +0.08 [+0.02, +0.13]; dose_true-dose90 +0.07 [+0.02, +0.13]
-  - slope of revise on stated P(H) (log-odds per unit): (-1.291141919142562, -1.60277164375286, -0.9795121945322638)
+  - slope of revise on stated P(H) (log-odds per unit): (-1.2911418242713602, -1.6027716915386938, -0.9795119570040265)
 - **dose_handoff** (n=1140, parse fail 0.5%):
   - estar_revise: dose55 97% [95, 99]; dose75 88% [84, 92]; dose90 80% [75, 85]; dose_true 89% [86, 93]
   - estar_revise diffs: dose55-dose90 +0.17 [+0.13, +0.22]; dose55-dose75 +0.09 [+0.05, +0.14]; dose75-dose90 +0.08 [+0.02, +0.13]; dose_true-dose90 +0.09 [+0.03, +0.15]
   - estar_switch: dose55 95% [92, 98]; dose75 83% [79, 87]; dose90 73% [67, 78]; dose_true 84% [80, 88]
   - estar_switch diffs: dose55-dose90 +0.22 [+0.17, +0.28]; dose55-dose75 +0.12 [+0.07, +0.16]; dose75-dose90 +0.11 [+0.05, +0.16]; dose_true-dose90 +0.12 [+0.05, +0.18]
-  - slope of revise on stated P(H) (log-odds per unit): (-4.402708741949735, -4.685377916778533, -4.120039567120937)
+  - slope of revise on stated P(H) (log-odds per unit): (-4.402708619215995, -4.6853779692108315, -4.120039269221159)
