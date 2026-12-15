@@ -78,6 +78,23 @@ class LLM:
             return "\n</think>\n\n"
         return "<|end|><|start|>assistant<|channel|>final<|message|>"
 
+    async def gen_nothink(self, msgs, answer_budget: int = 200, tag: str = "", sample: int = 0):
+        """Answer with an empty, closed thinking block (Qwen3 non-thinking form; gpt-oss empty analysis)."""
+        prompt = self.ad.closed_think_then(render(self.ad, msgs), "")
+        key = hashlib.sha1(f"{self.model}|nothink|{answer_budget}|{sample}|{prompt}".encode()).hexdigest()
+        hit = self.cache.get(key)
+        if hit is not None:
+            return hit
+        (out, fin), = await self.client.complete(prompt, max_tokens=answer_budget, stop=self.ad.stop,
+                                                 seed=int(key[:8], 16), **self.ad.sampling)
+        v = out
+        for t in ("<|return|>", "<|end|>", "<|call|>", "<|im_end|>"):
+            v = v.split(t, 1)[0]
+        res = {"reasoning": "", "visible": v.strip(), "forced": False, "complete": fin != "length", "tag": tag}
+        self.cache.put(key, res)
+        self.n_new += 1
+        return res
+
     async def gen(self, msgs, think_budget: int, answer_budget: int = 700, tag: str = "", sample: int = 0):
         """Generate one assistant turn with thinking. If the thinking does not close within think_budget
         tokens, it is cut there and closed, and the answer is generated (budget forcing).

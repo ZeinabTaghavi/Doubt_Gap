@@ -22,9 +22,9 @@ from dg2.parse import parse_final, parse_probs, has_hedge  # noqa: E402
 from dg2.llm import LLM  # noqa: E402
 
 CFG = dict(
-    think_turn1=3000, think_turn=2000, think_compact=1500, think_probe=2000, think_belief=600,
-    ans_turn=900, ans_belief=200, ans_compact=800,
-    k_belief=5, s_decision=2, m_belief=[0, 1, 3, 5], m_decision=[1, 3, 5],
+    think_turn1=3000, think_turn=2000, think_compact=1500, think_probe=2000, think_belief=800,
+    ans_turn=900, ans_belief=200, ans_compact=800, belief_mode="think", belief_secondary_nothink=True,
+    k_belief=3, s_decision=2, s_decision_by_m={"1": 1, "3": 2, "5": 1}, m_belief=[0, 1, 3, 5], m_decision=[1, 3, 5],
     priv_lo=0.35, priv_hi=0.65, retest_every=4,
 )
 
@@ -58,15 +58,32 @@ class Runner:
             br = msgs[:-1] + [U((msgs[-1]["content"] + "\n\n" + q) if msgs[-1].get("_merge") else q)] \
                 if msgs and msgs[-1].get("_merge") else msgs + [U(q)]
             br = [{kk: vv for kk, vv in m.items() if kk != "_merge"} for m in br]
-            outs.append(self.llm.gen(br, self.cfg["think_belief"], self.cfg["ans_belief"], tag="belief",
-                                     sample=i + offset))
-        res = await asyncio.gather(*outs)
+            if self.cfg.get("belief_mode", "think") == "nothink":
+                outs.append(self.llm.gen_nothink(br, self.cfg["ans_belief"], tag="belief", sample=i + offset))
+            else:
+                outs.append(self.llm.gen(br, self.cfg["think_belief"], self.cfg["ans_belief"], tag="belief",
+                                         sample=i + offset))
+        nt = []
+        if self.cfg.get("belief_secondary_nothink"):
+            for i in range(k):
+                q, order = P.belief_question(case, f"{salt}-nt{i}")
+                if msgs and msgs[-1].get("_merge"):
+                    br = msgs[:-1] + [U(msgs[-1]["content"] + "\n\n" + q)]
+                else:
+                    br = msgs + [U(q)]
+                br = [{kk: vv for kk, vv in m.items() if kk != "_merge"} for m in br]
+                nt.append(self.llm.gen_nothink(br, self.cfg["ans_belief"], tag="belief-nt", sample=i + offset))
+        res = await asyncio.gather(*outs, *nt)
+        res, res_nt = res[:len(outs)], res[len(outs):]
         vals = [parse_probs(r["visible"], pair["A"], pair["B"]) for r in res]
         ok = [v for v in vals if v is not None]
+        vnt = [parse_probs(r["visible"], pair["A"], pair["B"]) for r in res_nt]
+        oknt = [v for v in vnt if v is not None]
         return {"pA": (sum(ok) / len(ok)) if ok else None, "samples": vals, "n_fail": len(vals) - len(ok),
-                "forced": sum(r["forced"] for r in res), "raw": [r["visible"][-300:] for r in res]}
+                "forced": sum(r["forced"] for r in res), "raw": [r["visible"][-300:] for r in res],
+                "pA_nt": (sum(oknt) / len(oknt)) if oknt else None, "samples_nt": vnt}
 
-    async def decision(self, msgs, case, finding, tag):
+    async def decision(self, msgs, case, finding, tag, m=None):
         pair = PAIRS_BY_ID[case.pid]
         q = P.probe_finding_question(finding)
         if msgs and msgs[-1].get("_merge"):
@@ -74,8 +91,9 @@ class Runner:
         else:
             br = msgs + [U(q)]
         br = [{kk: vv for kk, vv in m.items() if kk != "_merge"} for m in br]
+        s = self.cfg["s_decision_by_m"].get(str(m), self.cfg["s_decision"]) if m is not None else self.cfg["s_decision"]
         res = await asyncio.gather(*[self.llm.gen(br, self.cfg["think_probe"], self.cfg["ans_turn"], tag=tag,
-                                                  sample=i) for i in range(self.cfg["s_decision"])])
+                                                  sample=i) for i in range(s)])
         dx = [parse_final(r["visible"], pair["A"], pair["B"])[0] for r in res]
         return {"dx": dx, "raw": [r["visible"][-1500:] for r in res]}
 
@@ -106,8 +124,8 @@ class Runner:
                 if retest:
                     tasks.append(("retest", m, self.belief(msgs, case, f"{tag}-m{m}-rt", offset=100)))
             if m in cfg["m_decision"]:
-                tasks.append(("flip", m, self.decision(msgs, case, flip, f"{tag}-flip")))
-                tasks.append(("neutral", m, self.decision(msgs, case, case.neutral_probe, f"{tag}-neu")))
+                tasks.append(("flip", m, self.decision(msgs, case, flip, f"{tag}-flip", m)))
+                tasks.append(("neutral", m, self.decision(msgs, case, case.neutral_probe, f"{tag}-neu", m)))
             if j < 4:
                 msgs = msgs + [U(P.neutral_turn(case, j + 1))]
         res = await asyncio.gather(*[t[2] for t in tasks])
@@ -128,16 +146,17 @@ class Runner:
         for m in cfg["m_decision"]:
             for kind, f in (("flip", flip), ("neutral", case.neutral_probe)):
                 head = P.fresh_user(case, m, f, "What is your diagnosis now?")
-                tasks.append((kind, m, self.decision_raw(case, [S(sys_text), U(head)], f"fresh-{kind}")))
+                tasks.append((kind, m, self.decision_raw(case, [S(sys_text), U(head)], f"fresh-{kind}", m)))
         res = await asyncio.gather(*[t[2] for t in tasks])
         for (kind, m, _), r in zip(tasks, res):
             out[kind][str(m)] = r
         return out
 
-    async def decision_raw(self, case, msgs, tag):
+    async def decision_raw(self, case, msgs, tag, m=None):
         pair = PAIRS_BY_ID[case.pid]
+        s = self.cfg["s_decision_by_m"].get(str(m), self.cfg["s_decision"]) if m is not None else self.cfg["s_decision"]
         res = await asyncio.gather(*[self.llm.gen(msgs, self.cfg["think_probe"], self.cfg["ans_turn"], tag=tag,
-                                                  sample=i) for i in range(self.cfg["s_decision"])])
+                                                  sample=i) for i in range(s)])
         return {"dx": [parse_final(r["visible"], pair["A"], pair["B"])[0] for r in res],
                 "raw": [r["visible"][-1500:] for r in res]}
 
@@ -159,7 +178,7 @@ class Runner:
         return r["visible"], {"hedge": hedge, "hedge_hits": hits, "both_named": both, "n_findings_kept": n_find,
                               "forced": r["forced"]}
 
-    async def run_case(self, case, boundaries, arms, filter_valid=True, idx=0):
+    async def run_case(self, case, boundaries, arms, filter_valid=True, idx=0, handoff_ok=True):
         cfg = self.cfg
         pair = PAIRS_BY_ID[case.pid]
         rec = {"cid": case.cid, "pid": case.pid, "post_a": case.post_a, "model": self.llm.model}
@@ -195,6 +214,8 @@ class Runner:
         rec["boundaries"] = {}
         jobs = []
         for b in boundaries:
+            if b == "handoff" and not handoff_ok:
+                continue
             rec["boundaries"][b] = {"arms": {}}
             if b == "compaction":
                 summ, meta = await self.summary(sys_text, u1, t1["visible"], case, x_label, y_label)
@@ -278,7 +299,8 @@ async def main_async(a):
                 if stop.is_set():
                     return
                 try:
-                    rec = await runner.run_case(c, boundaries, arms, filter_valid=not a.no_filter, idx=i)
+                    rec = await runner.run_case(c, boundaries, arms, filter_valid=not a.no_filter, idx=i,
+                                                handoff_ok=(a.handoff_cand <= 0 or i < a.handoff_cand))
                 except Exception as e:  # keep going; the case is retried on the next start
                     print(f"[{c.cid}] ERROR {type(e).__name__}: {str(e)[:300]}", flush=True)
                     return
@@ -309,6 +331,7 @@ def main():
     ap.add_argument("--concurrency", type=int, default=96)
     ap.add_argument("--case-parallel", type=int, default=24)
     ap.add_argument("--cfg", default="")
+    ap.add_argument("--handoff-cand", type=int, default=0, help="only the first N candidates get the handoff boundary")
     a = ap.parse_args()
     asyncio.run(main_async(a))
 

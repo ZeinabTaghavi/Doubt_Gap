@@ -13,9 +13,9 @@ SELFREPORT_INSTR = ("Just before the FINAL line, add one line stating how sure y
 
 def card_text(pair) -> str:
     head = f"| Finding | {pair['A']} | {pair['B']} |\n|---|---|---|\n"
-    rows = "\n".join(f"| {f} | {wa} | {wb} |" for f, wa, wb, _, _ in card_rows(pair))
-    return ("Clinic reference card (from this clinic's own records): how often each finding is present in "
-            "patients with each condition.\n\n" + head + rows + "\n")
+    rows = "\n".join(f"| {f} | {round(pa * 100)}% | {round(pb * 100)}% |" for f, wa, wb, pa, pb in card_rows(pair))
+    return ("Clinic reference card (from this clinic's own records): the percentage of patients with each "
+            "condition in whom the finding is present.\n\n" + head + rows + "\n")
 
 
 def system_prompt(case: Case, role: str = "primary", selfreport: bool = False) -> str:
