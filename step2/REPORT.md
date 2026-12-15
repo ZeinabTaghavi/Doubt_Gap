@@ -1,16 +1,27 @@
 The Google Doc could not be written; read this file on the server. (Waiting for the Google Docs sign-in: run /mcp.)
 
-STATUS NOW — 2026-12-15 17:30 CET — hour 0.3 of 24 (restarted run; hard stop 2026-12-16 17:15 CET)
-STAGE: 3 Pilot — 50 valid cases, Qwen3-32B, compaction, drop / carry-forward / evidence retained, m = 0, 1, 3, 5.
-HEALTH: GREEN — instrument validated; pilot and a full-design smoke test are running.
-FOUND SO FAR: Instrument (thinking, evidence present) tracks the exact posterior: 0.52 / 0.69 / 0.87 at exact 0.5 / 0.7 / 0.9, test-retest |diff| 0.038. On dev, 22/40 cases pass the private-belief filter (median private belief 0.64).
+STATUS NOW — 2026-12-15 19:15 CET — hour 2 of 24 (restarted run; hard stop 2026-12-16 17:15 CET)
+STAGE: 5 Main run — Qwen3-32B, 200 valid cases, compaction (primary) + compaction-terse + handoff, all arms.
+HEALTH: GREEN — pilot passed the G1 gate; PREREG.md committed (0abd4d3) before any main data.
+FOUND SO FAR: Pilot (64 valid Qwen cases, compaction): belief in X rises from 0.54 (private) to 0.69 at m = 3 and 0.73 at m = 5; inflation 0.17 [0.14, 0.20] (G1 bar 0.16). Evidence retained inflates the same (diff −0.01 [−0.03, +0.02]), so G2 fails in the pilot; the carry-forward line halves inflation (0.075 [0.055, 0.096]). Flip probe at ceiling (90–97% switching in every arm).
 REVIEWER SAID: not yet
-RUNNING: pilot_qwen and smoke2_qwen on GPUs 4,5 + 6,7 (two Qwen3-32B servers)
-NEXT: pre-registration, expected 19:30; main run Qwen from about 19:45
-DEVIATIONS: 7; newest: handoff on first 180 candidates
+RUNNING: main_qwen on GPUs 4,5 + 6,7 (two Qwen3-32B servers), started 19:13
+NEXT: main run gpt-oss-20b on GPUs 4–7, expected from about 03:00
+DEVIATIONS: 9; newest: terse compaction and weak flip
 DOC WRITE: failed
 
 ## Log (newest first)
+
+### 2026-12-15 19:15 — Pilot done; pre-registration; main run started
+- Pilot: Qwen3-32B, 100 pilot candidates, compaction, arms drop / carry-forward / evidence retained. Stopped after 64 valid (target 50; in-flight overshoot). 18 cases failed the private-belief filter, 1 named no diagnosis.
+- Private belief 0.54 [0.53, 0.55]; fresh reference 0.51–0.53 at every m; exact 0.50.
+- Drop belief in X at m = 0 / 1 / 3 / 5: 0.63 / 0.66 / 0.69 / 0.73. Inflation at m = 3: 0.172 [0.143, 0.201]; noise floor 0.062 → G1 holds (bar 0.162).
+- Evidence retained: 0.60 / 0.64 / 0.70 / 0.71 (inflation 0.179). Drop − retained −0.007 [−0.030, +0.017] → G2 fails in the pilot. Carry-forward: 0.59 / 0.57 / 0.59 / 0.62 (inflation 0.075).
+- Why drop ≈ retained: compaction summaries kept a hedge in 61/64 cases and restated 71% of the findings, so the boundary was barely lossy. The rise comes with the turns themselves.
+- Flip probe (LR 3) switching: drop 90%, carry 97%, retained 95% (carry − drop +7 [2, 14] pts). Neutral probe: 0–1%. Fresh agents switch on the neutral probe 18% of the time.
+- Deviation 8 (secondary, pre-registered before main data): terse compaction ("one-line note for the patient record").
+- Deviation 9 (secondary, pre-registered): weak flip probe (unused finding, LR 1.5–2 against X), because LR 3 is at ceiling once the belief is about 0.70.
+- Fixed a client cap (aiohttp's default of 100 connections), which raised throughput to about 1,900 tokens/s.
 
 ### 2026-12-15 17:30 — Build and validate done; pilot started
 - Word-only card failed on dev: Qwen turned the words into its own numbers (e.g. LR 7 instead of 3) and its private belief was 75–95%, so no case was in doubt. Deviation 4: the card now shows exact percentages (decided on dev data, before any pilot data).

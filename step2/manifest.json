@@ -1,3 +1,33 @@
-{"t0": "2026-12-15T17:15+01:00", "hard_stop": "2026-12-16T17:15+01:00",
- "stages": {"1_setup": {"status": "done", "end": "2026-12-15T17:20+01:00"},
-            "2_build_validate": {"status": "running", "start": "2026-12-15T17:20+01:00"}}}
+{
+ "t0": "2026-12-15T17:15+01:00",
+ "hard_stop": "2026-12-16T17:15+01:00",
+ "stages": {
+  "1_setup": {
+   "status": "done",
+   "end": "2026-12-15T17:20+01:00"
+  },
+  "2_build_validate": {
+   "status": "done",
+   "end": "2026-12-15T17:30+01:00"
+  },
+  "3_pilot": {
+   "status": "done",
+   "start": "2026-12-15T17:28+01:00",
+   "end": "2026-12-15T19:13+01:00",
+   "outputs": [
+    "results/pilot_qwen.md"
+   ]
+  },
+  "4_prereg": {
+   "status": "done",
+   "commit": "0abd4d3",
+   "outputs": [
+    "PREREG.md"
+   ]
+  },
+  "5_main": {
+   "status": "running",
+   "start": "2026-12-15T19:13+01:00"
+  }
+ }
+}
