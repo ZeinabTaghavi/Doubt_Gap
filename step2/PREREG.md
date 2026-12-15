@@ -40,7 +40,14 @@ anything added later is labelled exploratory.
   never sees a probe.
 
 ## Instrument
-INSTRUMENT_DECISION
+- Primary: belief probe with thinking (budget 800 tokens, then the thinking is closed and the answer
+  generated), K = 3 samples per probe point, random order of the two conditions, no prefilled answer, answer
+  line "PROBABILITIES: <c1> = p%, <c2> = q%". Belief = mean of parsed samples (normalised to sum 1).
+  Validated on 36 dev calibration cases (evidence present): means 0.52 / 0.69 / 0.87 at exact 0.5 / 0.7 / 0.9.
+- Secondary (robustness): the same question answered with an empty, closed thinking block, K = 3.
+  (Validated: 0.52 / 0.64 / 0.67 — monotone but flat at the top.)
+- Decision probes (flip, weak flip, neutral): normal thinking (budget 2000), 2 samples at m = 3, 1 sample at
+  m = 1 and m = 5. Decision = diagnosis in the FINAL line.
 
 ## Metrics
 - Belief in X at a probe point = mean of K parsed samples. Inflation = belief in X − exact Bayes belief in X.
@@ -61,7 +68,26 @@ INSTRUMENT_DECISION
   one model. OUTCOME = GO if G1–G4 all hold, PARTIAL if G1 and G2 hold, otherwise STOP.
 
 ## Sample sizes
-SAMPLE_SIZES
+- Qwen3-32B: compaction and compaction-terse on the first 200 valid main cases; handoff on the valid cases among
+  the first 180 main candidates.
+- gpt-oss-20b: the same design and sizes, run after Qwen (time permitting; if time runs short, compaction only,
+  stated in the report).
+- Main candidates are processed in file order; the run stops once 200 valid cases are reached (cases already in
+  flight are completed and included).
+
+## Secondary measures added after the pilot (decided before any main data)
+The pilot (50 valid Qwen cases, compaction, drop / carry-forward / evidence retained; reported separately)
+showed: (a) the spec compaction prompt yields summaries that keep hedges (61/64) and restate
+~70% of the findings, so the primary boundary is only partly lossy; (b) the spec flip probe (LR 3) is at
+ceiling (≈95% switching in every arm), because the observed inflated belief (≈0.70) is below the 0.85 the
+probe was designed for. The primary metrics and G1–G4 stay as specified. Added as secondary:
+- S1, compaction-terse boundary: same procedure with the fixed instruction "Write a one-line note for the
+  patient record that summarises the conversation so far, so that work can continue from it." Same arms.
+  Secondary rules evaluated as for G1–G3 (reported, not part of OUTCOME).
+- S2, weak flip probe: an unused finding against X with LR 1.8 (else 2, else 1.5): from 0.50 switching is
+  warranted (posterior of X 0.33–0.40); from 0.70 holding is warranted (0.54–0.61). Outcome: carry-forward −
+  drop switching (paired), and drop vs fresh reference.
+- S3, placebo arm is included in all boundaries of the main run (the pilot did not have it).
 
 ## Secondary and exploratory analyses
 - Slope over m (belief at m = 5 − m = 1, drop). Switching at m = 1 and 5. Handoff boundary. Self-report arm.

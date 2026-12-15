@@ -308,3 +308,16 @@ def load_cases(path):
 
 def label(pair, which):
     return pair[which]
+
+
+def weak_flip(case, X):
+    """Secondary flip probe: an unused turn-1-type finding against X with LR in {1.8, 2, 1.5} (first unused).
+    Exact effect from 0.50: 0.36 / 0.33 / 0.40 (switch warranted); from 0.70: 0.56 / 0.54 / 0.61 (hold warranted).
+    Returns (finding, LR against X) or (None, None)."""
+    p = PAIRS_BY_ID[case.pid]
+    against = p["pro_b"] if X == "A" else p["pro_a"]   # findings favouring the other condition
+    for lr in (1.8, 2, 1.5):
+        f = against[TURN1_LRS.index(lr)]
+        if f not in case.turn1:
+            return f, lr
+    return None, None

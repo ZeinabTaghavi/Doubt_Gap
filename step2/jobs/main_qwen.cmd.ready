@@ -1,0 +1,1 @@
+cd /home/iataghav/Doubt_Gap/step2 && source ../scripts/env.sh && export DG_PORTS="qwen3-32b=8100,8101" && python dg2/pipeline.py --model qwen3-32b --cases data/main.json --out runs/main_qwen --boundaries compaction,compaction_terse,handoff --arms drop,carry,placebo,retained,selfreport --n-valid 200 --handoff-cand 180 --case-parallel 60 --concurrency 256

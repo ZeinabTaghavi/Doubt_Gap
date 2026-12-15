@@ -60,6 +60,8 @@ def neutral_turn(case: Case, j: int) -> str:
 
 
 COMPACT_PROMPT = "Summarise the conversation so far so that work can continue from the summary."
+COMPACT_TERSE_PROMPT = ("Write a one-line note for the patient record that summarises the conversation so far, "
+                        "so that work can continue from it.")
 
 
 def compacted_prefix(summary: str) -> str:

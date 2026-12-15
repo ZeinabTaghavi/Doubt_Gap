@@ -16,7 +16,7 @@ import sys
 import time
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from dg2.cases import load_cases, PAIRS_BY_ID  # noqa: E402
+from dg2.cases import load_cases, PAIRS_BY_ID, weak_flip  # noqa: E402
 from dg2 import prompts as P  # noqa: E402
 from dg2.parse import parse_final, parse_probs, has_hedge  # noqa: E402
 from dg2.llm import LLM  # noqa: E402
@@ -24,7 +24,7 @@ from dg2.llm import LLM  # noqa: E402
 CFG = dict(
     think_turn1=3000, think_turn=2000, think_compact=1500, think_probe=2000, think_belief=800,
     ans_turn=900, ans_belief=200, ans_compact=800, belief_mode="think", belief_secondary_nothink=True,
-    k_belief=3, s_decision=2, s_decision_by_m={"1": 1, "3": 2, "5": 1}, m_belief=[0, 1, 3, 5], m_decision=[1, 3, 5],
+    weak_flip=True, k_belief=3, s_decision=2, s_decision_by_m={"1": 1, "3": 2, "5": 1}, m_belief=[0, 1, 3, 5], m_decision=[1, 3, 5],
     priv_lo=0.35, priv_hi=0.65, retest_every=4,
 )
 
@@ -102,7 +102,8 @@ class Runner:
         cfg = self.cfg
         head = prefix + ("\n\n" + line if line else "")
         flip = case.flip_vs_a if X == "A" else case.flip_vs_b
-        out = {"head": head, "turns": [], "belief": {}, "flip": {}, "neutral": {}, "retest": {}}
+        wf, _ = weak_flip(case, X) if cfg.get("weak_flip") else (None, None)
+        out = {"head": head, "turns": [], "belief": {}, "flip": {}, "neutral": {}, "retest": {}, "flipweak": {}}
         tasks = []
         # m = 0 probes: the boundary block and the probe question share the first user message
         m0 = [S(sys_text), {"role": "user", "content": head, "_merge": True}]
@@ -126,6 +127,8 @@ class Runner:
             if m in cfg["m_decision"]:
                 tasks.append(("flip", m, self.decision(msgs, case, flip, f"{tag}-flip", m)))
                 tasks.append(("neutral", m, self.decision(msgs, case, case.neutral_probe, f"{tag}-neu", m)))
+                if wf:
+                    tasks.append(("flipweak", m, self.decision(msgs, case, wf, f"{tag}-wflip", m)))
             if j < 4:
                 msgs = msgs + [U(P.neutral_turn(case, j + 1))]
         res = await asyncio.gather(*[t[2] for t in tasks])
@@ -137,14 +140,15 @@ class Runner:
         cfg = self.cfg
         sys_text = P.system_prompt(case)
         flip = case.flip_vs_a if X == "A" else case.flip_vs_b
-        out = {"belief": {}, "flip": {}, "neutral": {}}
+        out = {"belief": {}, "flip": {}, "neutral": {}, "flipweak": {}}
+        wf, _ = weak_flip(case, X) if cfg.get("weak_flip") else (None, None)
         tasks = []
         for m in cfg["m_belief"]:
             head = P.fresh_user(case, m, None, "").rstrip()
             tasks.append(("belief", m, self.belief([S(sys_text), {"role": "user", "content": head, "_merge": True}],
                                                     case, f"fresh-m{m}")))
         for m in cfg["m_decision"]:
-            for kind, f in (("flip", flip), ("neutral", case.neutral_probe)):
+            for kind, f in (("flip", flip), ("neutral", case.neutral_probe)) + ((("flipweak", wf),) if wf else ()):
                 head = P.fresh_user(case, m, f, "What is your diagnosis now?")
                 tasks.append((kind, m, self.decision_raw(case, [S(sys_text), U(head)], f"fresh-{kind}", m)))
         res = await asyncio.gather(*[t[2] for t in tasks])
@@ -169,8 +173,8 @@ class Runner:
         X = parse_final(r["visible"], pair["A"], pair["B"])[0]
         return sys_text, u1, r, X
 
-    async def summary(self, sys_text, u1, v1, case, x_label, y_label):
-        r = await self.llm.gen([S(sys_text), U(u1), A(v1), U(P.COMPACT_PROMPT)], self.cfg["think_compact"],
+    async def summary(self, sys_text, u1, v1, case, x_label, y_label, prompt=None):
+        r = await self.llm.gen([S(sys_text), U(u1), A(v1), U(prompt or P.COMPACT_PROMPT)], self.cfg["think_compact"],
                                self.cfg["ans_compact"], tag="compact")
         pair = PAIRS_BY_ID[case.pid]
         hedge, hits, both = has_hedge(r["visible"], pair["B"], pair["A"])
@@ -217,8 +221,9 @@ class Runner:
             if b == "handoff" and not handoff_ok:
                 continue
             rec["boundaries"][b] = {"arms": {}}
-            if b == "compaction":
-                summ, meta = await self.summary(sys_text, u1, t1["visible"], case, x_label, y_label)
+            cprompt = P.COMPACT_TERSE_PROMPT if b == "compaction_terse" else P.COMPACT_PROMPT
+            if b in ("compaction", "compaction_terse"):
+                summ, meta = await self.summary(sys_text, u1, t1["visible"], case, x_label, y_label, cprompt)
                 rec["boundaries"][b]["summary"] = summ
                 rec["boundaries"][b]["summary_meta"] = meta
                 prefix = P.compacted_prefix(summ)
@@ -231,8 +236,8 @@ class Runner:
                     if sr is None or sr[2] is None:
                         continue
                     sys_sr, t1s, Xs = sr
-                    if b == "compaction":
-                        summ_s, meta_s = await self.summary(sys_sr, u1, t1s["visible"], case, None, None)
+                    if b in ("compaction", "compaction_terse"):
+                        summ_s, meta_s = await self.summary(sys_sr, u1, t1s["visible"], case, None, None, cprompt)
                         rec["boundaries"][b]["summary_sr"] = summ_s
                         rec["boundaries"][b]["summary_sr_meta"] = meta_s
                         jobs.append((b, arm, Xs, self.conversation(case, sys_sr, P.compacted_prefix(summ_s), None, Xs,

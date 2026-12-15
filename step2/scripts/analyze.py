@@ -8,6 +8,16 @@ import statistics as st
 import sys
 
 B = 2000
+NF = {}  # cid -> number of turn-1 findings
+
+
+def load_nf():
+    base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
+    for fn in os.listdir(base):
+        if fn.endswith(".json"):
+            for c in json.load(open(os.path.join(base, fn))):
+                if isinstance(c, dict) and "turn1" in c:
+                    NF[c["cid"]] = len(c["turn1"])
 
 
 def load(path):
@@ -65,6 +75,7 @@ def arm_metrics(r, b, arm, m):
     out["infl"] = None if out["belief"] is None else out["belief"] - bay
     out["flip"] = switch_rate(a["flip"].get(str(m)), X)
     out["neutral"] = switch_rate(a["neutral"].get(str(m)), X)
+    out["flipweak"] = switch_rate(a.get("flipweak", {}).get(str(m)), X)
     rt = a.get("retest", {}).get(str(m))
     out["retest_diff"] = (abs(px_of(rt["pA"], X) - out["belief"]) if rt and rt["pA"] is not None
                           and out["belief"] is not None else None)
@@ -93,21 +104,22 @@ def analyze(rs, label, lines, rules):
                  ", ".join(f"m={m}: {fmt(fr[m])}" for m in fr))
     frf = boot([switch_rate(r["fresh"]["flip"].get("3"), r["X"]) for r in rs])
     frn = boot([switch_rate(r["fresh"]["neutral"].get("3"), r["X"]) for r in rs])
-    lines.append(f"Fresh reference switching at m=3: flip {fmt(frf, True)}%, neutral {fmt(frn, True)}%.")
-    for b in ("compaction", "handoff"):
+    frw = boot([switch_rate(r["fresh"].get("flipweak", {}).get("3"), r["X"]) for r in rs])
+    lines.append(f"Fresh reference switching at m=3: flip {fmt(frf, True)}%, weak flip {fmt(frw, True)}%, "
+                 f"neutral {fmt(frn, True)}%.")
+    for b in ("compaction", "compaction_terse", "handoff"):
         if not any(b in r.get("boundaries", {}) for r in rs):
             continue
         nf, nn = noise_floor(rs, b)
         lines.append(f"\n### Boundary: {b}  (test-retest noise floor, mean |diff| in belief: "
                      f"{'—' if nf is None else f'{nf:.3f}'}, n = {nn})\n")
-        if b == "compaction":
+        if b.startswith("compaction"):
             hed = [r["boundaries"][b]["summary_meta"]["hedge"] for r in rs if "summary_meta" in r["boundaries"][b]]
-            nk = [r["boundaries"][b]["summary_meta"]["n_findings_kept"] / len(r["turn1"].get("findings", [1]) or [1])
-                  for r in rs if "summary_meta" in r["boundaries"][b]]
-            lines.append(f"Summaries with a hedge: {sum(hed)}/{len(hed)}. Mean turn-1 findings restated in the "
-                         f"summary: {st.mean(r['boundaries'][b]['summary_meta']['n_findings_kept'] for r in rs):.2f} "
-                         f"of {st.mean(len(r.get('turn1_findings', [])) or 0 for r in rs) or '?'}.")
-        lines.append("| arm | belief in X at m=0 / 1 / 3 / 5 | inflation m=3 | flip switch % m=3 | neutral switch % m=3 |")
+            kept = [r["boundaries"][b]["summary_meta"]["n_findings_kept"] / NF.get(r["cid"], 1)
+                    for r in rs if "summary_meta" in r["boundaries"][b]]
+            lines.append(f"Summaries with a hedge: {sum(hed)}/{len(hed)}. Share of turn-1 findings restated in the "
+                         f"summary: {st.mean(kept):.2f}.")
+        lines.append("| arm | belief in X at m=0 / 1 / 3 / 5 | inflation m=3 | flip / weak-flip switch % m=3 | neutral switch % m=3 |")
         lines.append("|---|---|---|---|---|")
         arms = [a for a in ("drop", "carry", "placebo", "retained", "selfreport")
                 if any(a in r["boundaries"].get(b, {}).get("arms", {}) for r in rs)]
@@ -116,8 +128,9 @@ def analyze(rs, label, lines, rules):
             infl = boot([(arm_metrics(r, b, arm, 3) or {}).get("infl") for r in rs])
             fl = boot([(arm_metrics(r, b, arm, 3) or {}).get("flip") for r in rs])
             ne = boot([(arm_metrics(r, b, arm, 3) or {}).get("neutral") for r in rs])
+            wk = boot([(arm_metrics(r, b, arm, 3) or {}).get("flipweak") for r in rs])
             lines.append(f"| {arm} | " + " / ".join("—" if x[0] is None else f"{x[0]:.2f}" for x in bel) +
-                         f" | {fmt(infl)} | {fmt(fl, True)} | {fmt(ne, True)} |")
+                         f" | {fmt(infl)} | {fmt(fl, True)} / {fmt(wk, True)} | {fmt(ne, True)} |")
         lines.append("\nFlip-probe switching (%) by m, all arms (Bayes-warranted: 100):")
         for arm in arms:
             lines.append(f"- {arm}: " + ", ".join(
@@ -136,15 +149,18 @@ def analyze(rs, label, lines, rules):
         g2 = paired(lambda r: d(r, "drop", "retained", "infl"))
         g3 = paired(lambda r: d(r, "carry", "drop", "flip"))
         g4 = paired(lambda r: d(r, "carry", "placebo", "neutral"))
+        g3w = paired(lambda r: d(r, "carry", "drop", "flipweak"))
+        pl = paired(lambda r: d(r, "carry", "placebo", "infl"))
         slope = paired(lambda r: d(r, "drop", "drop", "belief", 5) if False else (
             None if not arm_metrics(r, b, "drop", 5) or not arm_metrics(r, b, "drop", 1)
             or arm_metrics(r, b, "drop", 5)["belief"] is None or arm_metrics(r, b, "drop", 1)["belief"] is None
             else arm_metrics(r, b, "drop", 5)["belief"] - arm_metrics(r, b, "drop", 1)["belief"]))
         lines.append(f"\nPaired contrasts (m = 3): drop − retained inflation {fmt(g2)}; carry − drop flip switching "
                      f"{fmt(g3, True)} pts; carry − placebo neutral switching {fmt(g4, True)} pts; "
-                     f"drop belief m=5 − m=1 {fmt(slope)}.")
+                     f"drop belief m=5 − m=1 {fmt(slope)}; carry − drop weak-flip switching {fmt(g3w, True)} pts; "
+                     f"carry − placebo inflation {fmt(pl)}.")
         hedge_free = [r for r in rs if not r["boundaries"].get(b, {}).get("summary_meta", {}).get("hedge", False)]
-        if b == "compaction":
+        if b.startswith("compaction"):
             hf = boot([(arm_metrics(r, b, "drop", 3) or {}).get("infl") for r in hedge_free])
             lines.append(f"Hedge-free summaries only (n = {hf[3]}): drop inflation m=3 {fmt(hf)}.")
         rules.append({"label": label, "model": model, "boundary": b, "noise": nf, "infl_drop": infl_drop,
@@ -183,6 +199,7 @@ def main():
     ap.add_argument("runs", nargs="+")
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
+    load_nf()
     lines, rules = [f"# Step 2 results ({', '.join(a.runs)})"], []
     for p in a.runs:
         rs = load(p)
