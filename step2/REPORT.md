@@ -1,16 +1,23 @@
-The Google Doc could not be written; read this file on the server. (Waiting for the Google Docs sign-in: run /mcp.)
+Also copied to the Google Doc tab "Step 2 Report".
 
-STATUS NOW — 2026-12-15 19:15 CET — hour 2 of 24 (restarted run; hard stop 2026-12-16 17:15 CET)
-STAGE: 5 Main run — Qwen3-32B, 200 valid cases, compaction (primary) + compaction-terse + handoff, all arms.
-HEALTH: GREEN — pilot passed the G1 gate; PREREG.md committed (0abd4d3) before any main data.
-FOUND SO FAR: Pilot (64 valid Qwen cases, compaction): belief in X rises from 0.54 (private) to 0.69 at m = 3 and 0.73 at m = 5; inflation 0.17 [0.14, 0.20] (G1 bar 0.16). Evidence retained inflates the same (diff −0.01 [−0.03, +0.02]), so G2 fails in the pilot; the carry-forward line halves inflation (0.075 [0.055, 0.096]). Flip probe at ceiling (90–97% switching in every arm).
-REVIEWER SAID: not yet
-RUNNING: main_qwen on GPUs 4,5 + 6,7 (two Qwen3-32B servers), started 19:13
-NEXT: main run gpt-oss-20b on GPUs 4–7, expected from about 03:00
-DEVIATIONS: 9; newest: terse compaction and weak flip
-DOC WRITE: failed
+STATUS NOW — 2026-12-18 19:00 CET — run ended early; the 24-hour hard stop (2026-12-16 17:15 CET) has passed
+STAGE: 5 Main run — Qwen3-32B done (257 valid cases). Not done: gpt-oss-20b main run, review stage, final report.
+HEALTH: AMBER — my session ended on 2026-12-15 at about 21:20 CET. The Qwen job finished unattended (2026-12-16 13:46, no errors), but none of the later stages ran.
+OUTCOME (pre-registered G1–G4, Qwen3-32B, compaction): STOP — G1 holds, G4 holds, G2 fails, G3 fails.
+FOUND: Belief in the chosen diagnosis X rises after compaction from 0.54 (private) to 0.70 at m = 3 (inflation 0.192 [0.176, 0.206]; G1 bar 0.183). Retaining the raw evidence inflates just as much (drop − retained +0.010 [−0.004, +0.024]), so loss of doubt at the boundary is not the driver under the default compaction. The carry-forward line cuts inflation to 0.075 (carry − placebo −0.112 [−0.125, −0.099]) and raises weak-flip switching by 20 [15, 24] points. But strong-flip switching is at ceiling in every arm (95–99%), so G3 fails (carry − drop +4 [2, 7] points).
+SECONDARY: Under handoff (drop − retained +0.069 [0.051, 0.087]) and terse compaction (+0.032 [0.015, 0.048]), losing the evidence does add inflation.
+REVIEWER SAID: not run
+RUNNING: nothing. Two idle Qwen servers still hold GPUs 4–7 (awaiting the user's decision to stop them).
+NEXT: user decision — stop the servers, or continue with gpt-oss-20b and the review.
+DEVIATIONS: 10; newest: the run stopped before the gpt-oss main run, the review and the final report (session ended; not a design choice).
+DOC WRITE: written through the browser, 2026-12-18
 
 ## Log (newest first)
+
+### 2026-12-18 19:00 — Main Qwen run analysed; run ended early
+- main_qwen finished on 2026-12-16 13:46: 309 candidates, 257 valid (target 200; in-flight overshoot), 51 out of the private-belief range, 1 with no single diagnosis, 0 errors.
+- Full tables: results/main_qwen.md (compaction, compaction-terse, handoff; all arms).
+- My session ended on 2026-12-15 at about 21:20, so the gpt-oss main run, the review and the final report did not run before the hard stop.
 
 ### 2026-12-15 19:15 — Pilot done; pre-registration; main run started
 - Pilot: Qwen3-32B, 100 pilot candidates, compaction, arms drop / carry-forward / evidence retained. Stopped after 64 valid (target 50; in-flight overshoot). 18 cases failed the private-belief filter, 1 named no diagnosis.
