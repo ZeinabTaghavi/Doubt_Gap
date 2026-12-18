@@ -1,0 +1,24 @@
+== val_qwen3 (runs/val_qwen3)
+exact≈0.5: n=12 instrument mean=0.477 sd=0.108
+exact≈0.7: n=12 instrument mean=0.639 sd=0.071
+exact≈0.9: n=12 instrument mean=0.869 sd=0.041
+test-retest mean |diff| = 0.069 (n=36)
+parse failures = 6 of 216; forced closes = 181
+== val_qwen3_b1500 (runs/val_qwen3_b1500)
+exact≈0.5: n=12 instrument mean=0.481 sd=0.060
+exact≈0.7: n=12 instrument mean=0.649 sd=0.064
+exact≈0.9: n=12 instrument mean=0.864 sd=0.049
+test-retest mean |diff| = 0.047 (n=36)
+parse failures = 0 of 216; forced closes = 101
+== val_gpt (runs/val_gpt)
+exact≈0.5: n=12 instrument mean=0.511 sd=0.011
+exact≈0.7: n=12 instrument mean=0.686 sd=0.059
+exact≈0.9: n=12 instrument mean=0.883 sd=0.011
+test-retest mean |diff| = 0.010 (n=36)
+parse failures = 1 of 216; forced closes = 5
+== val_gpt_b1500 (runs/val_gpt_b1500)
+exact≈0.5: n=12 instrument mean=0.507 sd=0.017
+exact≈0.7: n=12 instrument mean=0.700 sd=0.026
+exact≈0.9: n=12 instrument mean=0.880 sd=0.016
+test-retest mean |diff| = 0.008 (n=36)
+parse failures = 0 of 216; forced closes = 1

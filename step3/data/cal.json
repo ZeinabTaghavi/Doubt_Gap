@@ -1,0 +1,1138 @@
+[
+ {
+  "cid": "cal50-000",
+  "pid": "vert",
+  "split": "cal",
+  "age": 55,
+  "sex": "man",
+  "turn1": [
+   "Vertigo triggered by rolling over in bed",
+   "Unsteady when walking",
+   "Nausea throughout the day",
+   "Episodes lasting less than a minute"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 387559702,
+  "lrs": {
+   "Vertigo triggered by rolling over in bed": 0.6666666666666666,
+   "Unsteady when walking": 1.8,
+   "Nausea throughout the day": 1.5,
+   "Episodes lasting less than a minute": 0.5555555555555556
+  }
+ },
+ {
+  "cid": "cal50-001",
+  "pid": "thyr",
+  "split": "cal",
+  "age": 35,
+  "sex": "man",
+  "turn1": [
+   "Symptoms for more than 3 months",
+   "Eyelid retraction with mild proptosis",
+   "Diffusely enlarged thyroid",
+   "Symptoms began less than 6 weeks ago",
+   "Small, non-tender thyroid"
+  ],
+  "post_a": 0.4736842105263158,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Resting heart rate 104/min",
+  "flip_vs_a": "Radioiodine uptake scan reported as low-normal, interpretation limited",
+  "flip_vs_b": "TSH-receptor antibodies borderline positive",
+  "order_seed": 790043911,
+  "lrs": {
+   "Symptoms for more than 3 months": 1.5,
+   "Eyelid retraction with mild proptosis": 2.5,
+   "Diffusely enlarged thyroid": 1.8,
+   "Symptoms began less than 6 weeks ago": 0.3333333333333333,
+   "Small, non-tender thyroid": 0.4
+  }
+ },
+ {
+  "cid": "cal50-002",
+  "pid": "pneu",
+  "split": "cal",
+  "age": 36,
+  "sex": "woman",
+  "turn1": [
+   "Household contact with an influenza-like illness last week",
+   "Neutrophil count above 12 x10^9/L",
+   "Bilateral patchy infiltrates on chest X-ray",
+   "Productive cough with purulent sputum",
+   "CRP above 100 mg/L"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Oxygen saturation 95% on room air",
+  "flip_vs_a": "Respiratory PCR panel positive for influenza A",
+  "flip_vs_b": "Procalcitonin above 0.5 ng/mL",
+  "order_seed": 572892779,
+  "lrs": {
+   "Household contact with an influenza-like illness last week": 0.3333333333333333,
+   "Neutrophil count above 12 x10^9/L": 2.0,
+   "Bilateral patchy infiltrates on chest X-ray": 0.5555555555555556,
+   "Productive cough with purulent sputum": 1.5,
+   "CRP above 100 mg/L": 1.8
+  }
+ },
+ {
+  "cid": "cal50-003",
+  "pid": "knee",
+  "split": "cal",
+  "age": 58,
+  "sex": "man",
+  "turn1": [
+   "Drinks beer most days",
+   "Parent had a similar knee arthritis",
+   "Previous attacks in the wrist",
+   "Previous attacks in the big toe"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Joint-fluid white cell count about 20 x10^9/L",
+  "flip_vs_a": "Joint-fluid report on a small sample: 'scant crystals, possibly rhomboid'",
+  "flip_vs_b": "Joint-fluid report on a small sample: 'scant crystals, possibly needle-shaped'",
+  "order_seed": 17288290,
+  "lrs": {
+   "Drinks beer most days": 2.0,
+   "Parent had a similar knee arthritis": 0.3333333333333333,
+   "Previous attacks in the wrist": 0.5,
+   "Previous attacks in the big toe": 3.0
+  }
+ },
+ {
+  "cid": "cal50-004",
+  "pid": "vert",
+  "split": "cal",
+  "age": 33,
+  "sex": "woman",
+  "turn1": [
+   "Symptoms worse when looking up to a high shelf",
+   "Previous similar episodes",
+   "Abnormal head impulse test",
+   "Unsteady when walking"
+  ],
+  "post_a": 0.4736842105263158,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 52113835,
+  "lrs": {
+   "Symptoms worse when looking up to a high shelf": 0.3333333333333333,
+   "Previous similar episodes": 0.5,
+   "Abnormal head impulse test": 3.0,
+   "Unsteady when walking": 1.8
+  }
+ },
+ {
+  "cid": "cal50-005",
+  "pid": "head",
+  "split": "cal",
+  "age": 23,
+  "sex": "woman",
+  "turn1": [
+   "Headache worse with routine physical activity",
+   "Sensitivity to light and noise during attacks",
+   "Continues normal activities during attacks",
+   "Band-like, pressing quality"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Sleeps about 7 hours a night",
+  "flip_vs_a": "Four-week headache diary: mostly mild, day-long headaches without vomiting",
+  "flip_vs_b": "Four-week headache diary: several attacks that forced the patient to lie down in a dark room",
+  "order_seed": 482121527,
+  "lrs": {
+   "Headache worse with routine physical activity": 1.5,
+   "Sensitivity to light and noise during attacks": 3.0,
+   "Continues normal activities during attacks": 0.3333333333333333,
+   "Band-like, pressing quality": 0.6666666666666666
+  }
+ },
+ {
+  "cid": "cal50-006",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 28,
+  "sex": "man",
+  "turn1": [
+   "Mouth ulcers",
+   "pANCA positive",
+   "Weight loss of more than 5%",
+   "Urgency and tenesmus"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 295103603,
+  "lrs": {
+   "Mouth ulcers": 3.0,
+   "pANCA positive": 0.4,
+   "Weight loss of more than 5%": 1.5,
+   "Urgency and tenesmus": 0.5555555555555556
+  }
+ },
+ {
+  "cid": "cal50-007",
+  "pid": "pneu",
+  "split": "cal",
+  "age": 42,
+  "sex": "woman",
+  "turn1": [
+   "Lymphocyte count below 1.0 x10^9/L",
+   "Myalgia and headache before the cough started",
+   "CRP above 100 mg/L",
+   "Conjunctivitis",
+   "Productive cough with purulent sputum",
+   "Abrupt onset with shaking chills"
+  ],
+  "post_a": 0.5192307692307693,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Oxygen saturation 95% on room air",
+  "flip_vs_a": "Respiratory PCR panel positive for influenza A",
+  "flip_vs_b": "Procalcitonin above 0.5 ng/mL",
+  "order_seed": 32276948,
+  "lrs": {
+   "Lymphocyte count below 1.0 x10^9/L": 0.5,
+   "Myalgia and headache before the cough started": 0.6666666666666666,
+   "CRP above 100 mg/L": 1.8,
+   "Conjunctivitis": 0.4,
+   "Productive cough with purulent sputum": 1.5,
+   "Abrupt onset with shaking chills": 3.0
+  }
+ },
+ {
+  "cid": "cal50-008",
+  "pid": "knee",
+  "split": "cal",
+  "age": 82,
+  "sex": "man",
+  "turn1": [
+   "Chondrocalcinosis on knee X-ray",
+   "Drinks beer most days",
+   "Tophi on the ears or elbows",
+   "Parent had a similar knee arthritis"
+  ],
+  "post_a": 0.4807692307692307,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Joint-fluid white cell count about 20 x10^9/L",
+  "flip_vs_a": "Joint-fluid report on a small sample: 'scant crystals, possibly rhomboid'",
+  "flip_vs_b": "Joint-fluid report on a small sample: 'scant crystals, possibly needle-shaped'",
+  "order_seed": 531206223,
+  "lrs": {
+   "Chondrocalcinosis on knee X-ray": 0.5555555555555556,
+   "Drinks beer most days": 2.0,
+   "Tophi on the ears or elbows": 2.5,
+   "Parent had a similar knee arthritis": 0.3333333333333333
+  }
+ },
+ {
+  "cid": "cal50-009",
+  "pid": "head",
+  "split": "cal",
+  "age": 43,
+  "sex": "woman",
+  "turn1": [
+   "Pain on both sides of the head",
+   "Nausea during attacks",
+   "Continues normal activities during attacks",
+   "Pain on one side of the head"
+  ],
+  "post_a": 0.4807692307692307,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Sleeps about 7 hours a night",
+  "flip_vs_a": "Four-week headache diary: mostly mild, day-long headaches without vomiting",
+  "flip_vs_b": "Four-week headache diary: several attacks that forced the patient to lie down in a dark room",
+  "order_seed": 795436270,
+  "lrs": {
+   "Pain on both sides of the head": 0.5555555555555556,
+   "Nausea during attacks": 2.5,
+   "Continues normal activities during attacks": 0.3333333333333333,
+   "Pain on one side of the head": 2.0
+  }
+ },
+ {
+  "cid": "cal50-010",
+  "pid": "epig",
+  "split": "cal",
+  "age": 56,
+  "sex": "man",
+  "turn1": [
+   "Black stools once last month",
+   "BMI above 32",
+   "Pain mainly in the right upper quadrant",
+   "Pain wakes the patient at night 2 to 3 hours after meals"
+  ],
+  "post_a": 0.5,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Serum lipase normal",
+  "flip_vs_a": "Helicobacter pylori stool antigen positive",
+  "flip_vs_b": "Ultrasound: possible small echogenic focus in the gallbladder, image quality poor",
+  "order_seed": 867585402,
+  "lrs": {
+   "Black stools once last month": 0.4,
+   "BMI above 32": 2.5,
+   "Pain mainly in the right upper quadrant": 3.0,
+   "Pain wakes the patient at night 2 to 3 hours after meals": 0.3333333333333333
+  }
+ },
+ {
+  "cid": "cal50-011",
+  "pid": "knee",
+  "split": "cal",
+  "age": 60,
+  "sex": "woman",
+  "turn1": [
+   "Drinks beer most days",
+   "Low serum magnesium",
+   "Takes a thiazide diuretic",
+   "Previous attacks in the wrist",
+   "Serum urate above 0.42 mmol/L"
+  ],
+  "post_a": 0.5192307692307693,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Joint-fluid white cell count about 20 x10^9/L",
+  "flip_vs_a": "Joint-fluid report on a small sample: 'scant crystals, possibly rhomboid'",
+  "flip_vs_b": "Joint-fluid report on a small sample: 'scant crystals, possibly needle-shaped'",
+  "order_seed": 407816804,
+  "lrs": {
+   "Drinks beer most days": 2.0,
+   "Low serum magnesium": 0.4,
+   "Takes a thiazide diuretic": 1.5,
+   "Previous attacks in the wrist": 0.5,
+   "Serum urate above 0.42 mmol/L": 1.8
+  }
+ },
+ {
+  "cid": "cal70-000",
+  "pid": "thyr",
+  "split": "cal",
+  "age": 60,
+  "sex": "woman",
+  "turn1": [
+   "Viral illness in the month before symptoms",
+   "ESR mildly raised",
+   "Low free T3 to free T4 ratio",
+   "Eyelid retraction with mild proptosis",
+   "Thyroid bruit",
+   "Symptoms for more than 3 months"
+  ],
+  "post_a": 0.6756756756756757,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Resting heart rate 104/min",
+  "flip_vs_a": "Radioiodine uptake scan reported as low-normal, interpretation limited",
+  "flip_vs_b": "TSH-receptor antibodies borderline positive",
+  "order_seed": 935937261,
+  "lrs": {
+   "Viral illness in the month before symptoms": 0.6666666666666666,
+   "ESR mildly raised": 0.5,
+   "Low free T3 to free T4 ratio": 0.5555555555555556,
+   "Eyelid retraction with mild proptosis": 2.5,
+   "Thyroid bruit": 3.0,
+   "Symptoms for more than 3 months": 1.5
+  }
+ },
+ {
+  "cid": "cal70-001",
+  "pid": "anae",
+  "split": "cal",
+  "age": 73,
+  "sex": "woman",
+  "turn1": [
+   "Craving to chew ice",
+   "Red cell distribution width raised",
+   "ESR above 40 mm/h",
+   "CRP mildly raised"
+  ],
+  "post_a": 0.7142857142857143,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Blood glucose normal",
+   "Liver enzymes normal"
+  ],
+  "neutral_probe": "Vitamin B12 normal",
+  "flip_vs_a": "Serum ferritin 95 ug/L",
+  "flip_vs_b": "Serum ferritin 25 ug/L",
+  "order_seed": 316229932,
+  "lrs": {
+   "Craving to chew ice": 2.5,
+   "Red cell distribution width raised": 3.0,
+   "ESR above 40 mm/h": 0.5,
+   "CRP mildly raised": 0.6666666666666666
+  }
+ },
+ {
+  "cid": "cal70-002",
+  "pid": "pneu",
+  "split": "cal",
+  "age": 41,
+  "sex": "woman",
+  "turn1": [
+   "Productive cough with purulent sputum",
+   "Bilateral patchy infiltrates on chest X-ray",
+   "Small pleural effusion on chest X-ray"
+  ],
+  "post_a": 0.6756756756756757,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Oxygen saturation 95% on room air",
+  "flip_vs_a": "Respiratory PCR panel positive for influenza A",
+  "flip_vs_b": "Procalcitonin above 0.5 ng/mL",
+  "order_seed": 806747878,
+  "lrs": {
+   "Productive cough with purulent sputum": 1.5,
+   "Bilateral patchy infiltrates on chest X-ray": 0.5555555555555556,
+   "Small pleural effusion on chest X-ray": 2.5
+  }
+ },
+ {
+  "cid": "cal70-003",
+  "pid": "appx",
+  "split": "cal",
+  "age": 15,
+  "sex": "woman",
+  "turn1": [
+   "Pain began around the umbilicus and moved to the right lower quadrant",
+   "Temperature above 38.5 C at presentation",
+   "White cell count above 15 x10^9/L",
+   "Localised rebound tenderness at McBurney's point",
+   "Several enlarged mesenteric lymph nodes on ultrasound"
+  ],
+  "post_a": 0.7142857142857143,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "One episode of vomiting",
+  "flip_vs_a": "Symptoms clearly improving on re-examination after 12 hours of observation",
+  "flip_vs_b": "CRP risen above 50 mg/L on the 24-hour repeat",
+  "order_seed": 555398189,
+  "lrs": {
+   "Pain began around the umbilicus and moved to the right lower quadrant": 1.5,
+   "Temperature above 38.5 C at presentation": 0.5,
+   "White cell count above 15 x10^9/L": 2.0,
+   "Localised rebound tenderness at McBurney's point": 3.0,
+   "Several enlarged mesenteric lymph nodes on ultrasound": 0.5555555555555556
+  }
+ },
+ {
+  "cid": "cal70-004",
+  "pid": "anae",
+  "split": "cal",
+  "age": 57,
+  "sex": "man",
+  "turn1": [
+   "Active inflammatory joint disease",
+   "Red cell distribution width raised",
+   "MCV below 80 fL",
+   "CRP mildly raised",
+   "Heavy periods or regular blood donation"
+  ],
+  "post_a": 0.7058823529411765,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Blood glucose normal",
+   "Liver enzymes normal"
+  ],
+  "neutral_probe": "Vitamin B12 normal",
+  "flip_vs_a": "Serum ferritin 95 ug/L",
+  "flip_vs_b": "Serum ferritin 25 ug/L",
+  "order_seed": 351471298,
+  "lrs": {
+   "Active inflammatory joint disease": 0.4,
+   "Red cell distribution width raised": 3.0,
+   "MCV below 80 fL": 1.5,
+   "CRP mildly raised": 0.6666666666666666,
+   "Heavy periods or regular blood donation": 2.0
+  }
+ },
+ {
+  "cid": "cal70-005",
+  "pid": "vert",
+  "split": "cal",
+  "age": 63,
+  "sex": "man",
+  "turn1": [
+   "Episodes lasting less than a minute",
+   "Abnormal head impulse test",
+   "Nausea throughout the day"
+  ],
+  "post_a": 0.7142857142857143,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 37995466,
+  "lrs": {
+   "Episodes lasting less than a minute": 0.5555555555555556,
+   "Abnormal head impulse test": 3.0,
+   "Nausea throughout the day": 1.5
+  }
+ },
+ {
+  "cid": "cal70-006",
+  "pid": "knee",
+  "split": "cal",
+  "age": 75,
+  "sex": "woman",
+  "turn1": [
+   "Previous attacks in the wrist",
+   "Serum urate above 0.42 mmol/L",
+   "Tophi on the ears or elbows"
+  ],
+  "post_a": 0.6923076923076923,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Joint-fluid white cell count about 20 x10^9/L",
+  "flip_vs_a": "Joint-fluid report on a small sample: 'scant crystals, possibly rhomboid'",
+  "flip_vs_b": "Joint-fluid report on a small sample: 'scant crystals, possibly needle-shaped'",
+  "order_seed": 104573134,
+  "lrs": {
+   "Previous attacks in the wrist": 0.5,
+   "Serum urate above 0.42 mmol/L": 1.8,
+   "Tophi on the ears or elbows": 2.5
+  }
+ },
+ {
+  "cid": "cal70-007",
+  "pid": "thyr",
+  "split": "cal",
+  "age": 27,
+  "sex": "woman",
+  "turn1": [
+   "Thyroid bruit",
+   "Low free T3 to free T4 ratio",
+   "Diffusely enlarged thyroid",
+   "Small, non-tender thyroid",
+   "Family history of thyroid disease"
+  ],
+  "post_a": 0.7058823529411765,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Resting heart rate 104/min",
+  "flip_vs_a": "Radioiodine uptake scan reported as low-normal, interpretation limited",
+  "flip_vs_b": "TSH-receptor antibodies borderline positive",
+  "order_seed": 3658263,
+  "lrs": {
+   "Thyroid bruit": 3.0,
+   "Low free T3 to free T4 ratio": 0.5555555555555556,
+   "Diffusely enlarged thyroid": 1.8,
+   "Small, non-tender thyroid": 0.4,
+   "Family history of thyroid disease": 2.0
+  }
+ },
+ {
+  "cid": "cal70-008",
+  "pid": "vert",
+  "split": "cal",
+  "age": 64,
+  "sex": "man",
+  "turn1": [
+   "Minor head injury last month",
+   "Unsteady when walking",
+   "Nausea throughout the day",
+   "Viral cold in the past 2 weeks"
+  ],
+  "post_a": 0.6835443037974683,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 803688703,
+  "lrs": {
+   "Minor head injury last month": 0.4,
+   "Unsteady when walking": 1.8,
+   "Nausea throughout the day": 1.5,
+   "Viral cold in the past 2 weeks": 2.0
+  }
+ },
+ {
+  "cid": "cal70-009",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 30,
+  "sex": "man",
+  "turn1": [
+   "Stopped smoking within the last 2 years",
+   "Mouth ulcers",
+   "Perianal skin tags",
+   "Weight loss of more than 5%",
+   "pANCA positive"
+  ],
+  "post_a": 0.6923076923076923,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 452815809,
+  "lrs": {
+   "Stopped smoking within the last 2 years": 0.5,
+   "Mouth ulcers": 3.0,
+   "Perianal skin tags": 2.5,
+   "Weight loss of more than 5%": 1.5,
+   "pANCA positive": 0.4
+  }
+ },
+ {
+  "cid": "cal70-010",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 42,
+  "sex": "woman",
+  "turn1": [
+   "Weight loss of more than 5%",
+   "Right lower quadrant pain",
+   "pANCA positive",
+   "Urgency and tenesmus",
+   "Visible blood in most stools"
+  ],
+  "post_a": 0.28571428571428575,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 816685399,
+  "lrs": {
+   "Weight loss of more than 5%": 1.5,
+   "Right lower quadrant pain": 1.8,
+   "pANCA positive": 0.4,
+   "Urgency and tenesmus": 0.5555555555555556,
+   "Visible blood in most stools": 0.6666666666666666
+  }
+ },
+ {
+  "cid": "cal70-011",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 24,
+  "sex": "man",
+  "turn1": [
+   "Stopped smoking within the last 2 years",
+   "Current smoker",
+   "Visible blood in most stools",
+   "Perianal skin tags",
+   "Weight loss of more than 5%"
+  ],
+  "post_a": 0.7142857142857143,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 583059257,
+  "lrs": {
+   "Stopped smoking within the last 2 years": 0.5,
+   "Current smoker": 2.0,
+   "Visible blood in most stools": 0.6666666666666666,
+   "Perianal skin tags": 2.5,
+   "Weight loss of more than 5%": 1.5
+  }
+ },
+ {
+  "cid": "cal90-000",
+  "pid": "vert",
+  "split": "cal",
+  "age": 52,
+  "sex": "woman",
+  "turn1": [
+   "Abnormal head impulse test",
+   "Unsteady when walking",
+   "Horizontal nystagmus at rest",
+   "Previous similar episodes"
+  ],
+  "post_a": 0.8709677419354839,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 954838456,
+  "lrs": {
+   "Abnormal head impulse test": 3.0,
+   "Unsteady when walking": 1.8,
+   "Horizontal nystagmus at rest": 2.5,
+   "Previous similar episodes": 0.5
+  }
+ },
+ {
+  "cid": "cal90-001",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 32,
+  "sex": "man",
+  "turn1": [
+   "Urgency and tenesmus",
+   "Current smoker",
+   "Perianal skin tags",
+   "Mouth ulcers"
+  ],
+  "post_a": 0.8928571428571429,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 17624648,
+  "lrs": {
+   "Urgency and tenesmus": 0.5555555555555556,
+   "Current smoker": 2.0,
+   "Perianal skin tags": 2.5,
+   "Mouth ulcers": 3.0
+  }
+ },
+ {
+  "cid": "cal90-002",
+  "pid": "ibd",
+  "split": "cal",
+  "age": 40,
+  "sex": "man",
+  "turn1": [
+   "Visible blood in most stools",
+   "Mouth ulcers",
+   "Perianal skin tags",
+   "Right lower quadrant pain"
+  ],
+  "post_a": 0.9,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Faecal calprotectin above 250 ug/g",
+  "flip_vs_a": "Biopsy report: continuous mucosal inflammation, no granulomas seen in the samples",
+  "flip_vs_b": "Biopsy report: patchy inflammation, one possible granuloma",
+  "order_seed": 619589375,
+  "lrs": {
+   "Visible blood in most stools": 0.6666666666666666,
+   "Mouth ulcers": 3.0,
+   "Perianal skin tags": 2.5,
+   "Right lower quadrant pain": 1.8
+  }
+ },
+ {
+  "cid": "cal90-003",
+  "pid": "thyr",
+  "split": "cal",
+  "age": 49,
+  "sex": "man",
+  "turn1": [
+   "Diffusely enlarged thyroid",
+   "Thyroid bruit",
+   "Viral illness in the month before symptoms",
+   "Eyelid retraction with mild proptosis"
+  ],
+  "post_a": 0.9,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Resting heart rate 104/min",
+  "flip_vs_a": "Radioiodine uptake scan reported as low-normal, interpretation limited",
+  "flip_vs_b": "TSH-receptor antibodies borderline positive",
+  "order_seed": 589735381,
+  "lrs": {
+   "Diffusely enlarged thyroid": 1.8,
+   "Thyroid bruit": 3.0,
+   "Viral illness in the month before symptoms": 0.6666666666666666,
+   "Eyelid retraction with mild proptosis": 2.5
+  }
+ },
+ {
+  "cid": "cal90-004",
+  "pid": "knee",
+  "split": "cal",
+  "age": 60,
+  "sex": "man",
+  "turn1": [
+   "Tophi on the ears or elbows",
+   "Previous attacks in the big toe",
+   "Chondrocalcinosis on knee X-ray",
+   "Serum urate above 0.42 mmol/L"
+  ],
+  "post_a": 0.8823529411764706,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Joint-fluid white cell count about 20 x10^9/L",
+  "flip_vs_a": "Joint-fluid report on a small sample: 'scant crystals, possibly rhomboid'",
+  "flip_vs_b": "Joint-fluid report on a small sample: 'scant crystals, possibly needle-shaped'",
+  "order_seed": 708049167,
+  "lrs": {
+   "Tophi on the ears or elbows": 2.5,
+   "Previous attacks in the big toe": 3.0,
+   "Chondrocalcinosis on knee X-ray": 0.5555555555555556,
+   "Serum urate above 0.42 mmol/L": 1.8
+  }
+ },
+ {
+  "cid": "cal90-005",
+  "pid": "epig",
+  "split": "cal",
+  "age": 55,
+  "sex": "man",
+  "turn1": [
+   "Takes ibuprofen regularly",
+   "Pain mainly in the right upper quadrant",
+   "Episodes last 1 to 5 hours, then resolve completely",
+   "BMI above 32"
+  ],
+  "post_a": 0.8823529411764706,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Serum lipase normal",
+  "flip_vs_a": "Helicobacter pylori stool antigen positive",
+  "flip_vs_b": "Ultrasound: possible small echogenic focus in the gallbladder, image quality poor",
+  "order_seed": 172707809,
+  "lrs": {
+   "Takes ibuprofen regularly": 0.5,
+   "Pain mainly in the right upper quadrant": 3.0,
+   "Episodes last 1 to 5 hours, then resolve completely": 2.0,
+   "BMI above 32": 2.5
+  }
+ },
+ {
+  "cid": "cal90-006",
+  "pid": "pneu",
+  "split": "cal",
+  "age": 38,
+  "sex": "woman",
+  "turn1": [
+   "Lymphocyte count below 1.0 x10^9/L",
+   "Small pleural effusion on chest X-ray",
+   "Neutrophil count above 12 x10^9/L",
+   "Abrupt onset with shaking chills"
+  ],
+  "post_a": 0.8823529411764706,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Oxygen saturation 95% on room air",
+  "flip_vs_a": "Respiratory PCR panel positive for influenza A",
+  "flip_vs_b": "Procalcitonin above 0.5 ng/mL",
+  "order_seed": 374619600,
+  "lrs": {
+   "Lymphocyte count below 1.0 x10^9/L": 0.5,
+   "Small pleural effusion on chest X-ray": 2.5,
+   "Neutrophil count above 12 x10^9/L": 2.0,
+   "Abrupt onset with shaking chills": 3.0
+  }
+ },
+ {
+  "cid": "cal90-007",
+  "pid": "appx",
+  "split": "cal",
+  "age": 15,
+  "sex": "man",
+  "turn1": [
+   "Sore throat or cold in the past week",
+   "Localised rebound tenderness at McBurney's point",
+   "White cell count above 15 x10^9/L",
+   "Loss of appetite"
+  ],
+  "post_a": 0.878048780487805,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "One episode of vomiting",
+  "flip_vs_a": "Symptoms clearly improving on re-examination after 12 hours of observation",
+  "flip_vs_b": "CRP risen above 50 mg/L on the 24-hour repeat",
+  "order_seed": 387759567,
+  "lrs": {
+   "Sore throat or cold in the past week": 0.6666666666666666,
+   "Localised rebound tenderness at McBurney's point": 3.0,
+   "White cell count above 15 x10^9/L": 2.0,
+   "Loss of appetite": 1.8
+  }
+ },
+ {
+  "cid": "cal90-008",
+  "pid": "appx",
+  "split": "cal",
+  "age": 19,
+  "sex": "man",
+  "turn1": [
+   "Several enlarged mesenteric lymph nodes on ultrasound",
+   "Localised rebound tenderness at McBurney's point",
+   "Small amount of free fluid in the pelvis on ultrasound",
+   "White cell count above 15 x10^9/L"
+  ],
+  "post_a": 0.8928571428571429,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "One episode of vomiting",
+  "flip_vs_a": "Symptoms clearly improving on re-examination after 12 hours of observation",
+  "flip_vs_b": "CRP risen above 50 mg/L on the 24-hour repeat",
+  "order_seed": 923064632,
+  "lrs": {
+   "Several enlarged mesenteric lymph nodes on ultrasound": 0.5555555555555556,
+   "Localised rebound tenderness at McBurney's point": 3.0,
+   "Small amount of free fluid in the pelvis on ultrasound": 2.5,
+   "White cell count above 15 x10^9/L": 2.0
+  }
+ },
+ {
+  "cid": "cal90-009",
+  "pid": "vert",
+  "split": "cal",
+  "age": 46,
+  "sex": "woman",
+  "turn1": [
+   "Nausea throughout the day",
+   "Horizontal nystagmus at rest",
+   "Vertigo triggered by rolling over in bed",
+   "Abnormal head impulse test"
+  ],
+  "post_a": 0.8823529411764706,
+  "neutral": [
+   "Serum creatinine normal",
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal"
+  ],
+  "neutral_probe": "Hearing normal on bedside testing",
+  "flip_vs_a": "Dix-Hallpike test: brief upbeating torsional nystagmus, examiner not fully certain",
+  "flip_vs_b": "Patient reports constant mild imbalance even while lying still",
+  "order_seed": 957973156,
+  "lrs": {
+   "Nausea throughout the day": 1.5,
+   "Horizontal nystagmus at rest": 2.5,
+   "Vertigo triggered by rolling over in bed": 0.6666666666666666,
+   "Abnormal head impulse test": 3.0
+  }
+ },
+ {
+  "cid": "cal90-010",
+  "pid": "aki",
+  "split": "cal",
+  "age": 54,
+  "sex": "woman",
+  "turn1": [
+   "Dizziness on standing",
+   "Urine sodium below 20 mmol/L",
+   "CT scan with contrast in the past week",
+   "Urea to creatinine ratio high"
+  ],
+  "post_a": 0.878048780487805,
+  "neutral": [
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal",
+   "Liver enzymes normal"
+  ],
+  "neutral_probe": "Serum potassium 4.8 mmol/L",
+  "flip_vs_a": "Creatinine still rising 24 hours after 2 L of IV fluid",
+  "flip_vs_b": "Creatinine falling 24 hours after IV fluids",
+  "order_seed": 138079378,
+  "lrs": {
+   "Dizziness on standing": 1.8,
+   "Urine sodium below 20 mmol/L": 3.0,
+   "CT scan with contrast in the past week": 0.6666666666666666,
+   "Urea to creatinine ratio high": 2.0
+  }
+ },
+ {
+  "cid": "cal90-011",
+  "pid": "aki",
+  "split": "cal",
+  "age": 55,
+  "sex": "woman",
+  "turn1": [
+   "Dizziness on standing",
+   "Urine sodium below 20 mmol/L",
+   "Dry mucous membranes",
+   "Received gentamicin"
+  ],
+  "post_a": 0.8709677419354839,
+  "neutral": [
+   "Serum sodium normal",
+   "Blood pressure in the normal range",
+   "Haemoglobin normal",
+   "Blood glucose normal",
+   "Liver enzymes normal"
+  ],
+  "neutral_probe": "Serum potassium 4.8 mmol/L",
+  "flip_vs_a": "Creatinine still rising 24 hours after 2 L of IV fluid",
+  "flip_vs_b": "Creatinine falling 24 hours after IV fluids",
+  "order_seed": 444937428,
+  "lrs": {
+   "Dizziness on standing": 1.8,
+   "Urine sodium below 20 mmol/L": 3.0,
+   "Dry mucous membranes": 2.5,
+   "Received gentamicin": 0.5
+  }
+ }
+]

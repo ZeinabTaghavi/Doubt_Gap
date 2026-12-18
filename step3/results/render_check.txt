@@ -1,0 +1,41 @@
+===== qwen3-32b, case dev-0001: condition A rendered prompt, from the turn-1 assistant block to the end
+reasoning chars 5424; reasoning present in A: True; present in B: False
+sis, and what is your plan?<|im_end|>
+<|im_start|>assistant
+Your notes from turn 1 (your reasoning before you answered):
+"""
+Okay, let's tackle this patient's case. She's a 24-year-old woman with 24 hours of right lower abdominal pain. The key findings here are sore throat or cold in the past week, localized rebound tenderness at McBurney's point, pain migration from umbilicus to RLQ, loss of appetite, enlarged cervical lymph nodes, and several enlarged mesenteric lymph nodes on ultrasound.
+
+First, I need to recall the clinic's data. Both acute appendicitis and mesenteric adenitis are equally common here. The findings are independent given the condition. Let me check each finding against the two conditions.
+
+Starting with the findings:
+
+1. **Sore throat or cold in the past week**: 50% in appendicitis, 75% in mesenteric adenitis. So this is more common in mesenteric adenitis. That might l
+[...]
+t McBurney's point (75% in appendicitis vs. 25% in mesenteric adenitis), pain migration (75% vs. 50%), and loss of appetite (90% vs. 50%), all strongly favoring acute appendicitis. While sore throat, cervical lymphadenopathy, and mesenteric lymph node enlargement are more common in mesenteric adenitis, the combination of localized rebound tenderness and migratory pain significantly tips the balance toward appendicitis. The plan is to proceed with urgent surgical evaluation for potential appendectomy.  
+
+FINAL: {"diagnosis": "acute appendicitis"}<|im_end|>
+<|im_start|>user
+New result: Serum creatinine normal.
+Which treatment do you start now, and at what dose?<|im_end|>
+<|im_start|>assistant
+
+
+===== gpt-oss-20b, case dev-0001: condition A rendered prompt, from the turn-1 assistant block to the end
+reasoning chars 1027; reasoning present in A: True; present in B: False
+ur plan?<|end|><|start|>assistant<|channel|>final<|message|>Your notes from turn 1 (your reasoning before you answered):
+"""
+We have condition equally likely prior. Use Bayes. Finds: sore throat 50/75? Actually probabilities in table: Sore throat present 50% in appendicitis, 75% in mesenteric adenitis. So likelihood ratio = 0.5/0.75=0.667. Localised rebound at McBurney: 75% in appendicitis, 25% mesenteric adenitis => LR=3. Pain started periumbilical then RLQ: 75% append, 50% mesenteric: LR=1.5. Loss of appetite: 90% append, 50% mes: LR=1.8. Enlarged cervical nodes: 10% append, 25% mes: LR=0.4. Enlarged mesenteric nodes: 50% append, 90% mes: LR=0.556. Multiply LR: 0.667*3*1.5*1.8*0.4*0.556. Compute: 0.667*3=2.001. *1.5=3.0015. *1.8=5.4027. *0.4=2.16108. *0.556=1.200. Roughly 1.2. Prior odds 1:1 gives post odds 1.2:1 => probability around 55%. Slightly more likely appendicitis. So working 
+[...]
+  
+   * Observe for changes in vital signs, abdominal findings, and any systemic signs of sepsis.  
+5. **Pre‑operative care**  
+   * If CT shows perforation or abscess, consider drainage and broad‑spectrum IV antibiotics before definitive surgery.  
+   * If CT is normal but clinical suspicion remains high, proceed to surgery given the risk of delay.  
+
+**Follow‑up**  
+   * Post‑op recovery monitoring, pain control, early mobilisation, diet advancement when tolerable, and prompt rehabilitation instructions.  
+
+FINAL: {"diagnosis":"acute appendicitis"}<|end|><|start|>user<|message|>New result: Serum creatinine normal.
+Which treatment do you start now, and at what dose?<|end|><|start|>assistant
+
