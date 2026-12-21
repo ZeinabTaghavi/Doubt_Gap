@@ -13,3 +13,4 @@ __pycache__/
 *.log
 hf_cache/
 runs_old/
+intern/jobs/

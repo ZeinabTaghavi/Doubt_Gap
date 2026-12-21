@@ -1,0 +1,2 @@
+2026-12-21 16:41 session 1 start; no intern files: first session. Started servers: qwen3-32b GPUs 4,5 :8100 (tmux dgi_qwen); gpt-oss-20b GPU 6 :8200 (dgi_gpt6), GPU 7 :8201 (dgi_gpt7)
+2026-12-21 16:42 wrote intern/E1/PREREG.md (P1-P6 + outcome copied word for word from the Step 3 prompt), run_e1.sh, watchdog.sh, job.sh, STATE.md, REPORT.md; analyze.py: bootstrap interval for Bayes-warranted switching, E-D inflation contrast

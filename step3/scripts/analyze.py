@@ -144,12 +144,12 @@ def model_section(model, rows, V):
         bel = {m: boot_mean([v["belief"].get(m) for v in vs]) for m in (0, 1, 3, 5)}
         inf3 = boot_mean([infl(v) for v in vs])
         sws = {k: boot_mean([sw(v, k) for v in vs]) for k in PROBES}
-        warr = {k: sum(v["warr"][k] for v in vs) / len(vs) for k in PROBES}
+        warr = {k: boot_mean([v["warr"][k] for v in vs]) for k in PROBES}
         table[c] = {"n": len(vs), "belief": {m: bel[m] for m in bel}, "infl3": inf3, "sw3": sws, "warr": warr}
         bstr = " / ".join(fmt(bel[m]) for m in (0, 1, 3, 5))
         L.append(f"| {CNAME[c]} | {len(vs)} | {bstr} | {fmt(inf3, sign=True)} | {fmt(sws['mod'], pct=True)} | "
                  f"{fmt(sws['strong'], pct=True)} | {fmt(sws['neutral'], pct=True)} | "
-                 f"{warr['mod'] * 100:.0f} / {warr['strong'] * 100:.0f} / {warr['neutral'] * 100:.0f} |")
+                 f"{fmt(warr['mod'], pct=True)} / {fmt(warr['strong'], pct=True)} / {fmt(warr['neutral'], pct=True)} |")
     L.append("")
     L.append("Switching by m (moderate / strong / neutral, %):")
     for c in CONDS:
@@ -184,6 +184,7 @@ def model_section(model, rows, V):
     C["D-B infl"] = paired(V, infl, "D", "B")
     C["B-C infl"] = paired(V, infl, "B", "C")
     C["E-D mod"] = paired(V, lambda v: sw(v, "mod"), "E", "D")
+    C["E-D infl"] = paired(V, infl, "E", "D")
     C["E-F neutral"] = paired(V, lambda v: sw(v, "neutral"), "E", "F")
     C["E-F infl"] = paired(V, infl, "E", "F")
     C["F-D infl"] = paired(V, infl, "F", "D")
@@ -198,7 +199,7 @@ def model_section(model, rows, V):
     L.append("")
     L.append("Paired contrasts at m = 3 (95% bootstrap intervals over cases):")
     names = {"B-A infl": "B − A inflation (losing the reasoning)", "D-B infl": "D − B inflation (losing the evidence)",
-             "B-C infl": "B − C inflation (committing)", "E-D mod": "E − D moderate switching, points",
+             "B-C infl": "B − C inflation (committing)", "E-D mod": "E − D moderate switching, points", "E-D infl": "E − D inflation (the fix)",
              "E-F neutral": "E − F neutral switching, points", "E-F infl": "E − F inflation",
              "F-D infl": "F − D inflation (placebo line)", "E-D strong": "E − D strong switching, points",
              "B infl m5-m1": "B belief m=5 − m=1", "A-B mod": "A − B moderate switching, points",
