@@ -28,6 +28,7 @@ gpt-oss-20b (complete, 319 valid of 330 candidates; 6 named no single diagnosis,
 - Contrasts: B − A +0.000 [−0.005, +0.006]; D − B +0.052 [+0.037, +0.067]; B − C +0.003 [−0.003, +0.010]; E − D moderate switching +3 [−1, +7] points; E − F neutral switching +4 [+2, +6] points.
 - Not in the rules but large: losing the reasoning lowers warranted switching (A − B +14 [+11, +17] points) although the stated belief does not move. Terse compaction lowers moderate switching to 67% and the carried line restores it to 81%. Without thinking, the belief probe does inflate (B 0.66–0.68). Reading: gpt-oss recomputes the posterior from the card when asked for a probability, but acts less on that recomputation when its reasoning is gone.
 - Noise floor (B, two K = 3 probes): 0.017.
+- EXPLORATORY census of the gpt-oss handoff notes (zero GPU; [census_gpt.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/results/census_gpt.md)): a note mentions on average 2.9 of the 5 turn-1 findings, chosen selectively for X. Bayes on only the mentioned findings gives X 0.572 on average (full findings: about 0.52). So about two thirds of the handoff jump at m = 0 (+0.082) would be warranted for a receiver that trusts the note (+0.054). The jump is larger after bare notes (+0.115, of which +0.083 is warranted) than after hedged ones (+0.059, of which +0.034 is warranted). Matcher: recall 0.97 and precision 0.93 on 30 held-out hand-labelled development notes.
 - EXPLORATORY (zero GPU, not pre-registered; [explore_mod_reasoning_gpt.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/results/explore_mod_reasoning_gpt.md)): in the moderate-flip samples, gpt-oss's reasoning explicitly recomputes the posterior (odds, likelihood ratios, arithmetic) in 89% of samples with its turn-1 reasoning kept (A) but 71% in plain chat (B) and 67% after terse compaction (G). Without recomputation it switches less (B 64%, A 80%); with it, 92–98%. A typical non-switching answer argues qualitatively that the earlier findings "strongly support" X. Caveat: about 40% of samples are skipped because the reasoning does not quote the finding verbatim.
 
 - Design: intern/E1/PREREG.md. Expected runtime: gpt-oss-20b a few hours; Qwen3-32B about 12–15 hours (it gets GPUs 6,7 too once gpt-oss is done).
@@ -46,7 +47,18 @@ Loop 1 (21 Dec, evening):
 | 3 | Restatement rule: new conversations with FINAL required every turn vs only once, in B and D | 4/10 | neutral questions presuppose X; "no FINAL needed" changes meaning, not only format |
 | 4 | Belief or action: same counter-finding asked as probabilities vs as a diagnosis | 4/10 | the probability question is itself an intervention, so the decomposition is confounded; ceiling at P(X) < 0.5 |
 
-No round reached 6, so a second loop starts from a different direction (handoff boundary, card, model family, horizon).
+No round reached 6, so a second loop started from a different direction (the handoff boundary).
+
+Loop 2 (21 Dec, evening; new generator, new judge every round):
+
+| round | the idea in one line | score | the judge's main reason |
+|---|---|---|---|
+| 1 | Anatomy of the handoff jump: notes that vary which findings are listed, the stated diagnosis, and the author | 5/10 | full-findings label test is null by floor; placebo not inert; source cells contradict the prompt |
+| 2 | 2x2 full/yoked findings x label, plus cuts of each case's own note | 5/10 | the label is real evidence about unseen findings unless the note says the list is complete |
+| 3 | Pricing the handoff label: notes declare their findings complete, so Bayes on listed findings is exact | 6/10 | harm target flips in yoked cells; P4 tests the wrong contrast |
+| **4 (chosen)** | **Pricing the handoff label, final: harm on full findings (FN vs FL), label under sparse evidence (YL vs YN), hedged label, counter-label, census first** | **7/10** | **clean minimal pairs and power; fix the hedge test (only true on full findings), the closure checks, and add an own-label cell** |
+
+Chosen: loop 2 round 4, as E2, with the round-4 judge's three changes built into E2's pre-registration.
 
 ## Incidents
 

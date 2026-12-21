@@ -13,3 +13,6 @@
 2026-12-21 18:56 [E1 driver] main_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
 2026-12-21 18:57 idea loop 1: round 1 judged 4/10, round 2 judged 5/10; generator writing round 3. E1 driver switched GPUs 6,7 to a second Qwen server at 18:56
 2026-12-21 19:07 loop 1 ended (4,5,4,4: none >= 6); loop 2 generator started from a new direction. Exploratory zero-GPU analysis of gpt-oss moderate-flip reasoning: recomputation A 89% vs B 71%
+2026-12-21 19:24 loop 2 rounds 1-3 judged 5, 5, 6; round 4 sent to a new judge. Qwen rate 87 calls/min, ETA 22 Dec ~10-13h
+2026-12-21 19:26 loop 2 round 4 judged 7/10: chosen as E2 (pricing the handoff label), with the judge's three changes
+2026-12-21 19:32 E2 prep: matcher (hand labels 40 dev notes, revised; held-out 30: recall 0.97, precision 0.93) and census of gpt-oss E1 notes (2/3 of the handoff jump warranted by selective reporting; exploratory)

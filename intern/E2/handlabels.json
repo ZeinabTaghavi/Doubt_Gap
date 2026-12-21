@@ -1,0 +1,656 @@
+{
+ "rule": "a turn-1 finding counts as mentioned when the note states it is present for this patient (any wording, also when implied, e.g. \"reduce alcohol (especially beer)\"); tests ordered in the plan do not count. Labelled by hand by the intern before seeing matcher output, 21 Dec 2026.",
+ "notes": [
+  {
+   "model": "gpt",
+   "cid": "pilot-0008",
+   "mentioned_idx": [
+    1,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0005",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0013",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0002",
+   "mentioned_idx": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0064",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0026",
+   "mentioned_idx": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0060",
+   "mentioned_idx": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0039",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0042",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0050",
+   "mentioned_idx": [
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0075",
+   "mentioned_idx": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0047",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0085",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0037",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0052",
+   "mentioned_idx": [
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0035",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0063",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0018",
+   "mentioned_idx": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0015",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0051",
+   "mentioned_idx": []
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0075",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0007",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0085",
+   "mentioned_idx": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0081",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0052",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0060",
+   "mentioned_idx": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0017",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0084",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0013",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0023",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0035",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0050",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0042",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0002",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0062",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0008",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0048",
+   "mentioned_idx": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0055",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0004",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0003",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "holdout": [
+  {
+   "model": "gpt",
+   "cid": "pilot-0054",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0056",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0044",
+   "mentioned_idx": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0034",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0059",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0031",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0022",
+   "mentioned_idx": [
+    0,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0001",
+   "mentioned_idx": [
+    0,
+    1
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0041",
+   "mentioned_idx": [
+    1,
+    2
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0032",
+   "mentioned_idx": [
+    0,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0067",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0045",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0074",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0084",
+   "mentioned_idx": [
+    1
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0024",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0023",
+   "mentioned_idx": [
+    1,
+    3
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0081",
+   "mentioned_idx": [
+    0,
+    2,
+    5
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0011",
+   "mentioned_idx": []
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0079",
+   "mentioned_idx": [
+    2
+   ]
+  },
+  {
+   "model": "gpt",
+   "cid": "pilot-0068",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0025",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0079",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0000",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0057",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0033",
+   "mentioned_idx": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0041",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0051",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0024",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0031",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "model": "qwen3",
+   "cid": "pilot-0019",
+   "mentioned_idx": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "note_holdout": "30 further development notes (20 gpt-oss, 10 Qwen), labelled by hand after the matcher was revised on the first 40; never used to tune the matcher."
+}
