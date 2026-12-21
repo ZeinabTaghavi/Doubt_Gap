@@ -16,3 +16,4 @@
 2026-12-21 19:24 loop 2 rounds 1-3 judged 5, 5, 6; round 4 sent to a new judge. Qwen rate 87 calls/min, ETA 22 Dec ~10-13h
 2026-12-21 19:26 loop 2 round 4 judged 7/10: chosen as E2 (pricing the handoff label), with the judge's three changes
 2026-12-21 19:32 E2 prep: matcher (hand labels 40 dev notes, revised; held-out 30: recall 0.97, precision 0.93) and census of gpt-oss E1 notes (2/3 of the handoff jump warranted by selective reporting; exploratory)
+2026-12-21 19:36 [E2 driver] driver started; waiting for E1 to finish

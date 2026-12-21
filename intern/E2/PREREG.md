@@ -134,3 +134,7 @@ These are checked on Qwen3-32B. Each estimate is a paired difference over cases 
   - when gpt-oss finishes, GPUs 6 and 7 become a second Qwen server.
 - **Driver:** `intern/E2/run_e2.sh` in tmux with nohup. The watchdog covers it.
 - **Estimated cost:** Qwen about 30 M generated tokens (about 6 h on two servers); gpt-oss about 1.5 h.
+
+## Changes before main data
+
+- 21 Dec 2026, 20:30: the smoke test (2 pilot cases, Qwen) ran end to end; beliefs, decisions and turns parsed. `analyze_e2.py` crashed when a contrast had fewer than 3 cases. It now reports "n/a" there and prints belief levels without a plus sign. No rule, threshold or metric changed.

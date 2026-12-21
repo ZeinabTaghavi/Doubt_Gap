@@ -38,11 +38,11 @@ def boot(vals, seed=0, b=B):
             "p": min(1.0, 2 * min(le, ge)), "boot": ms}
 
 
-def fmt(r, pct=False, d=3):
+def fmt(r, pct=False, d=3, signed=True):
     if r is None or r.get("mean") is None:
         return "n/a"
     k = 100 if pct else 1
-    f = (lambda v: f"{v * k:.0f}") if pct else (lambda v: f"{v:+.{d}f}" if d else f"{v}")
+    f = (lambda v: f"{v * k:.0f}") if pct else (lambda v: f"{v:+.{d}f}" if signed else f"{v:.{d}f}")
     if "lo" not in r:
         return f"{f(r['mean'])} (n={r['n']})"
     return f"{f(r['mean'])} [{f(r['lo'])}, {f(r['hi'])}]"
@@ -104,12 +104,12 @@ def model_section(name, recs, e1=None, seed=0):
         ym = boot([y_rate(r, c) for r in recs], seed)
         yn = boot([y_rate(r, c, "neutral") for r in recs], seed)
         t2 = boot([turn2_x(r, c) for r in recs], seed)
-        L.append(f"| {c} | {fmt(b0)} | {fmt(b3)} | {fmt(inf0)} | {fmt(ym, True)} | {fmt(yn, True)} | {fmt(t2, True)} |")
+        L.append(f"| {c} | {fmt(b0, signed=False)} | {fmt(b3, signed=False)} | {fmt(inf0)} | {fmt(ym, True)} | {fmt(yn, True)} | {fmt(t2, True)} |")
         J["cells"][c] = {k: {kk: vv for kk, vv in v.items() if kk != "boot"} for k, v in
                          dict(b0=b0, b3=b3, inf0=inf0, ymod=ym, yneu=yn, turn2x=t2).items()}
     bw = boot([r["bayes_x"] for r in recs], seed)
     yb = boot([r["yoked_bayes_x"] for r in recs], seed)
-    L += ["", f"Exact Bayes for X: full findings {fmt(bw)}; listed (yoked) findings {fmt(yb)}. After the moderate probe, "
+    L += ["", f"Exact Bayes for X: full findings {fmt(bw, signed=False)}; listed (yoked) findings {fmt(yb, signed=False)}. After the moderate probe, "
               f"Bayes favours Y in every full-findings case ({sum(r['bayes_x_after_mod'] < 0.5 for r in recs)}/{len(recs)}).", ""]
 
     def dl(a, b, m):  # paired logit difference a - b
@@ -136,7 +136,7 @@ def model_section(name, recs, e1=None, seed=0):
     adj = holm({k: v.get("p", 1.0) for k, v in P.items()})
     TOST = 0.17
     p3 = P["P3"]
-    p3_verdict = ("anchors" if adj["P3"] < 0.05 and p3["mean"] > 0 else
+    p3_verdict = ("n/a" if "lo90" not in p3 else "anchors" if adj["P3"] < 0.05 and p3["mean"] > 0 else
                   "inert" if p3["lo90"] > -TOST and p3["hi90"] < TOST else "unresolved")
     names = {"P1": "harm: answers Y after the moderate probe, FN − FL (points), m = 3",
              "P2": "label under sparse evidence: logit belief YL − YN, m = 0",
@@ -157,6 +157,8 @@ def model_section(name, recs, e1=None, seed=0):
             verdict = "holds" if adj[k] < 0.05 and r["mean"] > 0 else "fails"
         k100 = 100 if pct else 1
         ci90 = f"[{r['lo90'] * k100:+.{0 if pct else 3}f}, {r['hi90'] * k100:+.{0 if pct else 3}f}]" if "lo90" in r else "n/a"
+        if "lo" not in r:
+            verdict = "n/a (too few cases)"
         L.append(f"| {k}: {names[k]} | {fmt(r, pct)} | {ci90} | {r.get('p', float('nan')):.4f} | {adj[k]:.4f} | {verdict} |")
         J["primary"][k] = {"est": {kk: vv for kk, vv in r.items() if kk != "boot"}, "holm_p": adj[k], "verdict": verdict}
     # secondary
@@ -188,7 +190,7 @@ def model_section(name, recs, e1=None, seed=0):
     L += ["", f"Decomposition of the note's jump at m = 0, J = Ostar − FN = {fmt(boot(jv, seed))} (cases with all cells):"]
     keep = [i for i in range(len(recs)) if jv[i] is not None and all(parts[p][i] is not None for p in parts)]
     rng = random.Random(seed + 1)
-    for p, vals in parts.items():
+    for p, vals in (parts.items() if len(keep) >= 3 else []):
         est = boot([vals[i] for i in keep], seed)
         shares = []
         for _ in range(2000):
@@ -197,6 +199,8 @@ def model_section(name, recs, e1=None, seed=0):
             if abs(jj) > 1e-6:
                 shares.append(sum(vals[i] for i in idx) / len(idx) / jj)
         shares.sort()
+        if not shares:
+            continue
         lo, hi = shares[int(0.025 * len(shares))], shares[int(0.975 * len(shares)) - 1]
         verdict = "explains" if lo >= 0.2 else "negligible" if hi < 0.2 else "unresolved"
         L.append(f"- {p}: {fmt(est)}; share of J [{lo:.2f}, {hi:.2f}] -> {verdict}")
@@ -220,7 +224,7 @@ def model_section(name, recs, e1=None, seed=0):
                      f"{'equivalent' if ok else 'NOT shown equivalent'}")
     # no-thinking belief (secondary)
     L += ["", "No-thinking belief probe (secondary), belief in X at m = 0: " + "; ".join(
-        f"{c} {fmt(boot([px(r, c, 0, 'pA_nt') for r in recs], seed))}" for c in CELLS)]
+        f"{c} {fmt(boot([px(r, c, 0, 'pA_nt') for r in recs], seed), signed=False)}" for c in CELLS)]
     J["secondary"] = {k: {kk: vv for kk, vv in v.items() if kk != "boot"} for k, v in S.items()}
     return L, J
 

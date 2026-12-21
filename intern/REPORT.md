@@ -4,13 +4,12 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E1, the Step 3 main run** (Qwen3-32B and gpt-oss-20b, all conditions A–I, 200 valid main cases each). Stage: main runs in progress, started 21 Dec 2026 ~17:00 CET.
+- Current: **E1, the Step 3 main run.** The gpt-oss part is done; the Qwen3-32B part runs on GPUs 4–7 and should finish 22 Dec around 10:00–13:00 CET. **E2 is pre-registered and queued**: its driver starts by itself when E1 ends.
 - Since the last update:
-  - 21 Dec 16:41: first intern session. GPUs 4–7 were free. Started the model servers.
-  - Pre-registered E1 ([intern/E1/PREREG.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/PREREG.md)): P1–P6 and the outcome rule copied word for word from the Step 3 prompt; committed and pushed before any main data.
-  - The whole E1 chain (runs, GPU switch, analysis, table, push, freeing the GPUs) runs in one detached driver (intern/E1/run_e1.sh) with a watchdog, so it no longer depends on my session.
-  - 21 Dec 18:35: **gpt-oss-20b part of E1 done** (319 valid cases; full table: [intern/E1/results/gpt_only.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/results/gpt_only.md)). Its stated belief barely rises in chat (B +0.006); handoff adds +0.052. Pre-registered rules for gpt-oss: P3 holds; P1, P2, P4, P5, P6 fail. The outcome needs Qwen.
-  - Qwen3-32B part running (one server until 18:55, then two); expected to finish around 22 Dec late morning.
+  - gpt-oss-20b part of E1 done (319 valid). Rules for gpt-oss: P3 holds; P1, P2, P4, P5 and P6 fail. The outcome needs Qwen.
+  - Idea loops 1 and 2 (8 rounds, a new judge each round). Best: "pricing the handoff label", 7/10. It is pre-registered as [E2](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/PREREG.md) (pushed before any E2 data).
+  - Exploratory, zero GPU: gpt-oss handoff notes report findings selectively, so about two thirds of the handoff jump would be warranted for a receiver that trusts the note.
+  - Exploratory, zero GPU: without its turn-1 reasoning, gpt-oss recomputes the posterior less often when counter-evidence arrives (71% of samples vs 89% with the reasoning kept), and it switches less when it does not recompute.
 - Needs Zeinab: nothing right now.
 
 ## Main table
