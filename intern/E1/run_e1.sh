@@ -41,10 +41,10 @@ log "driver started"
 start_server qwen 8100 bash step3/scripts/serve_qwen.sh 4,5 8100
 if ! finished main_gpt; then
   echo 'export DG_PORTS="qwen3-32b=8100;gpt-oss-20b=8200,8201"' > $E/ports.sh
-  start_server gpt6 8200 bash step3/scripts/serve_gptoss.sh 6 8200
-  start_server gpt7 8201 bash step3/scripts/serve_gptoss.sh 7 8201
+  start_server gpt6 8200 bash intern/serve_gptoss.sh 6 8200
+  start_server gpt7 8201 bash intern/serve_gptoss.sh 7 8201
   wait_up 8200; wait_up 8201
-  mkjob main_gpt gpt-oss-20b 100 480
+  mkjob main_gpt gpt-oss-20b 120 1000
   ensure_job main_gpt
 fi
 wait_up 8100
