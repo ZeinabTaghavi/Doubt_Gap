@@ -6,3 +6,10 @@
 2026-12-21 17:12 gpt-oss servers restarted with max-num-seqs 512 (was 128; KV cache was 12% used, 229 requests queued); main_gpt widened to case-parallel 250 / concurrency 1000 and restarted (resumes from cache). Serving capacity only; model and sampling unchanged.
 2026-12-21 17:59 main_gpt restarted with case-parallel 120 (was 250) to limit in-flight overshoot past 200 valid (111 valid done); cases still start in fixed candidate order, resumed from cache
 2026-12-21 18:52 gpt-oss E1 part analysed (319 valid): P3 holds, P1 P2 P4 P5 P6 fail; idea loop 1 round 1 proposal saved, judge started
+2026-12-21 18:54 [E1 driver] gpt-oss main run finished: FINISHED {'valid': 319, 'done': 330}
+2026-12-21 18:54 [E1 driver] stopped server gpt6 (port 8200)
+2026-12-21 18:54 [E1 driver] stopped server gpt7 (port 8201)
+2026-12-21 18:55 [E1 driver] started server qwen2 (port 8101): bash step3/scripts/serve_qwen.sh 6,7 8101
+2026-12-21 18:56 [E1 driver] main_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
+2026-12-21 18:57 idea loop 1: round 1 judged 4/10, round 2 judged 5/10; generator writing round 3. E1 driver switched GPUs 6,7 to a second Qwen server at 18:56
+2026-12-21 19:07 loop 1 ended (4,5,4,4: none >= 6); loop 2 generator started from a new direction. Exploratory zero-GPU analysis of gpt-oss moderate-flip reasoning: recomputation A 89% vs B 71%

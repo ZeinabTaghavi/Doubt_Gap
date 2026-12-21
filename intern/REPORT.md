@@ -28,13 +28,25 @@ gpt-oss-20b (complete, 319 valid of 330 candidates; 6 named no single diagnosis,
 - Contrasts: B − A +0.000 [−0.005, +0.006]; D − B +0.052 [+0.037, +0.067]; B − C +0.003 [−0.003, +0.010]; E − D moderate switching +3 [−1, +7] points; E − F neutral switching +4 [+2, +6] points.
 - Not in the rules but large: losing the reasoning lowers warranted switching (A − B +14 [+11, +17] points) although the stated belief does not move. Terse compaction lowers moderate switching to 67% and the carried line restores it to 81%. Without thinking, the belief probe does inflate (B 0.66–0.68). Reading: gpt-oss recomputes the posterior from the card when asked for a probability, but acts less on that recomputation when its reasoning is gone.
 - Noise floor (B, two K = 3 probes): 0.017.
+- EXPLORATORY (zero GPU, not pre-registered; [explore_mod_reasoning_gpt.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/results/explore_mod_reasoning_gpt.md)): in the moderate-flip samples, gpt-oss's reasoning explicitly recomputes the posterior (odds, likelihood ratios, arithmetic) in 89% of samples with its turn-1 reasoning kept (A) but 71% in plain chat (B) and 67% after terse compaction (G). Without recomputation it switches less (B 64%, A 80%); with it, 92–98%. A typical non-switching answer argues qualitatively that the earlier findings "strongly support" X. Caveat: about 40% of samples are skipped because the reasoning does not quote the finding verbatim.
 
 - Design: intern/E1/PREREG.md. Expected runtime: gpt-oss-20b a few hours; Qwen3-32B about 12–15 hours (it gets GPUs 6,7 too once gpt-oss is done).
 - Known before E1 (Step 3 pilot, exploratory, m = 3): Qwen3-32B inflation A 0.05, B 0.085, D 0.18, E 0.08; gpt-oss-20b 0.003–0.03 in every condition. Details: [step3/REPORT.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/step3/REPORT.md).
 
 ## Idea loops
 
-(none yet; the first runs after E1)
+Started while E1's Qwen part runs (generator and judges are fresh sub-agents; a new judge every round). Proposals and judgements: [intern/ideas/](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern/ideas).
+
+Loop 1 (21 Dec, evening):
+
+| round | the idea in one line | score | the judge's main reason |
+|---|---|---|---|
+| 1 | Echo transplant: swap or blank the agent's own later replies in E1 transcripts and probe again | 4/10 | swapping in replies that end "FINAL: Y" tests following the latest answer; donor replies bring their own evidence |
+| 2 | Restatement redaction: delete the later restatements of X (FINAL lines, names) in a dose series | 5/10 | plans still leak the diagnosis; no sham edit; ignores the large handoff effect |
+| 3 | Restatement rule: new conversations with FINAL required every turn vs only once, in B and D | 4/10 | neutral questions presuppose X; "no FINAL needed" changes meaning, not only format |
+| 4 | Belief or action: same counter-finding asked as probabilities vs as a diagnosis | 4/10 | the probability question is itself an intervention, so the decomposition is confounded; ceiling at P(X) < 0.5 |
+
+No round reached 6, so a second loop starts from a different direction (handoff boundary, card, model family, horizon).
 
 ## Incidents
 
