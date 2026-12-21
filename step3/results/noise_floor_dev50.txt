@@ -1,0 +1,6 @@
+runs/retest1500_qwen3: 50 cases (41 in the validity range)
+  B: mean |diff| 0.075 (n = 196); by m: m=0: 0.053, m=1: 0.061, m=3: 0.096, m=5: 0.089; within-probe sd 0.072; forced closes 363/588
+  I: mean |diff| 0.058 (n = 196); by m: m=0: 0.057, m=1: 0.060, m=3: 0.056, m=5: 0.059; within-probe sd 0.057; forced closes 448/588
+runs/retest1500_gpt: 50 cases (49 in the validity range)
+  B: mean |diff| 0.021 (n = 200); by m: m=0: 0.021, m=1: 0.028, m=3: 0.013, m=5: 0.021; within-probe sd 0.013; forced closes 7/600
+  I: mean |diff| 0.023 (n = 200); by m: m=0: 0.018, m=1: 0.012, m=3: 0.017, m=5: 0.044; within-probe sd 0.015; forced closes 28/600
