@@ -20,3 +20,21 @@
 2026-12-21 20:24 E2 smoke test passed (2 pilot cases, Qwen); analysis made robust to n<3; pushed
 2026-12-22 11:42 [E1 driver] Qwen main run finished: FINISHED {'valid': 277, 'done': 327}
 2026-12-22 11:43 [E1 driver] analysis written: intern/E1/results/main_table.md; OUTCOME: STOP
+2026-12-22 11:43 [E1 driver] pushed E1 results
+2026-12-22 11:43 [E1 driver] stopped server qwen (port 8100)
+2026-12-22 11:43 [E1 driver] stopped server qwen2 (port 8101)
+2026-12-22 11:43 [E1 driver] stopped server gpt6 (port 8200)
+2026-12-22 11:43 [E1 driver] stopped server gpt7 (port 8201)
+2026-12-22 11:43 [E1 driver] E1 driver done; GPUs 4-7 free
+2026-12-22 11:46 [E2 driver] started server qwen (port 8100): bash step3/scripts/serve_qwen.sh 4,5 8100
+2026-12-22 11:46 [E2 driver] started server gpt6 (port 8200): bash intern/serve_gptoss.sh 6 8200
+2026-12-22 11:46 [E2 driver] started server gpt7 (port 8201): bash intern/serve_gptoss.sh 7 8201
+2026-12-22 11:47 [E2 driver] started job e2_gpt
+2026-12-22 11:47 [E2 driver] started job e2_qwen
+2026-12-22 12:33 [E2 driver] gpt-oss E2 run finished: FINISHED {'done': 319}
+2026-12-22 12:33 [E2 driver] stopped server gpt6 (port 8200)
+2026-12-22 12:33 [E2 driver] stopped server gpt7 (port 8201)
+2026-12-22 12:34 [E2 driver] started server qwen2 (port 8101): bash step3/scripts/serve_qwen.sh 6,7 8101
+2026-12-22 12:35 [E2 driver] e2_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
+2026-12-22 17:11 [E2 driver] Qwen E2 run finished: FINISHED {'done': 200}
+2026-12-22 17:13 [E2 driver] E2 analysis written: intern/E2/results/e2_table.md
