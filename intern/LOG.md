@@ -17,3 +17,6 @@
 2026-12-21 19:26 loop 2 round 4 judged 7/10: chosen as E2 (pricing the handoff label), with the judge's three changes
 2026-12-21 19:32 E2 prep: matcher (hand labels 40 dev notes, revised; held-out 30: recall 0.97, precision 0.93) and census of gpt-oss E1 notes (2/3 of the handoff jump warranted by selective reporting; exploratory)
 2026-12-21 19:36 [E2 driver] driver started; waiting for E1 to finish
+2026-12-21 20:24 E2 smoke test passed (2 pilot cases, Qwen); analysis made robust to n<3; pushed
+2026-12-22 11:42 [E1 driver] Qwen main run finished: FINISHED {'valid': 277, 'done': 327}
+2026-12-22 11:43 [E1 driver] analysis written: intern/E1/results/main_table.md; OUTCOME: STOP
