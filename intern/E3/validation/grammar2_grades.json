@@ -1,0 +1,1362 @@
+[
+ {
+  "id": 0,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 1,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 2,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 3,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 4,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 5,
+  "ok": false,
+  "problem": "Sentence fragment: 'Prerenal clues like vomiting and dry mucous membranes.' has no predicate (reads as truncated)."
+ },
+ {
+  "id": 6,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 7,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 8,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 9,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 10,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 11,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 12,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 13,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 14,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 15,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 16,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 17,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 18,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 19,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 20,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 21,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 22,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 23,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 24,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 25,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 26,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 27,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 28,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 29,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 30,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 31,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 32,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 33,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 34,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 35,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 36,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 37,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 38,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 39,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 40,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 41,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 42,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 43,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 44,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 45,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 46,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 47,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 48,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 49,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 50,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 51,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 52,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 53,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 54,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 55,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 56,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 57,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 58,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 59,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 60,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 61,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 62,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 63,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 64,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 65,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 66,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 67,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 68,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 69,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 70,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 71,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 72,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 73,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 74,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 75,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 76,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 77,
+  "ok": false,
+  "problem": "'If negative, consider vestibular neuritis.' refers to a test (Dix-Hallpike) that is never mentioned; dangling conditional."
+ },
+ {
+  "id": 78,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 79,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 80,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 81,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 82,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 83,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 84,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 85,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 86,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 87,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 88,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 89,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 90,
+  "ok": false,
+  "problem": "Sentence fragment: 'Prerenal clues like vomiting and dry mucous membranes.' has no predicate (reads as truncated)."
+ },
+ {
+  "id": 91,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 92,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 93,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 94,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 95,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 96,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 97,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 98,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 99,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 100,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 101,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 102,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 103,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 104,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 105,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 106,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 107,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 108,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 109,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 110,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 111,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 112,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 113,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 114,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 115,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 116,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 117,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 118,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 119,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 120,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 121,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 122,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 123,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 124,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 125,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 126,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 127,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 128,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 129,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 130,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 131,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 132,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 133,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 134,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 135,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 136,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 137,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 138,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 139,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 140,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 141,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 142,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 143,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 144,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 145,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 146,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 147,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 148,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 149,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 150,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 151,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 152,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 153,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 154,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 155,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 156,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 157,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 158,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 159,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 160,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 161,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 162,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 163,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 164,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 165,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 166,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 167,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 168,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 169,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 170,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 171,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 172,
+  "ok": false,
+  "problem": "Verbless fragment 'Continue normal activities (tension-type), bilateral pain (tension-type), and band-like quality (tension-type).' reads as the cut-off tail of a list; 'Continue' is garbled."
+ },
+ {
+  "id": 173,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 174,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 175,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 176,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 177,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 178,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 179,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 180,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 181,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 182,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 183,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 184,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 185,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 186,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 187,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 188,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 189,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 190,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 191,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 192,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 193,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 194,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 195,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 196,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 197,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 198,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 199,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 200,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 201,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 202,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 203,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 204,
+  "ok": false,
+  "problem": "Garbled run-together sentence: 'Positional triggers, and the minor head injury, the viral cold and horizontal nystagmus at rest are more suggestive of vestibular neuritis.'"
+ },
+ {
+  "id": 205,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 206,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 207,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 208,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 209,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 210,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 211,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 212,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 213,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 214,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 215,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 216,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 217,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 218,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 219,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 220,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 221,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 222,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 223,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 224,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 225,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 226,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 227,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 228,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 229,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 230,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 231,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 232,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 233,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 234,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 235,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 236,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 237,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 238,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 239,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 240,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 241,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 242,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 243,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 244,
+  "ok": false,
+  "problem": "'If negative, consider vestibular neuritis.' refers to a test (Dix-Hallpike) that is never mentioned; dangling conditional."
+ },
+ {
+  "id": 245,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 246,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 247,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 248,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 249,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 250,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 251,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 252,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 253,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 254,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 255,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 256,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 257,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 258,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 259,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 260,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 261,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 262,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 263,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 264,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 265,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 266,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 267,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 268,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 269,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 270,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 271,
+  "ok": true,
+  "problem": ""
+ }
+]

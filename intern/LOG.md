@@ -45,3 +45,13 @@
 2026-12-22 17:13 [E2 driver] stopped server gpt7 (port 8201)
 2026-12-22 17:13 [E2 driver] E2 driver done; GPUs 4-7 free
 2026-12-23 22:03 new session (previous one ended 21 Dec ~21:30). E1 and E2 finished unattended via their drivers (E1 STOP; E2 P1, P2 fail, P3 inert, P4 no difference). GPUs 4-7 free since 22 Dec 17:13. Writing up E1 and E2.
+2026-12-23 22:06 REPORT: E1 and E2 written up (main table, contrasts, E2 table, sentences, case story); idea brief updated; starting idea loop 3
+2026-12-23 22:17 idea loop 3 round 1: prose dissection of Qwen handoff notes, judge 6/10
+2026-12-23 22:23 idea loop 3 round 2: revised prose dissection, judge 6/10
+2026-12-23 22:28 idea loop 3 round 3: numbers held equal + tilt mirror, judge 5/10
+2026-12-23 22:29 E3 pre-design census (zero GPU): 97% of quoted finding numbers match the card; 13 notes (4.7%) contain a mismatch; 18 notes state a near-50 confidence
+2026-12-23 22:36 idea loop 3 round 4: sentence-level dissection, judge 6/10; chosen as E3 (highest score; with the judge's three changes)
+2026-12-23 22:42 [E3] started server qwen (port 8100): bash step3/scripts/serve_qwen.sh 4,5 8100
+2026-12-23 22:42 [E3] started server gpt6 (port 8200): bash intern/serve_gptoss.sh 6 8200
+2026-12-23 22:42 [E3] started server gpt7 (port 8201): bash intern/serve_gptoss.sh 7 8201
+2026-12-23 22:51 E3: editor validated (fresh held-out agreement 0.927; first held-out 0.865 used for tuning); grammar fixes; smoke test gpt-oss done, Qwen running; PREREG drafted

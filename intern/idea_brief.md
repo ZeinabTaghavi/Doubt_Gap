@@ -56,12 +56,38 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   warranted switching by 16 points even though the stated belief is unchanged. Pre-registered P1, P4, P5 fail for it.
   Qwen3-32B part: running (expected ~12-15 h); pilot suggests inflation B 0.085, D 0.18.
 
+- E1 FINAL (pre-registered; outcome STOP because P1 failed in both models). Inflation at m = 3 / moderate switching
+  at m = 3 (Bayes favours switching in 100% of cases):
+  Qwen3-32B (277 valid): A 0.063/80%, B 0.083/64%, C 0.059/82%, D 0.196/50%, E 0.081/86%, F 0.199/51%,
+  G 0.190/54%, H 0.087/81%, I 0.015/60% (fresh re-decides near 50/50). Contrasts: B - A +0.020 [0.007, 0.033];
+  D - B +0.112 [0.096, 0.129]; B - C +0.026 [0.010, 0.041]; E - D inflation -0.114, moderate switching +36 [31, 42]
+  points; E - F neutral switching +1 [0, 3]. Plain chat B drifts: belief 0.546 -> 0.623 from m = 0 to m = 5.
+  gpt-oss-20b (319): as above (B 0.006, D 0.058, E - D switching +3, A - B switching +14 points).
+  Noise floor Qwen 0.077, gpt-oss 0.021.
+- E2 (pre-registered, done): "pricing the handoff label". Templated handoff notes that list findings and say the list
+  is complete (so Bayes on the listed findings is exact), with or without "Working diagnosis (chosen from these
+  findings alone): X". Qwen 200 / gpt-oss 319 cases built from each case's own E1 turn 1.
+  A bare label next to complete findings does NOT inflate (FL - FN ~0) nor reduce warranted switching (P1 fails,
+  +3 [-1, 8] points); label under sparse evidence YL - YN ~0; hedged label inert; own vs colleague no difference.
+  Both models recompute from the listed findings when thinking. Without thinking, the label anchors strongly
+  (gpt-oss belief FL 0.76 vs FN 0.56; counter-label 0.27). Decomposition of the real note's jump at m = 0:
+  Qwen J = +0.121 = prose of the note +0.097 (explains 68-95%) + warranted omission +0.029; label negligible.
+  gpt-oss J = +0.070 = warranted omission +0.054 (explains; the receiver reasons correctly from a selectively
+  reported note) + prose +0.016 (unresolved). Exploratory zero-GPU: gpt-oss notes mention 2.9 of 5 findings,
+  chosen for X; without turn-1 reasoning gpt-oss recomputes the posterior in 71% of decision samples vs 89% with it.
+
 ## Open questions
-- Is the near-absence of inflation in gpt-oss a model property or an artefact of the exact-percentage card, which
-  lets a reasoning model recompute the answer from scratch every turn?
-- Is the rise a choice-supportive commitment effect (it exists in plain chat B) that harness boundaries amplify?
-- Does the effect generalise beyond diagnosis, beyond 5 turns, to other compaction prompts, other model families?
-- Does the stated belief (probe) match behaviour (switching)? In Qwen, moderate switching tracks inflation.
+- Qwen's handoff inflation lives in the note's prose (its argument for X), not in the label or the listed findings.
+  Which part of the prose: stated per-finding percentages, strength words ("strongly supports"), selective emphasis,
+  or the plan built on X? And does forwarding raw findings instead of a written argument remove the harm?
+- gpt-oss: stated belief is calibrated, yet decisions change without its reasoning (A - B +14 points switching):
+  acting vs recomputing. Is the decision the right measure for reasoning models?
+- Plain-chat drift in Qwen is real but small (+0.08 at m = 3, rising to +0.08 more by m = 5): does it keep growing
+  with longer horizons (m = 10, 20)?
+- Generality: other model families (none of a third reasoning family is cached; Qwen3-8B, Qwen3-30B-A3B-Instruct,
+  Llama-3.1-8B, gemma-2-9b are), other domains than diagnosis, cards without exact percentages.
+- Already settled (do not re-propose): the bare label effect (E2), the carry line fix in Qwen (E1), commitment vs
+  reasoning shares in plain chat at m = 3 (E1: small, +0.02-0.03).
 
 ## Related work (from the project doc; most read as abstracts only)
 - Kumaran et al. 2025, "How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of

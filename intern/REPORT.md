@@ -194,6 +194,17 @@ Loop 2 (21 Dec, evening; new generator, new judge every round):
 
 Chosen: loop 2 round 4, as E2, with the round-4 judge's three changes built into E2's pre-registration.
 
+Loop 3 (23 Dec, evening, after E1 and E2; new generator, new judge every round):
+
+| round | the idea in one line | score | the judge's main reason |
+|---|---|---|---|
+| 1 | Prose dissection: delete percentages, degree words and the plan from each Qwen handoff note (2×2×2), plus note + complete findings at m = 3 | 6/10 | the percentage deletion is clean, but the degree-word list misses the real tilt (comparatives such as "more indicative"); the plan applies to only 43% of notes; the inert margin is too wide |
+| 2 | Prose dissection, revised: delete card percentages (N) or X-tilting evaluative terms (T), fill in both sides' percentages (C); belief and revision at m = 0; note + complete findings at m = 3 | 6/10 | only 31% of notes quote X-side numbers alone, so C mostly adds numbers; N also deletes stated confidences; T deletions need a placebo deletion; no gpt-oss reader |
+| 3 | Prose with numbers held equal (C vs a no-prose template YLC), X-tilt vs mirror Y-tilt deletions, harm and repair beside complete findings; gpt-oss as second reader | 5/10 | the tilt words are mostly predicates, so deleting them breaks sentences; the mirror deletion is not matched; the verdict and plan are again only inferred by elimination |
+| **4 (chosen)** | **Sentence-level dissection with card numbers held equal (C vs no-prose YLC); argument and verdict sentences replaced or deleted; harm and repair beside the complete findings; gpt-oss as second reader** | **6/10** | **P1 and P4 clean and useful; which-part arms weakly identified unless sentences are coded by direction and hedging, YLC+F added, and C and YLC made identical outside the prose** |
+
+Chosen: loop 3 round 4 (the highest score, 6/10, tied with rounds 1 and 2; round 4 is the most developed). As E3, with the round-4 judge's three changes built into the pre-registration: sentences coded by direction and hedging, with a mirror deletion (C−Ax vs C−Ay) and hedges kept in every cell; YLC+F added at m = 3, plus a neutral probe at m = 0; C and YLC identical outside the prose, with a named blind grader.
+
 ## Incidents
 
 | time | what happened | cause | fix | lost work |
