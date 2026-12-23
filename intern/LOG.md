@@ -73,3 +73,5 @@
 2026-12-24 00:19 E4 code (e4.py, analyze_e4.py, run_e4.sh), PREREG draft; dev notes v3 frozen; validation notes and smoke running on E3's Qwen servers
 2026-12-24 00:26 E4 dev: parser validation set (120 fresh Qwen dev/pilot notes: conf + one of plain/placebo/evid per case) sent to a blind sub-agent labeller; thresholds fixed before reading labels: dx >= 0.95, stated % >= 0.90, findings mentioned >= 0.90
 2026-12-24 00:28 E4 dev: parser validation PASSES (dx 1.000, stated % 0.967, findings mentioned 0.987; thresholds 0.95/0.90/0.90)
+2026-12-24 00:28 [E4 driver] driver started; waiting for E3 to finish
+2026-12-24 00:28 E4 driver started (job driver_e4); it waits for intern/E3/DONE and free GPUs 4-7
