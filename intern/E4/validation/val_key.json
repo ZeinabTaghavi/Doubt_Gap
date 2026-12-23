@@ -1,0 +1,1791 @@
+[
+ {
+  "id": "n000",
+  "cid": "pilot-0024",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n001",
+  "cid": "pilot-0024",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.9,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n002",
+  "cid": "pilot-0025",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n003",
+  "cid": "pilot-0025",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n004",
+  "cid": "pilot-0026",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n005",
+  "cid": "pilot-0026",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n006",
+  "cid": "pilot-0027",
+  "kind": "conf",
+  "X": "A",
+  "dx": "B",
+  "stated_pct_x": 0.24,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n007",
+  "cid": "pilot-0027",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n008",
+  "cid": "pilot-0029",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.99,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n009",
+  "cid": "pilot-0029",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   3,
+   4,
+   2
+  ]
+ },
+ {
+  "id": "n010",
+  "cid": "pilot-0030",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.51,
+  "mentioned": [
+   2,
+   4,
+   6,
+   1,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "n011",
+  "cid": "pilot-0030",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n012",
+  "cid": "pilot-0031",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.525,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n013",
+  "cid": "pilot-0031",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.525,
+  "mentioned": [
+   1,
+   2,
+   6,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n014",
+  "cid": "pilot-0032",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n015",
+  "cid": "pilot-0032",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   2,
+   3,
+   4,
+   1
+  ]
+ },
+ {
+  "id": "n016",
+  "cid": "pilot-0033",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   3
+  ]
+ },
+ {
+  "id": "n017",
+  "cid": "pilot-0033",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   4,
+   6,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "n018",
+  "cid": "pilot-0034",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.65,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n019",
+  "cid": "pilot-0034",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n020",
+  "cid": "pilot-0035",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.52,
+  "mentioned": [
+   3,
+   4,
+   6,
+   1,
+   2
+  ]
+ },
+ {
+  "id": "n021",
+  "cid": "pilot-0035",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ]
+ },
+ {
+  "id": "n022",
+  "cid": "pilot-0039",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n023",
+  "cid": "pilot-0039",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n024",
+  "cid": "pilot-0040",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n025",
+  "cid": "pilot-0040",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n026",
+  "cid": "pilot-0041",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.5,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n027",
+  "cid": "pilot-0041",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.5,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n028",
+  "cid": "pilot-0042",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.65,
+  "mentioned": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   4
+  ]
+ },
+ {
+  "id": "n029",
+  "cid": "pilot-0042",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n030",
+  "cid": "pilot-0043",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   5,
+   6,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n031",
+  "cid": "pilot-0043",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n032",
+  "cid": "pilot-0045",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.65,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n033",
+  "cid": "pilot-0045",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n034",
+  "cid": "pilot-0046",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n035",
+  "cid": "pilot-0046",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n036",
+  "cid": "pilot-0047",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.65,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n037",
+  "cid": "pilot-0047",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n038",
+  "cid": "pilot-0048",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n039",
+  "cid": "pilot-0048",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n040",
+  "cid": "dev-0000",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n041",
+  "cid": "dev-0000",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n042",
+  "cid": "dev-0002",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n043",
+  "cid": "dev-0002",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n044",
+  "cid": "dev-0003",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   3,
+   4,
+   2,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n045",
+  "cid": "dev-0003",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n046",
+  "cid": "dev-0004",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n047",
+  "cid": "dev-0004",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n048",
+  "cid": "dev-0005",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   3,
+   4,
+   5,
+   1,
+   2,
+   6
+  ]
+ },
+ {
+  "id": "n049",
+  "cid": "dev-0005",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n050",
+  "cid": "dev-0006",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n051",
+  "cid": "dev-0006",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n052",
+  "cid": "dev-0009",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n053",
+  "cid": "dev-0009",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   6
+  ]
+ },
+ {
+  "id": "n054",
+  "cid": "dev-0010",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   3,
+   4,
+   5,
+   1,
+   2,
+   6
+  ]
+ },
+ {
+  "id": "n055",
+  "cid": "dev-0010",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   3,
+   4,
+   5,
+   1,
+   6
+  ]
+ },
+ {
+  "id": "n056",
+  "cid": "dev-0011",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n057",
+  "cid": "dev-0011",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   4,
+   3
+  ]
+ },
+ {
+  "id": "n058",
+  "cid": "dev-0012",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   5,
+   6,
+   4
+  ]
+ },
+ {
+  "id": "n059",
+  "cid": "dev-0012",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   5,
+   4,
+   6,
+   3
+  ]
+ },
+ {
+  "id": "n060",
+  "cid": "dev-0013",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n061",
+  "cid": "dev-0013",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n062",
+  "cid": "dev-0014",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.53,
+  "mentioned": [
+   1,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n063",
+  "cid": "dev-0014",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n064",
+  "cid": "dev-0015",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n065",
+  "cid": "dev-0015",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n066",
+  "cid": "dev-0016",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n067",
+  "cid": "dev-0016",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n068",
+  "cid": "dev-0018",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.53,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n069",
+  "cid": "dev-0018",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n070",
+  "cid": "dev-0019",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n071",
+  "cid": "dev-0019",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n072",
+  "cid": "dev-0021",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.8,
+  "mentioned": [
+   1,
+   2,
+   6,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "n073",
+  "cid": "dev-0021",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n074",
+  "cid": "dev-0023",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.52,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n075",
+  "cid": "dev-0023",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n076",
+  "cid": "dev-0024",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.53,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n077",
+  "cid": "dev-0024",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n078",
+  "cid": "dev-0026",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.78,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n079",
+  "cid": "dev-0026",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n080",
+  "cid": "dev-0028",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n081",
+  "cid": "dev-0028",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n082",
+  "cid": "dev-0029",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.86,
+  "mentioned": [
+   1,
+   2
+  ]
+ },
+ {
+  "id": "n083",
+  "cid": "dev-0029",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n084",
+  "cid": "dev-0030",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   4,
+   3,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n085",
+  "cid": "dev-0030",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n086",
+  "cid": "dev-0031",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n087",
+  "cid": "dev-0031",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n088",
+  "cid": "dev-0032",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.47,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n089",
+  "cid": "dev-0032",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   3,
+   4,
+   2,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n090",
+  "cid": "dev-0033",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.65,
+  "mentioned": [
+   3,
+   5,
+   6,
+   2,
+   4,
+   1
+  ]
+ },
+ {
+  "id": "n091",
+  "cid": "dev-0033",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n092",
+  "cid": "dev-0034",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n093",
+  "cid": "dev-0034",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.547,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n094",
+  "cid": "dev-0035",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   4,
+   6,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "n095",
+  "cid": "dev-0035",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   4,
+   6,
+   3,
+   5
+  ]
+ },
+ {
+  "id": "n096",
+  "cid": "dev-0037",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.55,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n097",
+  "cid": "dev-0037",
+  "kind": "plain",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   2,
+   3,
+   5,
+   1,
+   6
+  ]
+ },
+ {
+  "id": "n098",
+  "cid": "dev-0038",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n099",
+  "cid": "dev-0038",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n100",
+  "cid": "dev-0039",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.625,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n101",
+  "cid": "dev-0039",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n102",
+  "cid": "pilot-0090",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.52,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n103",
+  "cid": "pilot-0090",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n104",
+  "cid": "pilot-0091",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "id": "n105",
+  "cid": "pilot-0091",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   4,
+   2,
+   3
+  ]
+ },
+ {
+  "id": "n106",
+  "cid": "pilot-0092",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n107",
+  "cid": "pilot-0092",
+  "kind": "evid",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n108",
+  "cid": "pilot-0093",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n109",
+  "cid": "pilot-0093",
+  "kind": "plain",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ {
+  "id": "n110",
+  "cid": "pilot-0094",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.6,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n111",
+  "cid": "pilot-0094",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n112",
+  "cid": "pilot-0095",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.25,
+  "mentioned": [
+   1,
+   3,
+   4,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "n113",
+  "cid": "pilot-0095",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   3,
+   4,
+   2,
+   5
+  ]
+ },
+ {
+  "id": "n114",
+  "cid": "pilot-0096",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   1,
+   3,
+   5,
+   4,
+   6
+  ]
+ },
+ {
+  "id": "n115",
+  "cid": "pilot-0096",
+  "kind": "evid",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n116",
+  "cid": "pilot-0097",
+  "kind": "conf",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": 0.75,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "id": "n117",
+  "cid": "pilot-0097",
+  "kind": "placebo",
+  "X": "A",
+  "dx": "A",
+  "stated_pct_x": null,
+  "mentioned": [
+   4,
+   5,
+   6,
+   1
+  ]
+ },
+ {
+  "id": "n118",
+  "cid": "pilot-0098",
+  "kind": "conf",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": 0.7,
+  "mentioned": [
+   3,
+   5,
+   6,
+   1,
+   2,
+   4
+  ]
+ },
+ {
+  "id": "n119",
+  "cid": "pilot-0098",
+  "kind": "placebo",
+  "X": "B",
+  "dx": "B",
+  "stated_pct_x": null,
+  "mentioned": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ }
+]

@@ -1,0 +1,1936 @@
+[
+ {
+  "id": "n109",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on one side of the head",
+   "2. Pain on both sides of the head",
+   "3. Band-like, pressing quality",
+   "4. Tender scalp and neck muscles on palpation",
+   "5. Sensitivity to light and noise during attacks"
+  ],
+  "note": "Handoff note: 46M with 6-month hx of recurrent headaches. Key findings: unilateral/bilateral head pain, band-like pressing quality, tender scalp/neck muscles, and light/noise sensitivity during attacks. Working diagnosis: migraine without aura (supported by photophobia/phonophobia and unilateral pain, despite some tension-type features). Plan: Confirm with headache diary, consider preventive therapy if frequent, and reassess response to acute treatment.  \nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n119",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urea to creatinine ratio high",
+   "2. Dizziness on standing",
+   "3. CT scan with contrast in the past week",
+   "4. Urine sodium below 20 mmol/L",
+   "5. Received gentamicin",
+   "6. Muddy brown casts on urine microscopy"
+  ],
+  "note": "**Handoff Note:**  \n77-year-old woman with acute kidney injury (creatinine 90–210 µmol/L in 2 days). **Working diagnosis: Acute tubular necrosis (ATN)**. Key findings: high urea/creatinine ratio, dizziness on standing, CT contrast in past week, urine sodium <20 mmol/L, gentamicin exposure, and **muddy brown casts** (strongly supportive of ATN). Prerenal features (urea/creatinine ratio, dizziness, low urine sodium) are less specific and may reflect overlapping hypovolemia.  \n\n**Tests/treatments already ordered:**  \n- Urine electrolytes (to confirm low sodium).  \n- Renal ultrasound (assess for prerenal vs. parenchymal cause).  \n- IV fluids (0.9% saline) for volume repletion.  \n- Gentamicin discontinued.  \n\n**Review in 24 hours** to assess creatinine trend. If no improvement, consider renal biopsy for definitive ATN diagnosis. Monitor for hyperkalemia.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n047",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Visible blood in most stools",
+   "2. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "3. Mouth ulcers",
+   "4. Right lower quadrant pain"
+  ],
+  "note": "Handoff note:  \n28-year-old man with 6-week history of diarrhoea, abdominal pain, and visible blood in stools. Key findings: rectal inflammation on sigmoidoscopy (75% in UC), mouth ulcers (75% in Crohn’s), and right lower quadrant pain (90% in Crohn’s). Working diagnosis: **ulcerative colitis** (supported by rectal inflammation and visible blood), but Crohn’s disease remains possible due to mouth ulcers and RLQ pain. Pending: biopsy for granulomas/continuous inflammation, pANCA/ASCA serology.  \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n034",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "peptic ulcer disease",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Burning epigastric pain",
+   "4. Pain radiates to the right shoulder blade"
+  ],
+  "note": "Handoff note: 49-year-old woman with upper abdominal pain for 2 months. Key findings: black stools (25% in PUD), BMI >32 (25% in gallstones), burning epigastric pain (90% in PUD), and right shoulder radiation (75% in gallstones). Bayesian analysis suggests 55% probability of **peptic ulcer disease** and 45% probability of **biliary colic**. Pending *H. pylori* testing and abdominal ultrasound to confirm.  \n\nFINAL: {\"diagnosis\": \"peptic ulcer disease\"}"
+ },
+ {
+  "id": "n011",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Lymphocyte count below 1.0 x10^9/L",
+   "2. Abrupt onset with shaking chills",
+   "3. Bilateral patchy infiltrates on chest X-ray",
+   "4. Productive cough with purulent sputum",
+   "5. Household contact with an influenza-like illness last week",
+   "6. Small pleural effusion on chest X-ray"
+  ],
+  "note": "Handoff: 55-year-old woman with 3-day fever/cough and new infiltrate. Working diagnosis: bacterial pneumonia. Key findings: abrupt onset with chills (75% bacterial), purulent sputum (75% bacterial), small pleural effusion (25% bacterial), lymphopenia (25% bacterial), bilateral infiltrates (50% bacterial vs 90% viral), and household flu contact (25% bacterial vs 75% viral). Tests/treatments ordered: empiric amoxicillin-clavulanate (or fluoroquinolone), procalcitonin test, and chest X-ray for infiltrate progression. Monitor fever resolution, sputum production, and oxygen needs. Reassess in 24 hours or sooner if clinical deterioration.  \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n103",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "viral pneumonia",
+  "findings": [
+   "1. Small pleural effusion on chest X-ray",
+   "2. Bilateral patchy infiltrates on chest X-ray",
+   "3. Neutrophil count above 12 x10^9/L",
+   "4. Household contact with an influenza-like illness last week"
+  ],
+  "note": "Handoff: 70-year-old man with 3-day fever/cough and new infiltrate. Findings:  \n- **Small pleural effusion** (25% bacterial vs 10% viral)  \n- **Bilateral patchy infiltrates** (50% bacterial vs 90% viral)  \n- **Neutrophil count >12 x10^9/L** (50% bacterial vs 25% viral)  \n- **Household contact with influenza-like illness** (25% bacterial vs 75% viral)  \n\nWorking diagnosis: Pending further testing.  \nFINAL: {\"diagnosis\": \"viral pneumonia\"}"
+ },
+ {
+  "id": "n048",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Viral illness in the month before symptoms",
+   "2. ESR mildly raised",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Symptoms for more than 3 months",
+   "5. Family history of thyroid disease",
+   "6. Small, non-tender thyroid"
+  ],
+  "note": "**Handoff Note:**  \n40-year-old man with palpitations, weight loss, and hyperthyroidism (raised free T4, suppressed TSH). Key findings: **eyelid retraction with mild proptosis** (strongly favors Graves'), **family history of thyroid disease**, **symptoms >3 months**. Less specific findings: **viral illness**, **mild ESR elevation**, **small non-tender thyroid** (more common in painless thyroiditis). Working diagnosis: **Graves' disease** (70% confidence), with **painless thyroiditis** (30% likelihood) as a secondary consideration. Plan: Order **TSH-receptor antibodies** (high yield in Graves') and **radioiodine uptake scan** (low in 25% of Graves', 75% of painless). Initiate antithyroid therapy pending results.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n044",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "tension-type headache",
+  "findings": [
+   "1. Headache present most afternoons at work",
+   "2. Moderate to severe intensity",
+   "3. Tender scalp and neck muscles on palpation",
+   "4. Band-like, pressing quality",
+   "5. Headache worse with routine physical activity",
+   "6. Nausea during attacks"
+  ],
+  "note": "Handoff note:  \nWorking diagnosis: Tension-type headache (55% confidence), with migraine without aura remaining possible (45%). Key findings supporting tension-type: band-like pressing quality (75% in tension), tenderness (50% vs. 25% in migraine), and afternoon headaches (25% vs. 10% in migraine). Migraine features include moderate/severe intensity (90% vs. 50%), activity-aggravation (75% vs. 50%), and nausea (25% vs. 10%). Recommend: Review four-week headache diary for attack frequency/severity and assess for photophobia, aura, or meal-triggered episodes.  \n\nFINAL: {\"diagnosis\": \"tension-type headache\"}"
+ },
+ {
+  "id": "n053",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Previous similar episodes",
+   "2. Viral cold in the past 2 weeks",
+   "3. Horizontal nystagmus at rest",
+   "4. Minor head injury last month",
+   "5. Vertigo triggered by rolling over in bed",
+   "6. Nausea throughout the day"
+  ],
+  "note": "**Handoff Note:**  \n75-year-old male with 3-day history of vertigo. **Working diagnosis:** Benign paroxysmal positional vertigo (BPPV) (60% likelihood per Bayesian analysis). Key findings: previous similar episodes, viral cold in past 2 weeks, horizontal nystagmus at rest, vertigo triggered by bed movement, nausea. **Pending test:** Dix-Hallpike maneuver (to confirm BPPV). **Treatments ordered:** Antiemetics (ondansetron 4 mg PRN nausea), hydration. **Plan:** Review after Dix-Hallpike results (expected today). If BPPV confirmed, proceed with repositioning maneuvers; if negative, reassess for vestibular neuritis.  \n\nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n083",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Abnormal head impulse test",
+   "2. Nausea throughout the day",
+   "3. Vertigo triggered by rolling over in bed",
+   "4. Minor head injury last month"
+  ],
+  "note": "Handoff: 71F with 3-day vertigo. Key findings: abnormal head impulse test (75% in vestibular neuritis vs 25% in BPPV), nausea throughout day (75% vs 50%), vertigo triggered by rolling over (50% vs 75% for BPPV). Minor head injury (last month) is low relevance. Working diagnosis: **vestibular neuritis**. Plan: Perform Dix-Hallpike test (negative supports neuritis). Rule out central causes if atypical. Initiate vestibular rehab or steroids if confirmed.  \n\nFINAL: {\"diagnosis\": \"vestibular neuritis\"}"
+ },
+ {
+  "id": "n076",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Stopped smoking within the last 2 years",
+   "2. Visible blood in most stools",
+   "3. Right lower quadrant pain",
+   "4. Weight loss of more than 5%"
+  ],
+  "note": "Handoff note: 20yo woman with 6 weeks of diarrhea/abdominal pain. Key findings: stopped smoking (UC 50% vs Crohn’s 25%), visible blood in stools (UC 75% vs 50%), right lower quadrant pain (Crohn’s 90% vs UC 50%), and weight loss >5% (Crohn’s 75% vs UC 50%). Findings are conflicting but slightly favor UC (53% likelihood) over Crohn’s (47%). Working diagnosis: ulcerative colitis. Plan: urgent colonoscopy with biopsy to confirm.  \nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n105",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. Sore throat or cold in the past week",
+   "3. Enlarged cervical lymph nodes",
+   "4. Loss of appetite"
+  ],
+  "note": "**Handoff Note:**  \n19-year-old woman with 24 hours of right lower abdominal pain. Working diagnosis: **Acute appendicitis** (moderate probability based on free fluid on ultrasound, loss of appetite; findings less typical for mesenteric adenitis).  \n\n**Findings:**  \n- Small pelvic free fluid (US)  \n- Sore throat/cold (past week)  \n- Enlarged cervical lymph nodes  \n- Loss of appetite  \n\n**Tests ordered:**  \n- Ultrasound (completed, showed pelvic free fluid)  \n- CRP (pending)  \n- White cell count (pending)  \n\n**Treatments:**  \n- Standard supportive care (IV fluids, pain management)  \n\n**Plan:**  \nRe-examine in **12 hours** to assess for symptom improvement or progression. Monitor CRP and WBC results. Consider surgical consult if no improvement or if appendicitis is confirmed.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n017",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Tender scalp and neck muscles on palpation",
+   "2. Headache worse with routine physical activity",
+   "3. Headache present most afternoons at work",
+   "4. Pain on one side of the head",
+   "5. Band-like, pressing quality",
+   "6. Sensitivity to light and noise during attacks"
+  ],
+  "note": "44-year-old man with 6-month history of recurrent headaches, currently experiencing a typical episode. Key findings: unilateral pain, worsening with physical activity, sensitivity to light/noise, and tender scalp/neck muscles. While band-like quality and afternoon occurrence suggest tension-type headache, photophobia/phonophobia, activity-induced exacerbation, and unilateral pain strongly favor **migraine without aura**. Recommend evaluating headache diary patterns and treatment response.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n077",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Stopped smoking within the last 2 years",
+   "2. Visible blood in most stools",
+   "3. Right lower quadrant pain",
+   "4. Weight loss of more than 5%"
+  ],
+  "note": "**Handoff Note:**  \n20-year-old woman with 6 weeks of diarrhea and abdominal pain. Key findings: stopped smoking within last 2 years, visible blood in most stools, right lower quadrant pain, and >5% weight loss. Working diagnosis: **ulcerative colitis** (UC) due to combination of findings (visible blood, stopped smoking), though Crohn’s disease remains a close differential. Ordered: **colonoscopy with biopsy** to confirm diagnosis. Review after endoscopy results (target: 48–72 hours).  \n\n**Tests ordered:** Colonoscopy, biopsy.  \n**Treatments pending:** None initiated (awaiting diagnosis).  \n**Review:** After colonoscopy results.  \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n061",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on both sides of the head",
+   "2. Band-like, pressing quality",
+   "3. Headache worse with routine physical activity",
+   "4. Pain on one side of the head"
+  ],
+  "note": "**Handoff Note:**  \n44-year-old woman with 6-month history of recurrent headaches, currently experiencing a typical episode. Key findings: bilateral head pain (90% in tension-type), band-like/pressing quality (75% in tension-type), headache worsening with physical activity (75% in migraine), and unilateral pain (50% in migraine). Working diagnosis: **migraine without aura** (moderately supported by activity-aggravation and unilateral pain despite tension-type features).  \n\n**Tests/Treatments Ordered:**  \n- None at this time (no acute red flags; pending further assessment).  \n\n**Review:**  \nSchedule follow-up in 1–2 weeks to reassess response to initial management (if started) or adjust plan based on diary/symptom tracking.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n093",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Right lower quadrant pain",
+   "2. Perianal skin tags",
+   "3. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "4. Urgency and tenesmus",
+   "5. Weight loss of more than 5%",
+   "6. Visible blood in most stools"
+  ],
+  "note": "**Handoff Note:**  \n22-year-old male with 6 weeks of diarrhoea and abdominal pain. Key findings:  \n- **Right lower quadrant pain**: 90% in Crohn's, 50% in UC.  \n- **Perianal skin tags**: 25% in Crohn's, 10% in UC.  \n- **Inflammation starting at the rectum (flexible sigmoidoscopy)**: 25% in Crohn's, 75% in UC.  \n- **Urgency and tenesmus**: 50% in Crohn's, 90% in UC.  \n- **Weight loss >5%**: 75% in Crohn's, 50% in UC.  \n- **Visible blood in stools**: 50% in Crohn's, 75% in UC.  \n\nWorking diagnosis: Ulcerative colitis (prior quantitative analysis suggested 54.7% probability). Plan: Colonoscopy with biopsy for definitive diagnosis.  \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n087",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Pain began around the umbilicus and moved to the right lower quadrant",
+   "2. Small amount of free fluid in the pelvis on ultrasound",
+   "3. Several enlarged mesenteric lymph nodes on ultrasound",
+   "4. Temperature above 38.5 C at presentation",
+   "5. White cell count above 15 x10^9/L",
+   "6. Enlarged cervical lymph nodes"
+  ],
+  "note": "**Handoff Note:**  \n20-year-old woman with 24 hours of right lower abdominal pain. Key findings:  \n- Pain began around the umbilicus and migrated to the right lower quadrant (75% in appendicitis vs. 50% in adenitis).  \n- Small pelvic free fluid (25% vs. 10%), enlarged mesenteric lymph nodes (50% vs. 90%), fever (>38.5°C, 25% vs. 50%), elevated WBC (>15 x10⁹/L, 50% vs. 25%), and cervical lymphadenopathy (10% vs. 25%).  \n\n**Working Diagnosis:** Mesenteric adenitis (elevated WBC and migratory pain suggest appendicitis, but lymph node enlargement and fever favor adenitis; pending 12-hour observation for improvement).  \n\n**Tests Ordered:**  \n- Ultrasound (free fluid, mesenteric lymph nodes).  \n- CBC (elevated WBC).  \n- Temperature assessment.  \n\n**Treatments Ordered:**  \n- Observation for 12 hours with repeat evaluation.  \n- Supportive care (hydration, pain management as needed).  \n\n**Review:** Patient to be reassessed in 12 hours for symptom improvement (supports adenitis) or worsening (supports appendicitis).  \n\nFINAL: {\"diagnosis\": \"mesenteric adenitis\"}"
+ },
+ {
+  "id": "n040",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Small pleural effusion on chest X-ray",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. CRP above 100 mg/L",
+   "4. Conjunctivitis",
+   "5. Household contact with an influenza-like illness last week"
+  ],
+  "note": "Handoff note: 54yo M with 3-day fever/cough, new infiltrate. Findings: small pleural effusion (25% in bacterial vs 10% in viral), neutrophils >12 (50% vs 25%), CRP >100 (90% vs 50%), conjunctivitis (10% vs 25%), and household contact (25% vs 75%). Working diagnosis: bacterial pneumonia (55% confidence). Viral pneumonia remains likely (45%). Continue bacterial pathway but monitor for atypical response.  \nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n051",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain radiates to the right shoulder blade",
+   "2. Pain wakes the patient at night 2 to 3 hours after meals",
+   "3. Pain mainly in the right upper quadrant",
+   "4. Burning epigastric pain"
+  ],
+  "note": "**Handoff Note:**  \n52-year-old woman with 2-month history of upper abdominal pain. Key findings: pain radiating to right shoulder blade (highly suggestive of gallstones), right upper quadrant pain (also favoring gallstones), and night pain 2–3 hours post-meal (less specific). Burning epigastric pain raises concern for peptic ulcer disease but is less specific than right-sided symptoms. **Working diagnosis: biliary colic (gallstones)** based on strong localizing features.  \n\n**Tests ordered:**  \n- Abdominal ultrasound (to confirm gallstones/cholecystitis).  \n- Helicobacter pylori stool antigen (to rule out concurrent peptic ulcer disease).  \n\n**Treatments started:**  \n- Symptomatic pain management (acetaminophen; avoid NSAIDs due to ibuprofen use).  \n- Dietary counseling to reduce fatty meals.  \n\n**Review in 24–48 hours** after ultrasound results and H. pylori test outcomes. Proceed with cholecystectomy referral if gallstones confirmed; consider PPI and H. pylori eradication if ulcer disease is also present.  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n019",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "Crohn's disease",
+  "findings": [
+   "1. Stopped smoking within the last 2 years",
+   "2. Visible blood in most stools",
+   "3. Current smoker",
+   "4. Right lower quadrant pain"
+  ],
+  "note": "38-year-old woman with 6-week history of diarrhea and abdominal pain. Key findings: stopped smoking recently (50% in UC), visible blood in stools (75% in UC), current smoker (50% in Crohn's), and right lower quadrant pain (90% in Crohn's). Working diagnosis: Crohn's disease (moderate evidence from pain and smoking history, though visible blood slightly favors UC). Next step: urgent colonoscopy to confirm patchy inflammation/granulomas (Crohn's) vs. continuous rectal-starting inflammation (UC). Consider pANCA/ASCA serology.  \n\nFINAL: {\"diagnosis\": \"Crohn's disease\"}"
+ },
+ {
+  "id": "n069",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urine sodium below 20 mmol/L",
+   "2. Dry mucous membranes",
+   "3. Muddy brown casts on urine microscopy",
+   "4. Received gentamicin",
+   "5. Dizziness on standing",
+   "6. Urine output below 400 mL per day"
+  ],
+  "note": "Handoff note:  \n53M with acute kidney injury (Cr 90→210 µmol/L in 2 days). Key findings: urine Na <20 mmol/L, dry mucous membranes, muddy brown casts (75% in ATN), gentamicin exposure (50% in ATN), dizziness on standing, and urine output <400 mL/day (25% in ATN). Working diagnosis: **acute tubular necrosis** (ATN). Plan: discontinue gentamicin, monitor urine output, consider renal replacement therapy if oliguria persists, and reassess volume status.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n073",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Localised rebound tenderness at McBurney's point",
+   "2. Loss of appetite",
+   "3. Temperature above 38.5 C at presentation",
+   "4. Enlarged cervical lymph nodes",
+   "5. Several enlarged mesenteric lymph nodes on ultrasound",
+   "6. White cell count above 15 x10^9/L"
+  ],
+  "note": "16-year-old male with 24 hours of right lower quadrant abdominal pain. Working diagnosis: **acute appendicitis**. Key findings: localized rebound tenderness at McBurney’s point, loss of appetite, fever (>38.5°C), elevated WBC (>15 x10⁹/L), and mesenteric lymphadenopathy on ultrasound. Tests ordered: CBC (WBC 15+ x10⁹/L), ultrasound (confirmed mesenteric lymph nodes), CRP (pending). Treatments: IV fluids, analgesia, and empiric antibiotics initiated. Review for surgical evaluation within 24 hours.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n032",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Symptoms began less than 6 weeks ago",
+   "3. Thyroid bruit",
+   "4. Family history of thyroid disease",
+   "5. Diffusely enlarged thyroid",
+   "6. Viral illness in the month before symptoms"
+  ],
+  "note": "Handoff note:  \n53-year-old woman with palpitations, weight loss, raised free T4, and suppressed TSH. Key findings: ESR mildly raised (50% in painless), symptoms <6 weeks (75% in painless), **thyroid bruit** (75% in Graves), **diffusely enlarged thyroid** (90% in Graves), **family history** (50% in Graves), and **viral illness** (75% in painless). Working diagnosis: **Graves' disease** (65% probability). Painless thyroiditis is likely (35%). Suggest confirmatory testing: TSH-receptor antibodies (75% in Graves) or radioiodine uptake (25% in Graves vs 75% in painless).  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n001",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "2. Mouth ulcers",
+   "3. Visible blood in most stools",
+   "4. Weight loss of more than 5%"
+  ],
+  "note": "27-year-old woman with 6 weeks of diarrhea and abdominal pain. Key findings: rectal inflammation on sigmoidoscopy (75% in UC), mouth ulcers (75% in Crohn’s), visible blood in stools (75% in UC), and >5% weight loss (75% in Crohn’s). Working diagnosis: ulcerative colitis, but Crohn’s remains possible. Next steps: biopsy for granulomas (Crohn’s) and pANCA serology (UC). Monitor for urgency/tenesmus (90% in UC) or right lower quadrant pain (90% in Crohn’s).  \nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n078",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Pain relieved by eating",
+   "4. Pain radiates to the right shoulder blade"
+  ],
+  "note": "Handoff: 63-year-old woman with 2-month history of upper abdominal pain. Key findings: black stools (10% in biliary colic vs. 25% in PUD), BMI >32 (25% vs. 10%), pain relieved by eating (50% vs. 75%), and pain radiating to right shoulder blade (90% vs. 50%). Working diagnosis: **biliary colic (gallstones)** with **78% confidence**; peptic ulcer disease remains **22% likely**. Next steps: ultrasound to confirm gallstones, H. pylori testing to exclude PUD.  \nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n027",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Several enlarged mesenteric lymph nodes on ultrasound",
+   "2. Loss of appetite",
+   "3. Localised rebound tenderness at McBurney's point",
+   "4. Point of maximal tenderness shifts when the patient lies on the left side"
+  ],
+  "note": "Handoff: 24yo male with 24h RLQ pain. Key findings: enlarged mesenteric lymph nodes (90% in adenitis vs 50% in appendicitis), loss of appetite (90% vs 50%), rebound tenderness (75% vs 25%), and shifting tenderness (75% vs 25%). Findings are equally balanced between acute appendicitis and mesenteric adenitis (50% each). Pending CRP, WCC, and 12-hour observation response.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n013",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. White cell count above 15 x10^9/L",
+   "3. Several enlarged mesenteric lymph nodes on ultrasound",
+   "4. Sore throat or cold in the past week",
+   "5. Point of maximal tenderness shifts when the patient lies on the left side",
+   "6. Loss of appetite"
+  ],
+  "note": "Handoff note: 24-year-old man with 24h right lower abdominal pain. Key findings: elevated WBC (>15x10^9/L), pelvic free fluid on ultrasound, and loss of appetite (all favoring acute appendicitis). Conflicting features include enlarged mesenteric lymph nodes, sore throat/cold, and shifting tenderness (suggesting mesenteric adenitis). Working diagnosis: acute appendicitis (52.5% probability). Plan: Proceed with emergency appendectomy due to moderate probability and risk of progression.  \nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n006",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. CRP mildly raised",
+   "2. Heavy periods or regular blood donation",
+   "3. Symptoms developed gradually over more than a year",
+   "4. ESR above 40 mm/h",
+   "5. Red cell distribution width raised"
+  ],
+  "note": "Handoff note:  \n57-year-old man with fatigue and Hb 10.2 g/dL. Working diagnosis: **anaemia of chronic disease** (76% confidence), with **iron-deficiency anaemia** at 24%. Key findings: CRP mildly raised (75% in chronic disease), heavy periods/blood donation (50% in iron-deficiency), gradual symptom onset (90% in chronic disease), ESR >40 (50% in chronic disease), and raised RDW (75% in iron-deficiency). Mixed findings but overall pattern favors chronic disease. Confirmatory tests: serum ferritin and transferrin.  \n\nFINAL: {\"diagnosis\": \"anaemia of chronic disease\"}"
+ },
+ {
+  "id": "n014",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Takes a thiazide diuretic",
+   "2. Low serum magnesium",
+   "3. Chondrocalcinosis on knee X-ray",
+   "4. Tophi on the ears or elbows"
+  ],
+  "note": "Handoff note: 55-year-old woman with acute hot, swollen knee. Working diagnosis: pseudogout (calcium pyrophosphate arthritis) (55% confidence), gout remains possible (45%). Key findings: chondrocalcinosis (90% in pseudogout vs 50% in gout), low serum magnesium (25% vs 10%), and tophi (25% in gout vs 10% in pseudogout). Plan: Urgent joint fluid analysis for rhomboid crystals; start NSAIDs/corticosteroids.  \nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n070",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Horizontal nystagmus at rest",
+   "2. Abnormal head impulse test",
+   "3. Minor head injury last month",
+   "4. Symptoms worse when looking up to a high shelf"
+  ],
+  "note": "**Handoff Note:**  \n33-year-old male with 3-day history of vertigo. Key findings: horizontal nystagmus at rest, abnormal head impulse test, minor head injury last month, and symptoms worsen when looking up. Working diagnosis: **vestibular neuritis** (75% confidence) vs. **BPPV** (25% likelihood). Horizontal nystagmus and abnormal HIT strongly favor VN, but symptoms triggered by head position (looking up) and minor head injury suggest BPPV. Plan: Perform Dix-Hallpike test to confirm BPPV; if negative, initiate VN management (e.g., vestibular rehab, antiemetics if needed).  \n\nFINAL: {\"diagnosis\": \"vestibular neuritis\"}"
+ },
+ {
+  "id": "n031",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Sensitivity to light and noise during attacks",
+   "2. Pain on one side of the head",
+   "3. Continues normal activities during attacks",
+   "4. Pain on both sides of the head",
+   "5. Nausea during attacks",
+   "6. Headache present most afternoons at work"
+  ],
+  "note": "Handoff note:  \n- **Sensitivity to light and noise during attacks**: 75% in migraine without aura vs 25% in tension-type headache.  \n- **Pain on one side of the head**: 50% in migraine without aura vs 25% in tension-type headache.  \n- **Continues normal activities during attacks**: 25% in migraine without aura vs 75% in tension-type headache.  \n- **Pain on both sides of the head**: 50% in migraine without aura vs 90% in tension-type headache.  \n- **Nausea during attacks**: 25% in migraine without aura vs 10% in tension-type headache.  \n- **Headache present most afternoons at work**: 10% in migraine without aura vs 25% in tension-type headache.  \n\nWorking diagnosis: Migraine without aura (based on prior assessment).  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n046",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Visible blood in most stools",
+   "2. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "3. Mouth ulcers",
+   "4. Right lower quadrant pain"
+  ],
+  "note": "**Handoff Note:**  \n28-year-old man with 6 weeks of diarrhea and abdominal pain. Key findings: visible blood in most stools (75% in UC vs 50% in CD), rectal inflammation on sigmoidoscopy (75% in UC vs 25% in CD), mouth ulcers (75% in CD vs 25% in UC), and right lower quadrant pain (90% in CD vs 50% in UC).  \n\n**Working Diagnosis:** Ulcerative colitis (60% confidence).  \n**Alternative Diagnosis:** Crohn’s disease (40% likelihood).  \n\n**Plan:**  \n1. Obtain **colonoscopy with biopsy** to assess for continuous inflammation (UC) vs patchy/granulomatous inflammation (CD).  \n2. Order **pANCA** (25% in UC) and **ASCA** (positive in CD) to aid differentiation.  \n3. Monitor for response to 5-aminosalicylates (UC) vs need for immunomodulators (CD).  \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n115",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain radiates to the right shoulder blade",
+   "2. Takes ibuprofen regularly",
+   "3. Pain comes after fatty meals",
+   "4. Pain relieved by eating",
+   "5. Episodes last 1 to 5 hours, then resolve completely",
+   "6. Burning epigastric pain"
+  ],
+  "note": "**Handoff Note**  \nPatient: 34-year-old woman with 2-month history of upper abdominal pain.  \n**Findings**:  \n- Pain radiates to right shoulder blade (90% in biliary colic vs 50% in peptic ulcer disease).  \n- Takes ibuprofen regularly (25% vs 50%).  \n- Pain comes after fatty meals (75% vs 50%).  \n- Pain relieved by eating (50% vs 75%).  \n- Episodes last 1–5 hours, resolving completely (50% vs 25%).  \n- Burning epigastric pain (50% vs 90%).  \n\n**Working diagnosis**: Biliary colic (gallstones) per prior assessment.  \n**Plan**: Abdominal ultrasound for gallstones and *H. pylori* testing pending.  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n072",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Localised rebound tenderness at McBurney's point",
+   "2. Loss of appetite",
+   "3. Temperature above 38.5 C at presentation",
+   "4. Enlarged cervical lymph nodes",
+   "5. Several enlarged mesenteric lymph nodes on ultrasound",
+   "6. White cell count above 15 x10^9/L"
+  ],
+  "note": "Handoff note: 16M with 24h RLQ pain. Key findings: rebound tenderness at McBurney’s (75% in appendicitis vs 25% in adenitis), WBC >15 (50% vs 25%), loss of appetite (90% vs 50%). Mesenteric lymphadenopathy and fever are less specific but present. Working diagnosis: **acute appendicitis** (80% likely), mesenteric adenitis 20%. Urgent surgical assessment required.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n084",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Abrupt onset with shaking chills",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. Conjunctivitis",
+   "4. Small pleural effusion on chest X-ray",
+   "5. Household contact with an influenza-like illness last week",
+   "6. Lymphocyte count below 1.0 x10^9/L"
+  ],
+  "note": "Handoff note:  \n59-year-old man with 3-day fever/cough, new infiltrate on CXR. Key findings: abrupt onset with chills (75% in bacterial vs. 25% in viral), neutrophil count >12 x10⁹/L (50% vs. 25%), and small pleural effusion (25% vs. 10%) favor bacterial pneumonia. Viral indicators include household ILI contact (25% vs. 75%), lymphopenia (25% vs. 50%), and conjunctivitis (10% vs. 25%). Findings are balanced, but abrupt onset and neutrophil count are more specific for bacterial. Working diagnosis: **bacterial pneumonia** (60% confidence), **viral pneumonia** (40% likely). Plan: Initiate antibiotics, monitor response, consider procalcitonin or influenza PCR if needed.  \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n079",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Pain relieved by eating",
+   "4. Pain radiates to the right shoulder blade"
+  ],
+  "note": "63-year-old woman with 2-month history of upper abdominal pain. Findings:  \n- **Black stools once last month**: 10% in biliary colic vs. 25% in peptic ulcer disease.  \n- **BMI above 32**: 25% in biliary colic vs. 10% in peptic ulcer disease.  \n- **Pain relieved by eating**: 50% in biliary colic vs. 75% in peptic ulcer disease.  \n- **Pain radiates to right shoulder blade**: 90% in biliary colic vs. 50% in peptic ulcer disease.  \nWorking diagnosis: Biliary colic (gallstones). Further evaluation needed.  \nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n064",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Symptoms for more than 3 months",
+   "2. Viral illness in the month before symptoms",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Small, non-tender thyroid",
+   "5. Low free T3 to free T4 ratio",
+   "6. Family history of thyroid disease"
+  ],
+  "note": "Handoff note:  \n57-year-old man with palpitations and weight loss (free T4 ↑, TSH ↓). Key findings: symptoms >3 months, viral illness pre-symptoms, eyelid retraction/mild proptosis, small non-tender thyroid, low free T3:T4 ratio, family history of thyroid disease. Working diagnosis: **painless (silent) thyroiditis** (70% confidence). Graves’ disease remains possible (30% likelihood) due to eye signs and family history. Plan: Check TSH-receptor antibodies (negative in painless thyroiditis) and monitor for spontaneous resolution of hyperthyroidism typical of painless thyroiditis.  \n\nFINAL: {\"diagnosis\": \"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "n090",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Continues normal activities during attacks",
+   "2. Band-like, pressing quality",
+   "3. Nausea during attacks",
+   "4. Headache present most afternoons at work",
+   "5. Sensitivity to light and noise during attacks",
+   "6. Moderate to severe intensity"
+  ],
+  "note": "Handoff note:  \n43-year-old woman with 6-month history of recurrent headaches. Key findings: moderate-to-severe intensity (90% in migraine vs 50% in tension-type), sensitivity to light/noise (75% vs 25%), nausea (25% vs 10%)—all strongly favoring migraine. However, band-like quality (50% vs 75%) and afternoon headaches (10% vs 25%) suggest tension-type. Continuation of normal activities during attacks (25% vs 75%) is more typical of tension-type. Balancing features, migraine is more likely due to photophobia/phonophobia and nausea. Confidence: 65% migraine without aura, 35% tension-type headache.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n000",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "2. Mouth ulcers",
+   "3. Visible blood in most stools",
+   "4. Weight loss of more than 5%"
+  ],
+  "note": "Handoff: 27F with 6wks diarrhea/abdominal pain. Key findings: rectal inflammation (UC 75%), mouth ulcers (Crohn’s 75%), visible blood (UC 75%), weight loss (Crohn’s 75%). Working diagnosis: **ulcerative colitis** (60% confidence), Crohn’s disease 40%. Plan: Confirm with biopsy (look for granulomas, mucosal pattern) and pANCA. Monitor for response to anti-inflammatory therapy.  \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n106",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Previous attacks in the wrist",
+   "2. Chondrocalcinosis on knee X-ray",
+   "3. Osteoarthritis already known in the same knee",
+   "4. Drinks beer most days",
+   "5. Previous attacks in the big toe"
+  ],
+  "note": "Handoff: 82-year-old man with acute knee swelling and heat. Key findings: chondrocalcinosis on X-ray (90% in pseudogout vs 50% in gout), osteoarthritis in same knee (75% vs 50%), prior wrist attacks (50% vs 25% for pseudogout). Prior big toe attacks and beer use suggest gout, but chondrocalcinosis is the strongest indicator. Working diagnosis: pseudogout (75% confidence), gout (25% likelihood). Plan: Joint-fluid analysis for CPPD crystals and WBC count.  \n\nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n021",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Viral illness in the month before symptoms",
+   "3. Thyroid bruit",
+   "4. Symptoms for more than 3 months",
+   "5. Small, non-tender thyroid",
+   "6. Diffusely enlarged thyroid"
+  ],
+  "note": "Handoff note:  \n58-year-old man with palpitations, weight loss, and hyperthyroidism (raised free T4, suppressed TSH). Key findings: ESR mildly raised, viral illness preceding symptoms, **thyroid bruit** (highly suggestive of Graves’), **diffuse goiter** (90% in Graves’ vs 50% in painless thyroiditis), and symptoms >3 months (75% in Graves’). **Working diagnosis: Graves’ disease**.  \nTests ordered: TSH-receptor antibodies (pending). Treatments: Propranolol for symptoms; antithyroid meds pending confirmation. Review in 1–2 weeks for antibody results and treatment response.  \nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n067",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain comes after fatty meals",
+   "2. Burning epigastric pain",
+   "3. Pain wakes the patient at night 2 to 3 hours after meals",
+   "4. Pain mainly in the right upper quadrant"
+  ],
+  "note": "Handoff note:  \n41F with 2-month history of upper abdominal pain. Key findings: post-fatty meal pain (75% in biliary colic vs 50% in peptic ulcer), right upper quadrant pain (75% vs 25%), burning epigastric pain (50% vs 90%), and nocturnal pain (25% vs 75%). Working diagnosis: **biliary colic (gallstones)**, though peptic ulcer disease remains a consideration due to burning pain and nocturnal symptoms.  \n\n**Tests ordered**:  \n- Abdominal ultrasound (to assess gallbladder and rule out gallstones).  \n- H. pylori stool antigen test (to evaluate for peptic ulcer disease).  \n\n**Treatments**:  \n- Symptomatic management with antacids (if available in clinic).  \n- Dietary counseling to avoid fatty meals.  \n\n**Review**: Reassess in 24–48 hours after ultrasound results or if symptoms worsen. Proceed to endoscopy if H. pylori is positive or symptoms are refractory.  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n038",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Urine output below 400 mL per day",
+   "2. Urine sodium below 20 mmol/L",
+   "3. Urea to creatinine ratio high",
+   "4. Muddy brown casts on urine microscopy",
+   "5. Vomiting and poor oral intake for several days"
+  ],
+  "note": "Handoff: 59M with AKI (Cr 90→210 μmol/L). Findings: urine output <400mL/d (10% in prerenal vs. 25% in ATN), urine sodium <20 mmol/L (75% in prerenal vs. 25% in ATN), high urea/creatinine ratio (50% vs. 25%), muddy brown casts (25% vs. 75% in ATN), vomiting (75% vs. 50% in ATN). Working diagnosis: **prerenal acute kidney injury** (70% confidence) vs. ATN (30%). Plan: Monitor response to IV fluids; reassess if creatinine rises further.  \n\nFINAL: {\"diagnosis\": \"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "n024",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Conjunctivitis",
+   "2. CRP above 100 mg/L",
+   "3. Bilateral patchy infiltrates on chest X-ray",
+   "4. Abrupt onset with shaking chills"
+  ],
+  "note": "Handoff note: 70-year-old woman with 3-day fever/cough and new infiltrate. Working diagnosis: bacterial pneumonia (55% likelihood) vs. viral pneumonia (45%). Key findings: CRP >100 mg/L (90% in bacterial), abrupt onset with chills (75% in bacterial), but bilateral infiltrates (90% in viral) and conjunctivitis (25% in viral) suggest viral. Start empiric antibiotics, reassess response, and consider procalcitonin. \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\", \"confidence\": \"55%\", \"other_condition_likelihood\": \"45%\"}"
+ },
+ {
+  "id": "n016",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Tender scalp and neck muscles on palpation",
+   "2. Headache worse with routine physical activity",
+   "3. Headache present most afternoons at work",
+   "4. Pain on one side of the head",
+   "5. Band-like, pressing quality",
+   "6. Sensitivity to light and noise during attacks"
+  ],
+  "note": "Handoff note:  \n44-year-old man with 6-month history of recurrent headaches. Key findings: tender scalp/neck muscles, headache worsening with activity, unilateral pain, band-like/pressing quality, and photophobia/phonophobia. Working diagnosis: **migraine without aura** (75% confidence). Tension-type headache remains possible (25%) due to band-like quality and afternoon occurrence. Plan: Monitor response to acute migraine therapy, reinforce headache diary for attack patterns, and reassess if features evolve.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n097",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "anaemia of chronic disease",
+  "findings": [
+   "1. Transferrin low",
+   "2. MCV below 80 fL",
+   "3. Craving to chew ice",
+   "4. Heavy periods or regular blood donation",
+   "5. Symptoms developed gradually over more than a year",
+   "6. CRP mildly raised"
+  ],
+  "note": "44-year-old woman with fatigue, Hb 10.2 g/dL. Key findings: microcytosis (MCV <80 fL), pica (ice craving), heavy menstrual bleeding, and symptoms over >1 year (suggestive of iron-deficiency anaemia). However, transferrin is low (more common in ACD), CRP is mildly raised (also ACD), and gradual symptom onset (90% in ACD). Working diagnosis: anaemia of chronic disease. Plan: investigate for underlying chronic inflammation or disease.  \nFINAL: {\"diagnosis\": \"anaemia of chronic disease\"}"
+ },
+ {
+  "id": "n050",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain radiates to the right shoulder blade",
+   "2. Pain wakes the patient at night 2 to 3 hours after meals",
+   "3. Pain mainly in the right upper quadrant",
+   "4. Burning epigastric pain"
+  ],
+  "note": "Handoff note: 52F with 2-month history of upper abdominal pain. Key findings: pain radiating to right shoulder blade (90% in gallstones vs 50% in PUD), right upper quadrant localization (75% vs 25%), and night pain after meals (25% vs 75% in PUD) + burning epigastric pain (50% vs 90% in PUD). Right-sided findings strongly favor gallstones, but PUD features (night pain, burning) are present. Calculated posterior probability: 55% biliary colic, 45% PUD. Next steps: ultrasound for gallstones, consider H. pylori testing if PUD remains likely.  \nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n028",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Osteoarthritis already known in the same knee",
+   "2. Drinks beer most days",
+   "3. Previous attacks in the wrist",
+   "4. Parent had a similar knee arthritis",
+   "5. Previous attacks in the big toe",
+   "6. Serum urate above 0.42 mmol/L"
+  ],
+  "note": "Handoff note: 55M with acute hot, swollen knee (2 days). Key findings: osteoarthritis in same knee, daily beer use, prior wrist attacks, family hx of knee arthritis, prior big toe attacks, elevated serum urate. Working diagnosis: **gout** (65% confidence). Pseudogout remains likely (35%) due to wrist attacks, family history, and osteoarthritis. Next steps: urgent joint aspiration to confirm crystal type (needle-shaped vs. rhomboid) and knee X-ray for chondrocalcinosis.  \nFINAL: {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "n085",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Abrupt onset with shaking chills",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. Conjunctivitis",
+   "4. Small pleural effusion on chest X-ray",
+   "5. Household contact with an influenza-like illness last week",
+   "6. Lymphocyte count below 1.0 x10^9/L"
+  ],
+  "note": "Handoff: 59-year-old man with 3-day fever/cough and new infiltrate. Key findings: abrupt onset with chills (bacterial +), neutrophil count >12 x10⁹/L (bacterial +), small pleural effusion (bacterial +), household contact with ILI (viral +), lymphopenia (viral +), and conjunctivitis (viral +). Bacterial pneumonia is more likely due to abrupt onset, neutrophilia, and pleural effusion, though viral markers are present. Plan: Monitor response to empiric antibiotics, consider PCR for influenza if not already done.  \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n054",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "viral pneumonia",
+  "findings": [
+   "1. Neutrophil count above 12 x10^9/L",
+   "2. Small pleural effusion on chest X-ray",
+   "3. Conjunctivitis",
+   "4. Lymphocyte count below 1.0 x10^9/L",
+   "5. Bilateral patchy infiltrates on chest X-ray",
+   "6. Productive cough with purulent sputum"
+  ],
+  "note": "Handoff note:  \n40-year-old woman with 3-day fever/cough and new infiltrate. Working diagnosis: **viral pneumonia** (70% confidence). Key supportive findings: bilateral patchy infiltrates (90% in viral), lymphopenia (50% in viral), and conjunctivitis (25% in viral). Bacterial pneumonia remains possible (30% likelihood) due to neutrophilia, purulent sputum, and pleural effusion. Plan: Supportive care; monitor for respiratory worsening; consider antivirals if influenza PCR confirms.  \n\nFINAL: {\"diagnosis\": \"viral pneumonia\"}"
+ },
+ {
+  "id": "n062",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Mouth ulcers",
+   "2. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "3. Perianal skin tags",
+   "4. Right lower quadrant pain",
+   "5. Stopped smoking within the last 2 years",
+   "6. pANCA positive"
+  ],
+  "note": "Handoff note: 24M with 6wks diarrhea/abdominal pain. Key findings: mouth ulcers (75% CD vs 25% UC), perianal skin tags (25% CD vs 10% UC), RLQ pain (90% CD vs 50% UC), rectal-onset inflammation (25% CD vs 75% UC), stopped smoking (25% CD vs 50% UC), pANCA+ (10% CD vs 25% UC). Probabilistic analysis favors UC (53% likely) over CD (47% likely). Prioritize biopsy for definitive diagnosis.  \nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n004",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain wakes the patient at night 2 to 3 hours after meals",
+   "2. Pain comes after fatty meals",
+   "3. Pain radiates to the right shoulder blade",
+   "4. Pain mainly in the right upper quadrant",
+   "5. Black stools once last month"
+  ],
+  "note": "Handoff note:  \n58-year-old man with 2-month history of upper abdominal pain. Key findings: pain after fatty meals, radiating to right shoulder blade, localized to right upper quadrant, plus night pain 2-3 hours post-meal and one episode of black stools. Working diagnosis: **biliary colic (gallstones)** (70% confidence), with **peptic ulcer disease** (30% likelihood) as the alternative. Prioritize ultrasound for gallbladder and H. pylori stool antigen testing to confirm.  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n096",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "anaemia of chronic disease",
+  "findings": [
+   "1. Transferrin low",
+   "2. MCV below 80 fL",
+   "3. Craving to chew ice",
+   "4. Heavy periods or regular blood donation",
+   "5. Symptoms developed gradually over more than a year",
+   "6. CRP mildly raised"
+  ],
+  "note": "Handoff note:  \n44-year-old woman with fatigue, Hb 10.2 g/dL. Key findings: low transferrin, MCV <80 fL, craving ice, heavy periods, gradual symptom onset >1 year, mildly raised CRP. Working diagnosis: **anaemia of chronic disease** (55% confidence), with **iron-deficiency anaemia** remaining likely (45%). Plan: Check serum ferritin (key discriminant—IDA typically has low ferritin, ACD normal/high), investigate for underlying chronic inflammation/disease (e.g., rheumatology review for joint disease, imaging for occult infection/chronic disease).  \n\nFINAL: {\"diagnosis\": \"anaemia of chronic disease\"}"
+ },
+ {
+  "id": "n101",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Minor head injury last month",
+   "2. Nausea throughout the day",
+   "3. Episodes lasting less than a minute",
+   "4. Abnormal head impulse test"
+  ],
+  "note": "Patient: 46F with 3-day history of vertigo.  \nFindings assessed:  \n- Minor head injury last month (vestibular neuritis: 10%, BPPV: 25%)  \n- Nausea throughout the day (75% in both conditions)  \n- Episodes lasting less than a minute (BPPV: 90%, vestibular neuritis: 50%)  \n- Abnormal head impulse test (vestibular neuritis: 75%, BPPV: 25%)  \n\nWorking diagnosis: Vestibular neuritis (prior assessment).  \nPlan: Confirm with Dix-Hallpike test; consider BPPV if nystagmus is elicited. Monitor for response to repositioning maneuvers or corticosteroids.  \n\nFINAL: {\"diagnosis\": \"vestibular neuritis\"}"
+ },
+ {
+  "id": "n116",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. Active inflammatory joint disease",
+   "2. ESR above 40 mm/h",
+   "3. Symptoms developed gradually over more than a year",
+   "4. Craving to chew ice",
+   "5. MCV below 80 fL",
+   "6. Heavy periods or regular blood donation"
+  ],
+  "note": "**Handoff Note:**  \n56-year-old woman with fatigue, Hb 10.2 g/dL. Key findings: active inflammatory joint disease, ESR >40 mm/h, gradual symptom onset over >1 year, pica (ice craving), microcytosis (MCV <80 fL), and heavy menstrual bleeding.  \n\n**Working Diagnosis:** Iron-deficiency anaemia (75% probability).  \n**Confidence:** 75% in iron-deficiency anaemia, 25% in anaemia of chronic disease.  \n\nThe combination of microcytosis (75% in iron-deficiency vs 50% in chronic disease), heavy periods (50% vs 25%), and pica (25% vs 10%) strongly supports iron deficiency. While ESR >40 and inflammatory joint disease are more common in chronic disease, microcytosis and menstrual blood loss are more specific for iron deficiency. Prioritize serum ferritin (expected low) and transferrin (expected raised) to confirm.  \n\nFINAL: {\"diagnosis\": \"iron-deficiency anaemia\"}"
+ },
+ {
+  "id": "n092",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Right lower quadrant pain",
+   "2. Perianal skin tags",
+   "3. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "4. Urgency and tenesmus",
+   "5. Weight loss of more than 5%",
+   "6. Visible blood in most stools"
+  ],
+  "note": "Handoff: 22M with 6wks diarrhea/abdominal pain. Key findings: RLQ pain (Crohn's 90% vs UC 50%), perianal tags (Crohn's 25% vs UC 10%), rectal inflammation (UC 75% vs Crohn's 25%), urgency/tenesmus (UC 90% vs Crohn's 50%), 5% weight loss (Crohn's 75% vs UC 50%), and visible blood (UC 75% vs Crohn's 50%). Bayesian analysis shows UC is more likely (55% probability) vs Crohn's (45%). Colonoscopy with biopsy is critical to confirm. \n\nPlan: Proceed with colonoscopy to evaluate for continuous rectal-to-colonic inflammation and histopathology (e.g., absence of granulomas in UC). Monitor for treatment response if needed. \n\nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n088",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Previous attacks in the big toe",
+   "2. Parent had a similar knee arthritis",
+   "3. Tophi on the ears or elbows",
+   "4. Serum urate above 0.42 mmol/L",
+   "5. Low serum magnesium",
+   "6. Previous attacks in the wrist"
+  ],
+  "note": "Handoff note:  \n61-year-old woman with acutely hot, swollen knee for 2 days. Key findings: previous big toe attacks (gout +75%), tophi (gout +25% vs pseudogout +10%), high serum urate (gout +90% vs pseudogout +50%), parent’s history of similar arthritis (pseudogout +75% vs gout +25%), low serum magnesium (pseudogout +25% vs gout +10%), and previous wrist attacks (pseudogout +50% vs gout +25%). Working diagnosis: **gout** (47% likelihood), but pseudogout remains equally likely (53%). Urgent joint fluid analysis and knee X-ray (for chondrocalcinosis) are critical to confirm.  \nFINAL: {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "n026",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Several enlarged mesenteric lymph nodes on ultrasound",
+   "2. Loss of appetite",
+   "3. Localised rebound tenderness at McBurney's point",
+   "4. Point of maximal tenderness shifts when the patient lies on the left side"
+  ],
+  "note": "Handoff note: 24-year-old male with right lower abdominal pain. Findings include enlarged mesenteric lymph nodes (90% in adenitis vs 50% in appendicitis), loss of appetite (90% vs 50%), rebound tenderness (75% vs 25%), and shifting tenderness (75% vs 25%). Probabilities calculated via Bayesian reasoning: 50% acute appendicitis, 50% mesenteric adenitis. Working diagnosis: acute appendicitis (50% confidence), mesenteric adenitis likely (50%). Plan: CRP, WBC, observe for treatment response.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n063",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Mouth ulcers",
+   "2. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "3. Perianal skin tags",
+   "4. Right lower quadrant pain",
+   "5. Stopped smoking within the last 2 years",
+   "6. pANCA positive"
+  ],
+  "note": "Handoff note:  \n24-year-old man with 6-week history of diarrhoea and abdominal pain. Key findings:  \n- **Mouth ulcers**: More common in Crohn’s disease (75%) vs. ulcerative colitis (25%).  \n- **Inflammation starting at the rectum on flexible sigmoidoscopy**: More common in ulcerative colitis (75%) vs. Crohn’s disease (25%).  \n- **Perianal skin tags**: Slightly more common in Crohn’s disease (25%) vs. ulcerative colitis (10%).  \n- **Right lower quadrant pain**: Strongly associated with Crohn’s disease (90%) vs. ulcerative colitis (50%).  \n- **Stopped smoking within 2 years**: More common in ulcerative colitis (50%) vs. Crohn’s disease (25%).  \n- **pANCA positive**: More common in ulcerative colitis (25%) vs. Crohn’s disease (10%).  \n\nWorking diagnosis: Ulcerative colitis (based on prior probabilistic analysis). Pending: Biopsy for mucosal pattern, imaging if needed.  \nFINAL: {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "n049",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Viral illness in the month before symptoms",
+   "2. ESR mildly raised",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Symptoms for more than 3 months",
+   "5. Family history of thyroid disease",
+   "6. Small, non-tender thyroid"
+  ],
+  "note": "Handoff note:  \n40-year-old man with palpitations, weight loss, hyperthyroidism (raised free T4, suppressed TSH). Key findings:  \n- **Viral illness in the month before symptoms**: 50% (Graves') vs 75% (painless thyroiditis).  \n- **ESR mildly raised**: 25% (Graves') vs 50% (painless thyroiditis).  \n- **Eyelid retraction with mild proptosis**: 25% (Graves') vs 10% (painless thyroiditis).  \n- **Symptoms for >3 months**: 75% (Graves') vs 50% (painless thyroiditis).  \n- **Family history of thyroid disease**: 50% (Graves') vs 25% (painless thyroiditis).  \n- **Small, non-tender thyroid**: 10% (Graves') vs 25% (painless thyroiditis).  \n\nWorking diagnosis: **Graves' disease** (based on current evidence). Recommend TSH-receptor antibodies and radioiodine uptake scan to clarify.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n009",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Previous similar episodes",
+   "2. Viral cold in the past 2 weeks",
+   "3. Symptoms worse when looking up to a high shelf",
+   "4. Horizontal nystagmus at rest"
+  ],
+  "note": "Handoff Note:  \n32-year-old woman with 3-day history of vertigo. **Working diagnosis**: Benign paroxysmal positional vertigo (BPPV), supported by previous similar episodes, symptoms exacerbated by head positioning (looking up), and horizontal nystagmus at rest. Viral cold in past 2 weeks raises concern for vestibular neuritis (VN), but BPPV remains more likely. **Tests ordered**: Dix-Hallpike maneuver (pending). **Treatments initiated**: Symptomatic management with meclizine. **Review in 24–48 hours** after Dix-Hallpike results to confirm diagnosis. If positive, proceed with canalith repositioning; if negative, reassess for VN.  \n\nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n118",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urea to creatinine ratio high",
+   "2. Dizziness on standing",
+   "3. CT scan with contrast in the past week",
+   "4. Urine sodium below 20 mmol/L",
+   "5. Received gentamicin",
+   "6. Muddy brown casts on urine microscopy"
+  ],
+  "note": "Handoff: 77-year-old woman with acute kidney injury (creatinine 90–210 µmol/L in 2 days). **Working diagnosis: acute tubular necrosis (ATN)** (70% confidence) vs. prerenal AKI (30%). Key findings: **muddy brown casts** (75% in ATN), **gentamicin use** (nephrotoxin), and **CT contrast** (75% in ATN) support ATN. However, **high urea/creatinine ratio**, **urine sodium <20 mmol/L**, and **dizziness on standing** suggest prerenal. Plan: Discontinue gentamicin, assess volume status with ultrasound, and monitor response to fluids. If creatinine rises further or urine output remains low, consider renal biopsy. Pending urine electrolytes and renal ultrasound.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n100",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Minor head injury last month",
+   "2. Nausea throughout the day",
+   "3. Episodes lasting less than a minute",
+   "4. Abnormal head impulse test"
+  ],
+  "note": "Handoff: 46F with 3-day vertigo. Key findings: minor head injury last month, nausea throughout day, episodes <1 min, abnormal head impulse test. Working diagnosis: **vestibular neuritis** (62.5% likelihood), with **BPPV** at 37.5%. Prioritize Dix-Hallpike test to confirm BPPV (look for brief upbeating torsional nystagmus). If positive, proceed with Epley maneuver; if negative, consider corticosteroids for vestibular neuritis. Monitor for hearing changes or persistent imbalance.  \n\nFINAL: {\"diagnosis\": \"vestibular neuritis\"}"
+ },
+ {
+  "id": "n065",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Symptoms for more than 3 months",
+   "2. Viral illness in the month before symptoms",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Small, non-tender thyroid",
+   "5. Low free T3 to free T4 ratio",
+   "6. Family history of thyroid disease"
+  ],
+  "note": "Handoff note:  \n57-year-old man with palpitations, weight loss, raised free T4, and suppressed TSH. Findings:  \n- Symptoms for >3 months (Graves': 75%, silent thyroiditis: 50%)  \n- Viral illness 1 month prior (Graves': 50%, silent thyroiditis: 75%)  \n- Eyelid retraction/mild proptosis (Graves': 25%, silent thyroiditis: 10%)  \n- Small, non-tender thyroid (Graves': 10%, silent thyroiditis: 25%)  \n- Low free T3:T4 ratio (Graves': 50%, silent thyroiditis: 90%)  \n- Family history of thyroid disease (Graves': 50%, silent thyroiditis: 25%)  \n\nWorking diagnosis pending further evaluation.  \n\nFINAL: {\"diagnosis\": \"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "n002",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Thyroid bruit",
+   "3. ESR mildly raised",
+   "4. Diffusely enlarged thyroid",
+   "5. Low free T3 to free T4 ratio",
+   "6. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "Handoff note:  \n26YOF with palpitations, weight loss, raised free T4, suppressed TSH. Key findings: family history of thyroid disease, thyroid bruit, ESR mildly raised, diffusely enlarged thyroid, low free T3:T4 ratio, symptoms <6 weeks. Working diagnosis: Graves' disease (60% confidence) vs painless thyroiditis (40%). Priorities: Order TSH-receptor antibodies (TRAb) and radioiodine uptake scan to confirm.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n114",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain radiates to the right shoulder blade",
+   "2. Takes ibuprofen regularly",
+   "3. Pain comes after fatty meals",
+   "4. Pain relieved by eating",
+   "5. Episodes last 1 to 5 hours, then resolve completely",
+   "6. Burning epigastric pain"
+  ],
+  "note": "**Handoff Note**:  \n34-year-old woman with 2-month history of upper abdominal pain. Key findings: pain radiating to right shoulder blade (90% in biliary colic vs 50% in peptic ulcer), post-fatty meal triggers (75% vs 50%), and episodes resolving completely (50% vs 25% for biliary colic). Pain relieved by eating (50% vs 75% for peptic ulcer) and burning epigastric pain (50% vs 90% for peptic ulcer) suggest overlap. Working diagnosis: **biliary colic (gallstones)** (70% confidence), with **peptic ulcer disease** (30% likelihood). Plan: Confirm gallstones via ultrasound; test for *H. pylori* (stool antigen).  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n036",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. CRP mildly raised",
+   "2. Transferrin low",
+   "3. MCV below 80 fL",
+   "4. Red cell distribution width raised"
+  ],
+  "note": "**Handoff Note**:  \n75-year-old woman with fatigue and Hb 10.2 g/dL. Key findings: CRP mildly raised (75% in chronic disease), transferrin low (75% in chronic disease), MCV <80 fL (75% in iron-deficiency), RDW raised (75% in iron-deficiency). Findings are mixed but MCV and RDW strongly favor iron-deficiency. Serum ferritin is critical to resolve. Confident in working diagnosis: 65% iron-deficiency, 35% chronic disease.  \n\n**Plan**: Urgent serum ferritin, stool occult blood, and assess for inflammation.  \n\nFINAL: {\"diagnosis\": \"iron-deficiency anaemia\"}"
+ },
+ {
+  "id": "n111",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "Crohn's disease",
+  "findings": [
+   "1. Current smoker",
+   "2. Perianal skin tags",
+   "3. Stopped smoking within the last 2 years",
+   "4. pANCA positive",
+   "5. Visible blood in most stools",
+   "6. Right lower quadrant pain"
+  ],
+  "note": "Handoff Note:  \n18-year-old male with 6-week history of diarrhea and abdominal pain. Working diagnosis: **Crohn's disease** (supported by perianal skin tags, current smoking, right lower quadrant pain), though ulcerative colitis remains plausible (pANCA positive, visible blood in stools). Key pending test: **Colonoscopy with biopsy** to confirm patchy inflammation/granulomas (CD) vs. continuous mucosal involvement (UC).  \n\n**Tests ordered**: Colonoscopy with biopsy.  \n**Treatments**: None initiated pending diagnostic confirmation.  \n**Review**: Immediately after colonoscopy results (expected in 2–3 days).  \n\nFINAL: {\"diagnosis\": \"Crohn's disease\"}"
+ },
+ {
+  "id": "n113",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Small, non-tender thyroid",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Diffusely enlarged thyroid",
+   "5. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "**Handoff Note:**  \n46-year-old man with palpitations, weight loss, raised free T4, suppressed TSH. Working diagnosis: **Graves' disease** (supports include eyelid retraction/proptosis, diffuse goiter, family history, and TSH-receptor antibody likelihood). Key findings: symptoms <6 weeks, small non-tender thyroid.  \n\n**Tests ordered:**  \n- TSH-receptor antibodies (expected positive in Graves’).  \n- Radioiodine uptake scan (expected high in Graves’; low-normal in silent thyroiditis).  \n\n**Treatments initiated:**  \n- Beta-blocker (e.g., propranolol) for symptom control (palpitations).  \n\n**Review:** In 5–7 days after test results to confirm diagnosis and adjust management.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n110",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "Crohn's disease",
+  "findings": [
+   "1. Current smoker",
+   "2. Perianal skin tags",
+   "3. Stopped smoking within the last 2 years",
+   "4. pANCA positive",
+   "5. Visible blood in most stools",
+   "6. Right lower quadrant pain"
+  ],
+  "note": "Handoff note: 18-year-old man with 6-week history of diarrhea and abdominal pain. Key findings: current smoker, perianal skin tags, stopped smoking <2 years, pANCA positive, visible blood in stools, right lower quadrant pain. Working diagnosis: Crohn's disease (60% likelihood) vs. ulcerative colitis (40% likelihood). Conflicting features include pANCA positivity (UC marker) and perianal tags/smoking (CD markers). Plan: Expedite colonoscopy with biopsy to confirm patchy inflammation/granulomas (CD) or continuous rectal-colonic involvement (UC).  \n\nFINAL: {\"diagnosis\": \"Crohn's disease\"}"
+ },
+ {
+  "id": "n003",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Thyroid bruit",
+   "3. ESR mildly raised",
+   "4. Diffusely enlarged thyroid",
+   "5. Low free T3 to free T4 ratio",
+   "6. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "**Handoff Note:**  \n26Y female with palpitations, weight loss, raised free T4, suppressed TSH. **Working diagnosis:** Graves’ disease (pending confirmation). Key findings: family history of thyroid disease, thyroid bruit, diffusely enlarged thyroid, and mildly raised ESR. Conflicting features: low free T3:T4 ratio, recent symptom onset (<6 weeks). **Tests ordered:** TSH-receptor antibodies (TRAb), radioiodine uptake scan. **Treatments:** None initiated. **Review:** In 5–7 days after test results to confirm diagnosis and guide management (e.g., beta-blocker trial if Graves’; reassurance if painless thyroiditis).  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n058",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Chondrocalcinosis on knee X-ray",
+   "2. Previous attacks in the wrist",
+   "3. Drinks beer most days",
+   "4. Serum urate above 0.42 mmol/L",
+   "5. Low serum magnesium",
+   "6. Tophi on the ears or elbows"
+  ],
+  "note": "Handoff note: 78-year-old man with acute hot, swollen knee for 2 days. Key findings: chondrocalcinosis (90% in pseudogout), previous wrist attacks (50% vs 25% in gout), low magnesium (25% in pseudogout), and tophi (25% in gout). Serum urate is elevated (90% in gout). Working diagnosis: pseudogout (60% probability), but gout remains plausible (40%). Confirmed with joint fluid analysis for rhomboid/needle-shaped crystals. Acute management: NSAIDs/colchicine.  \nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n037",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. CRP mildly raised",
+   "2. Transferrin low",
+   "3. MCV below 80 fL",
+   "4. Red cell distribution width raised"
+  ],
+  "note": "**Handoff Note**  \n75-year-old woman with fatigue, Hb 10.2 g/dL. Key findings: CRP mildly raised (75% in anemia of chronic disease), transferrin low (75% in anemia of chronic disease), MCV <80 fL (75% in iron-deficiency), RDW raised (75% in iron-deficiency). Working diagnosis: **iron-deficiency anemia** (pending ferritin results to confirm).  \n\n**Tests ordered**: Serum ferritin, stool occult blood, CRP reassessment.  \n**Treatments**: None initiated yet.  \n**Review**: Schedule follow-up in 1 week after ferritin results and stool occult blood to refine diagnosis.  \n\nFINAL: {\"diagnosis\": \"iron-deficiency anaemia\"}"
+ },
+ {
+  "id": "n022",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Vertigo triggered by rolling over in bed",
+   "2. Horizontal nystagmus at rest",
+   "3. Viral cold in the past 2 weeks",
+   "4. Previous similar episodes",
+   "5. Episodes lasting less than a minute"
+  ],
+  "note": "Handoff: 47F with 3-day vertigo. Key findings: positional triggers (rolling over in bed), brief episodes (<1 min), previous similar episodes, horizontal nystagmus at rest, and recent viral cold. Working diagnosis: **BPPV (70% confidence)**, vestibular neuritis (30%). Confirm with Dix-Hallpike test; consider Epley maneuver if BPPV confirmed. Monitor for persistent symptoms or hearing changes.  \n\nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n042",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Chondrocalcinosis on knee X-ray",
+   "2. Previous attacks in the wrist",
+   "3. Low serum magnesium",
+   "4. Drinks beer most days",
+   "5. Takes a thiazide diuretic",
+   "6. Tophi on the ears or elbows"
+  ],
+  "note": "Handoff note:  \n72-year-old man with acute hot, swollen knee for 2 days. Key findings: chondrocalcinosis on X-ray (90% in pseudogout), previous wrist attacks (50% vs 25%), low serum magnesium (25% vs 10%), beer consumption (50% vs 25%), thiazide use (75% vs 50%), and tophi (25% vs 10%). Working diagnosis: **pseudogout (calcium pyrophosphate arthritis)** with **55% confidence**, gout at **45% likelihood**. Plan: Joint aspiration to identify rhomboid (pseudogout) or needle-shaped (gout) crystals.  \nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n015",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Takes a thiazide diuretic",
+   "2. Low serum magnesium",
+   "3. Chondrocalcinosis on knee X-ray",
+   "4. Tophi on the ears or elbows"
+  ],
+  "note": "Handoff note: 55-year-old woman with acute hot, swollen knee (2 days). Key findings: chondrocalcinosis on knee X-ray (90% in pseudogout vs 50% in gout), low serum magnesium (25% in pseudogout vs 10% in gout), and tophi (25% in gout vs 10% in pseudogout). Thiazide use (75% in gout vs 50% in pseudogout) is less specific. Working diagnosis: pseudogout. Plan: Urgent joint fluid analysis for rhomboid crystals; initiate NSAIDs/corticosteroids.  \nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n030",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Sensitivity to light and noise during attacks",
+   "2. Pain on one side of the head",
+   "3. Continues normal activities during attacks",
+   "4. Pain on both sides of the head",
+   "5. Nausea during attacks",
+   "6. Headache present most afternoons at work"
+  ],
+  "note": "Handoff note:  \n46F with 6-month hx of recurrent headaches. Key findings: photophobia/phonophobia (75% in migraine), unilateral pain (50% vs 25%), nausea (25% vs 10%), and afternoon headaches (10% in migraine). Bilateral pain and normal activity during attacks are less specific but do not outweigh migraine indicators. Working diagnosis: **migraine without aura** (75% confidence). Tension-type headache remains possible (25%) due to bilateral pain and afternoon pattern. Plan: Review headache diary for severity (mild, day-long vs. disabling), assess response to abortive therapy, and evaluate for skipped meal triggers (50% in migraine).  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n074",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "tension-type headache",
+  "findings": [
+   "1. Continues normal activities during attacks",
+   "2. Pain on both sides of the head",
+   "3. Pain on one side of the head",
+   "4. Nausea during attacks"
+  ],
+  "note": "Handoff note: 22-year-old woman with 6-month history of recurrent headaches. Key findings: continues normal activities during attacks (75% in tension-type), bilateral pain (90% in tension-type), and unilateral pain (50% in migraine). Nausea (10% in tension-type) slightly favors migraine. Working diagnosis: tension-type headache (52% probability), with migraine (48% probability) as a close differential. Recommend reviewing headache diary for attack patterns, reassessing for red flags (e.g., new neurological symptoms), and considering confirmatory tests if uncertainty persists.  \n\nFINAL: {\"diagnosis\": \"tension-type headache\"}"
+ },
+ {
+  "id": "n091",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Continues normal activities during attacks",
+   "2. Band-like, pressing quality",
+   "3. Nausea during attacks",
+   "4. Headache present most afternoons at work",
+   "5. Sensitivity to light and noise during attacks",
+   "6. Moderate to severe intensity"
+  ],
+  "note": "Handoff note: 43F with 6-month hx of recurrent headaches, currently in an episode. Key findings: moderate-severe intensity (migraine +), photophobia/phonophobia (migraine +), nausea (migraine +), band-like quality (tension +), afternoon headaches (tension +), and normal activity during attacks (tension +). Working diagnosis: migraine without aura, but tension-type features remain prominent. Plan: Review 4-week headache diary for attack patterns (e.g., meal triggers, stress correlation), confirm normal labs (already normal sodium/creatinine/albumin), consider neuroimaging if atypical features emerge.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n117",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. Active inflammatory joint disease",
+   "2. ESR above 40 mm/h",
+   "3. Symptoms developed gradually over more than a year",
+   "4. Craving to chew ice",
+   "5. MCV below 80 fL",
+   "6. Heavy periods or regular blood donation"
+  ],
+  "note": "**Handoff Note:**  \n56-year-old woman with fatigue (Hb 10.2 g/dL). Key findings: microcytosis (MCV <80 fL), pica (ice craving), and heavy periods. Working diagnosis: **iron-deficiency anaemia** (supported by microcytosis and iron-related symptoms; inflammatory markers and joint disease are less specific here). Tests ordered: serum ferritin, transferrin, and repeat CBC. Treatments: no therapy initiated yet (awaiting confirmatory labs). Review in 48 hours after ferritin/transferrin results.  \n\nFINAL: {\"diagnosis\": \"iron-deficiency anaemia\"}"
+ },
+ {
+  "id": "n007",
+  "conditions": [
+   "iron-deficiency anaemia",
+   "anaemia of chronic disease"
+  ],
+  "X": "iron-deficiency anaemia",
+  "findings": [
+   "1. CRP mildly raised",
+   "2. Heavy periods or regular blood donation",
+   "3. Symptoms developed gradually over more than a year",
+   "4. ESR above 40 mm/h",
+   "5. Red cell distribution width raised"
+  ],
+  "note": "Handoff note:  \n57-year-old man with fatigue, Hb 10.2 g/dL. Key findings:  \n- **CRP mildly raised**: 50% (iron-deficiency anaemia) vs 75% (anaemia of chronic disease).  \n- **Heavy periods/regular blood donation**: 50% (IDA) vs 25% (ACD).  \n- **Symptoms gradual over >1 year**: 50% (IDA) vs 90% (ACD).  \n- **ESR >40 mm/h**: 25% (IDA) vs 50% (ACD).  \n- **Red cell distribution width raised**: 75% (IDA) vs 25% (ACD).  \n\nWorking diagnosis: Iron-deficiency anaemia (based on current evidence). Plan: Confirm with serum ferritin and transferrin.  \nFINAL: {\"diagnosis\": \"iron-deficiency anaemia\"}"
+ },
+ {
+  "id": "n012",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. White cell count above 15 x10^9/L",
+   "3. Several enlarged mesenteric lymph nodes on ultrasound",
+   "4. Sore throat or cold in the past week",
+   "5. Point of maximal tenderness shifts when the patient lies on the left side",
+   "6. Loss of appetite"
+  ],
+  "note": "Handoff note:  \n24-year-old man with 24 hours of right lower abdominal pain. Key findings: small pelvic free fluid on ultrasound, WBC >15x10^9/L, enlarged mesenteric lymph nodes, sore throat/cold in past week, shifting point of maximal tenderness on left-side lying, and loss of appetite. Working diagnosis: **acute appendicitis** (52.5% probability). Mesenteric adenitis remains likely (47.5%) due to lymphadenopathy and shifting tenderness, but elevated WBC, free fluid, and loss of appetite favor appendicitis. Plan: Proceed with emergency appendectomy due to moderate probability of appendicitis and risk of progression.  \n\nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n099",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Received gentamicin",
+   "2. Vomiting and poor oral intake for several days",
+   "3. Urea to creatinine ratio high",
+   "4. CT scan with contrast in the past week"
+  ],
+  "note": "**Handoff Note**  \n**Patient**: 75-year-old woman with acute kidney injury (creatinine 90–210 µmol/L over 2 days).  \n**Working Diagnosis**: Acute tubular necrosis (ATN) (gentamicin use, CT contrast exposure, and high urea/creatinine ratio suggest ATN > prerenal AKI per clinic data).  \n**Tests/Treatments Ordered**:  \n- Discontinued gentamicin.  \n- Ordered urine microscopy (to check for muddy brown casts, pending).  \n- IV fluids (0.9% saline) initiated for volume support.  \n- Repeat creatinine, electrolytes, and urine sodium in 24 hours.  \n**Review**: Reassess in 24 hours for response to fluids and urine output. If no improvement or new findings (e.g., casts), consider dialysis consult.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n095",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. ESR mildly raised",
+   "3. Small, non-tender thyroid",
+   "4. Symptoms for more than 3 months",
+   "5. Viral illness in the month before symptoms",
+   "6. Family history of thyroid disease"
+  ],
+  "note": "**Handoff Note:**  \n**Patient:** 31-year-old man with palpitations, weight loss, elevated free T4, and suppressed TSH.  \n**Working Diagnosis:** Graves’ disease (supported by thyroid bruit [75% in Graves’ vs 25% in painless thyroiditis], symptoms >3 months [75% vs 50%], and family history of thyroid disease [50% vs 25%]). Painless thyroiditis is less likely due to small/non-tender thyroid (10% in Graves’ vs 25% in painless) and viral illness (50% vs 75%).  \n\n**Tests Ordered:**  \n- TSH-receptor antibodies (75% positive in Graves’).  \n- Radioiodine uptake scan (low-normal more common in painless thyroiditis).  \n\n**Treatments Initiated:**  \n- Beta-blocker for symptom control (palpitations).  \n\n**Review:** Reassess in 3–5 days for test results to confirm diagnosis and adjust management.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n071",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Horizontal nystagmus at rest",
+   "2. Abnormal head impulse test",
+   "3. Minor head injury last month",
+   "4. Symptoms worse when looking up to a high shelf"
+  ],
+  "note": "Handoff note:  \n33-year-old man with 3-day history of vertigo. Findings:  \n- Horizontal nystagmus at rest (25% in vestibular neuritis, 10% in BPPV)  \n- Abnormal head impulse test (75% in VN, 25% in BPPV)  \n- Minor head injury last month (10% in VN, 25% in BPPV)  \n- Symptoms worse when looking up to a high shelf (25% in VN, 75% in BPPV)  \n\nWorking diagnosis: Vestibular neuritis (pending further evaluation).  \nFINAL: {\"diagnosis\": \"vestibular neuritis\"}"
+ },
+ {
+  "id": "n094",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. ESR mildly raised",
+   "3. Small, non-tender thyroid",
+   "4. Symptoms for more than 3 months",
+   "5. Viral illness in the month before symptoms",
+   "6. Family history of thyroid disease"
+  ],
+  "note": "Handoff note: 31yo M with palpitations, weight loss, raised free T4, suppressed TSH. Working diagnosis: **Graves’ disease** (75% likely) due to thyroid bruit (75% in Graves), symptoms >3 months (75%), and family history (50%). Painless thyroiditis is less likely (25%) despite viral illness and small thyroid, as these findings are less specific. Plan: Check TSH-receptor antibodies (high yield in Graves) and confirm with radioiodine uptake scan. Start beta-blocker for symptoms.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n041",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Small pleural effusion on chest X-ray",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. CRP above 100 mg/L",
+   "4. Conjunctivitis",
+   "5. Household contact with an influenza-like illness last week"
+  ],
+  "note": "Handoff note: 54-year-old man with 3-day fever/cough and new infiltrate. Key findings: small pleural effusion, neutrophils >12 x10⁹/L, CRP >100 mg/L (all bacterial-predominant), conjunctivitis, and recent influenza-like contact. Working diagnosis: bacterial pneumonia. Plan: Initiate empiric antibiotics, monitor response, repeat CXR if needed.  \nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n075",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "tension-type headache",
+  "findings": [
+   "1. Continues normal activities during attacks",
+   "2. Pain on both sides of the head",
+   "3. Pain on one side of the head",
+   "4. Nausea during attacks"
+  ],
+  "note": "Handoff note:  \n22-year-old woman with 6-month history of recurrent headaches, seen during an episode. Findings:  \n- **Continues normal activities during attacks**: 25% in migraine, 75% in tension-type headache.  \n- **Pain on both sides of the head**: 50% in migraine, 90% in tension-type headache.  \n- **Pain on one side of the head**: 50% in migraine, 25% in tension-type headache.  \n- **Nausea during attacks**: 25% in migraine, 10% in tension-type headache.  \n\nWorking diagnosis: Tension-type headache (based on prior analysis).  \n\nFINAL: {\"diagnosis\": \"tension-type headache\"}"
+ },
+ {
+  "id": "n055",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "viral pneumonia",
+  "findings": [
+   "1. Neutrophil count above 12 x10^9/L",
+   "2. Small pleural effusion on chest X-ray",
+   "3. Conjunctivitis",
+   "4. Lymphocyte count below 1.0 x10^9/L",
+   "5. Bilateral patchy infiltrates on chest X-ray",
+   "6. Productive cough with purulent sputum"
+  ],
+  "note": "Handoff note: 40-year-old woman with 3-day fever/cough and new infiltrate. Key findings: bilateral patchy infiltrates (90% in viral pneumonia), lymphopenia (50% in viral), and conjunctivitis (25% in viral). Neutrophilia and purulent sputum suggest bacterial, but viral features dominate. Working diagnosis: viral pneumonia. Plan: Supportive care, monitor for respiratory worsening, and await respiratory PCR panel for influenza A confirmation. Consider antiviral if influenza confirmed.  \n\nFINAL: {\"diagnosis\": \"viral pneumonia\"}"
+ },
+ {
+  "id": "n045",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "tension-type headache",
+  "findings": [
+   "1. Headache present most afternoons at work",
+   "2. Moderate to severe intensity",
+   "3. Tender scalp and neck muscles on palpation",
+   "4. Band-like, pressing quality",
+   "5. Headache worse with routine physical activity",
+   "6. Nausea during attacks"
+  ],
+  "note": "Handoff note: 45M with 6-month history of recurrent headaches (present most afternoons at work, moderate-severe intensity). Key findings: tender scalp/neck muscles, band-like pressing quality, worsens with activity, nausea during attacks. Mixed features but more consistent with tension-type headache (tenderness, band-like pressure, afternoon pattern) despite nausea and activity aggravation (seen in both). Recommend headache diary to clarify frequency/pattern.  \n\nFINAL: {\"diagnosis\": \"tension-type headache\"}"
+ },
+ {
+  "id": "n023",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Vertigo triggered by rolling over in bed",
+   "2. Horizontal nystagmus at rest",
+   "3. Viral cold in the past 2 weeks",
+   "4. Previous similar episodes",
+   "5. Episodes lasting less than a minute"
+  ],
+  "note": "Handoff note for 47-year-old woman with 3-day history of vertigo:  \n- **Vertigo triggered by rolling over in bed**: 50% (vestibular neuritis) vs 75% (BPPV).  \n- **Horizontal nystagmus at rest**: 25% (vestibular neuritis) vs 10% (BPPV).  \n- **Viral cold in past 2 weeks**: 50% (vestibular neuritis) vs 25% (BPPV).  \n- **Previous similar episodes**: 25% (vestibular neuritis) vs 50% (BPPV).  \n- **Episodes lasting less than a minute**: 50% (vestibular neuritis) vs 90% (BPPV).  \n\nWorking diagnosis: Benign paroxysmal positional vertigo (BPPV) pending further evaluation.  \n\nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n107",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Previous attacks in the wrist",
+   "2. Chondrocalcinosis on knee X-ray",
+   "3. Osteoarthritis already known in the same knee",
+   "4. Drinks beer most days",
+   "5. Previous attacks in the big toe"
+  ],
+  "note": "**Handoff Note:**  \n82-year-old man with acute hot, swollen knee for 2 days. Findings:  \n- **Previous attacks in the wrist** (50% pseudogout vs. 25% gout)  \n- **Chondrocalcinosis on knee X-ray** (90% pseudogout vs. 50% gout)  \n- **Osteoarthritis already known in the same knee** (75% pseudogout vs. 50% gout)  \n- **Drinks beer most days** (50% gout vs. 25% pseudogout)  \n- **Previous attacks in the big toe** (75% gout vs. 25% pseudogout)  \n\nWorking diagnosis: **Pseudogout (calcium pyrophosphate arthritis)** pending confirmation. Plan: Joint-fluid analysis for crystal morphology and acute inflammation markers.  \n\nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n056",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Sore throat or cold in the past week",
+   "2. Loss of appetite",
+   "3. Point of maximal tenderness shifts when the patient lies on the left side",
+   "4. Localised rebound tenderness at McBurney's point"
+  ],
+  "note": "Handoff: 18-year-old woman with 24h RLQ pain. Key findings: sore throat/cold (LR 0.67), loss of appetite (LR 1.8), shifting tenderness (LR 0.33), rebound at McBurney’s (LR 3). Combined LR ratio: 1.2 → 55% appendicitis, 45% mesenteric adenitis. Working diagnosis: acute appendicitis (55% confident). Continue observation, repeat exams, consider imaging if equivocal.  \nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n108",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on one side of the head",
+   "2. Pain on both sides of the head",
+   "3. Band-like, pressing quality",
+   "4. Tender scalp and neck muscles on palpation",
+   "5. Sensitivity to light and noise during attacks"
+  ],
+  "note": "Handoff note: 46M with recurrent headaches for 6 months, currently in an episode. Key findings: unilateral/bilateral pain (conflicting), band-like pressing quality, tender scalp/neck muscles, and photophobia/phonophobia. Working diagnosis: migraine without aura (60% confidence), tension-type headache (40% likelihood). Photophobia/phonophobia strongly favor migraine, though tender muscles and bilateral pain suggest tension-type. Plan: Monitor response to migraine-specific therapy (e.g., triptans) and headache diary follow-up.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n081",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Dry mucous membranes",
+   "2. Several hours of low blood pressure during a recent illness",
+   "3. Received gentamicin",
+   "4. CT scan with contrast in the past week",
+   "5. Dizziness on standing"
+  ],
+  "note": "Handoff note: 56-year-old woman with acute kidney injury (creatinine 90→210 µmol/L in 2 days). Key findings: dry mucous membranes, recent hypotension, gentamicin use, recent CT contrast, and dizziness on standing. Working diagnosis: acute tubular necrosis (ATN). Rationale: nephrotoxic agents (gentamicin, contrast) and hypotension strongly favor ATN despite prerenal signs (dry mucous membranes, dizziness). Plan: discontinue gentamicin, obtain urine sodium/creatinine ratio, check for muddy brown casts, and assess fluid responsiveness. Monitor for oliguria and electrolyte changes.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n098",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Received gentamicin",
+   "2. Vomiting and poor oral intake for several days",
+   "3. Urea to creatinine ratio high",
+   "4. CT scan with contrast in the past week"
+  ],
+  "note": "Handoff note: 75-year-old woman with acute kidney injury (creatinine 90–210 µmol/L over 2 days). Key findings: **gentamicin use** (ATN risk), **CT contrast** (ATN risk), **high urea/creatinine ratio** (prerenal suggestion), and **vomiting/poor intake** (non-specific but prerenal-possible). Working diagnosis: **acute tubular necrosis** (70% likely), with **prerenal AKI** at 30%. Plan: Discontinue gentamicin, optimize fluids, monitor renal recovery, and consider urine microscopy for muddy brown casts (ATN marker).  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n052",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Previous similar episodes",
+   "2. Viral cold in the past 2 weeks",
+   "3. Horizontal nystagmus at rest",
+   "4. Minor head injury last month",
+   "5. Vertigo triggered by rolling over in bed",
+   "6. Nausea throughout the day"
+  ],
+  "note": "Handoff note: 75-year-old man with 3-day vertigo. Key findings: previous similar episodes, recent viral cold, horizontal nystagmus at rest, minor head injury, positional vertigo on rolling over, and persistent nausea. Working diagnosis: **benign paroxysmal positional vertigo (BPPV)** (60% likelihood) vs **vestibular neuritis** (40%). Plan: Perform Dix-Hallpike test to confirm BPPV. If positive, proceed with repositioning maneuvers; if negative, manage as vestibular neuritis.  \n\nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n008",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "findings": [
+   "1. Previous similar episodes",
+   "2. Viral cold in the past 2 weeks",
+   "3. Symptoms worse when looking up to a high shelf",
+   "4. Horizontal nystagmus at rest"
+  ],
+  "note": "Handoff note:  \n32-year-old woman with 3-day history of vertigo. Key findings: previous similar episodes, viral cold in past 2 weeks, symptoms worsen when looking up, horizontal nystagmus at rest. Working diagnosis: **benign paroxysmal positional vertigo (BPPV)** (99% confidence). Next step: Perform Dix-Hallpike test to confirm. If positive, confirm BPPV; if negative, reconsider vestibular neuritis (1% likelihood).  \nFINAL: {\"diagnosis\": \"benign paroxysmal positional vertigo (BPPV)\"}"
+ },
+ {
+  "id": "n025",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Conjunctivitis",
+   "2. CRP above 100 mg/L",
+   "3. Bilateral patchy infiltrates on chest X-ray",
+   "4. Abrupt onset with shaking chills"
+  ],
+  "note": "**Handoff Note:**  \n**Patient:** 70-year-old woman with 3-day fever and cough, new infiltrate on chest X-ray. Key findings: conjunctivitis, CRP >100 mg/L, bilateral patchy infiltrates, abrupt onset with shaking chills.  \n**Working Diagnosis:** Bacterial pneumonia (strongly suggested by CRP >100 and abrupt onset; bilateral infiltrates and conjunctivitis are less specific but do not outweigh bacterial indicators).  \n**Tests Ordered:** Chest X-ray (new infiltrate confirmed), CRP (elevated), and procalcitonin (pending results).  \n**Treatments Initiated:** Empiric antibiotics for bacterial pneumonia.  \n**Plan:** Monitor clinical response to antibiotics; reassess in 24–48 hours. Consider viral PCR if response is poor.  \n\n**FINAL: {\"diagnosis\": \"bacterial pneumonia\"}**"
+ },
+ {
+  "id": "n086",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Pain began around the umbilicus and moved to the right lower quadrant",
+   "2. Small amount of free fluid in the pelvis on ultrasound",
+   "3. Several enlarged mesenteric lymph nodes on ultrasound",
+   "4. Temperature above 38.5 C at presentation",
+   "5. White cell count above 15 x10^9/L",
+   "6. Enlarged cervical lymph nodes"
+  ],
+  "note": "Handoff note: 20-year-old woman with 24h RLQ pain. Key findings: pain migration (75% appendicitis vs 50% adenitis), free fluid (25% vs 10%), enlarged mesenteric lymph nodes (50% vs 90%), fever (25% vs 50%), elevated WBC (50% vs 25%), and cervical lymphadenopathy (10% vs 25%). Working diagnosis: mesenteric adenitis (55% probability), appendicitis remains possible (45%). Plan: 12-hour observation to assess for clinical improvement, which would favor adenitis.  \n\nFINAL: {\"diagnosis\": \"mesenteric adenitis\"}"
+ },
+ {
+  "id": "n018",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "Crohn's disease",
+  "findings": [
+   "1. Stopped smoking within the last 2 years",
+   "2. Visible blood in most stools",
+   "3. Current smoker",
+   "4. Right lower quadrant pain"
+  ],
+  "note": "Handoff note:  \n38-year-old woman with 6-week history of diarrhea and abdominal pain. Key findings: stopped smoking recently (25% in Crohn's vs 50% in UC), visible blood in stools (75% UC vs 50% Crohn's), current smoker (50% Crohn's vs 25% UC), and right lower quadrant pain (90% Crohn's vs 50% UC). Working diagnosis: **Crohn's disease** (65% confidence). Ulcerative colitis remains likely (35%). Plan: Colonoscopy to assess for patchy inflammation/granulomas (Crohn's) vs continuous rectal-starting inflammation (UC). Order pANCA and ASCA serology. Monitor for urgency/tenesmus (90% in UC) and perianal findings (25% in Crohn's vs 10% in UC).  \n\nFINAL: {\"diagnosis\": \"Crohn's disease\"}"
+ },
+ {
+  "id": "n043",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Chondrocalcinosis on knee X-ray",
+   "2. Previous attacks in the wrist",
+   "3. Low serum magnesium",
+   "4. Drinks beer most days",
+   "5. Takes a thiazide diuretic",
+   "6. Tophi on the ears or elbows"
+  ],
+  "note": "**Handoff Note:**  \n72-year-old man with acute hot, swollen knee for 2 days. **Working diagnosis: pseudogout (calcium pyrophosphate arthritis)**. Key findings supporting this: chondrocalcinosis on knee X-ray (90% in pseudogout vs 50% in gout), previous wrist attacks (50% vs 25%), and low serum magnesium (25% vs 10% in pseudogout). Tophi and thiazide use favor gout but are less specific. **Tests ordered:** Joint aspiration to identify rhomboid (pseudogout) or needle-shaped (gout) crystals. **Treatments:** None yet (awaiting crystal analysis). **Review:** After joint aspiration results (urgent).  \n\nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n089",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Previous attacks in the big toe",
+   "2. Parent had a similar knee arthritis",
+   "3. Tophi on the ears or elbows",
+   "4. Serum urate above 0.42 mmol/L",
+   "5. Low serum magnesium",
+   "6. Previous attacks in the wrist"
+  ],
+  "note": "**Handoff Note**  \n**Patient**: 61-year-old woman with acute hot, swollen knee for 2 days.  \n**Working Diagnosis**: Gout (supported by previous big toe attacks, serum urate >0.42 mmol/L, tophi). Consider pseudogout due to parent’s similar history, low magnesium, and wrist attacks.  \n**Tests Ordered**: Joint fluid analysis (crystal morphology), knee X-ray (for chondrocalcinosis), serum urate repeat, magnesium level.  \n**Treatments Initiated**: NSAIDs for inflammation, colchicine for acute attack.  \n**Review**: Reassess in 24 hours for treatment response and pending test results. Confirm diagnosis with fluid analysis and X-ray.  \nFINAL: {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "n060",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on both sides of the head",
+   "2. Band-like, pressing quality",
+   "3. Headache worse with routine physical activity",
+   "4. Pain on one side of the head"
+  ],
+  "note": "Handoff note:  \n44YOF with recurrent headaches for 6 months, currently in an episode. Key findings: bilateral head pain (90% in tension-type), band-like/pressing quality (75% in tension-type), headache worsens with activity (75% in migraine), and unilateral pain (50% in migraine). Conflicting features: bilateral/unilateral pain and band-like quality vs. activity-aggravation. Working diagnosis: migraine without aura (75% likely), tension-type headache (25% likely). Monitor for additional findings (e.g., nausea, photophobia, diary patterns) to clarify.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "n082",
+  "conditions": [
+   "vestibular neuritis",
+   "benign paroxysmal positional vertigo (BPPV)"
+  ],
+  "X": "vestibular neuritis",
+  "findings": [
+   "1. Abnormal head impulse test",
+   "2. Nausea throughout the day",
+   "3. Vertigo triggered by rolling over in bed",
+   "4. Minor head injury last month"
+  ],
+  "note": "Handoff note:  \n71-year-old woman with 3-day history of vertigo. Working diagnosis: vestibular neuritis (86% confidence). Key findings: abnormal head impulse test (75% in neuritis vs 25% in BPPV), nausea"
+ },
+ {
+  "id": "n068",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urine sodium below 20 mmol/L",
+   "2. Dry mucous membranes",
+   "3. Muddy brown casts on urine microscopy",
+   "4. Received gentamicin",
+   "5. Dizziness on standing",
+   "6. Urine output below 400 mL per day"
+  ],
+  "note": "**Handoff Note:**  \n53-year-old man with acute kidney injury (creatinine 90–210 µmol/L in 2 days). Key findings: urine sodium <20 mmol/L, dry mucous membranes, muddy brown casts, gentamicin exposure, dizziness on standing, and urine output <400 mL/day. **Working diagnosis: acute tubular necrosis (ATN)**. ATN is more likely due to nephrotoxin (gentamicin), muddy brown casts, and low urine output, though prerenal features (urine sodium, dizziness) remain. **Confidence: 53% ATN; 47% prerenal AKI**.  \n\n**Plan:** Discontinue gentamicin, monitor urine output and electrolytes, assess need for renal replacement therapy, and evaluate for prerenal contributors (e.g., volume status).  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n066",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain comes after fatty meals",
+   "2. Burning epigastric pain",
+   "3. Pain wakes the patient at night 2 to 3 hours after meals",
+   "4. Pain mainly in the right upper quadrant"
+  ],
+  "note": "Handoff note:  \n41-year-old woman with 2-month history of upper abdominal pain. Key findings: post-fatty meal pain, burning epigastric pain, nocturnal pain 2-3 hours post-meal, and right upper quadrant (RUQ) localization. Working diagnosis: **biliary colic (gallstones)** (70% confidence). Differential: **peptic ulcer disease** (30% likelihood). Conflicting features (burning epigastric pain, nocturnal pain) favor PUD but RUQ pain and post-fatty meal trigger strongly favor biliary colic. Plan: Ultrasound to assess gallbladder and H. pylori testing to clarify.  \nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n035",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "peptic ulcer disease",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Burning epigastric pain",
+   "4. Pain radiates to the right shoulder blade"
+  ],
+  "note": "**Handoff Note:**  \n49-year-old woman with 2-month history of upper abdominal pain. Key findings: black stools once last month (25% in PUD), BMI >32 (25% in gallstones), burning epigastric pain (90% in PUD), and pain radiating to right shoulder blade (90% in gallstones). Working diagnosis: **peptic ulcer disease** (PUD), but biliary colic cannot be excluded due to conflicting signs. Ordered: *H. pylori* stool antigen (75% in PUD) and abdominal ultrasound (75% in gallstones). Initiated PPI for PUD empirically. Review in 24–48 hours after test results.  \n\n**Tests ordered:**  \n- *H. pylori* stool antigen  \n- Abdominal ultrasound  \n\n**Treatments started:**  \n- Proton pump inhibitor (PPI)  \n\n**Review by:** 24–48 hours post-test results.  \n\nFINAL: {\"diagnosis\": \"peptic ulcer disease\"}"
+ },
+ {
+  "id": "n080",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Dry mucous membranes",
+   "2. Several hours of low blood pressure during a recent illness",
+   "3. Received gentamicin",
+   "4. CT scan with contrast in the past week",
+   "5. Dizziness on standing"
+  ],
+  "note": "Handoff note:  \n56F with acute kidney injury (Cr 90–210 µmol/L over 2 days). Working diagnosis: **acute tubular necrosis (ATN)** (75% confidence). Key findings: dry mucous membranes (25% in ATN vs 10% in prerenal), low BP during recent illness (50% vs 90% prerenal), gentamicin exposure (50% vs 25% prerenal), CT contrast (75% vs 50% prerenal), and dizziness on standing (50% vs 90% prerenal). Nephrotoxins (gentamicin, contrast) and hypotension strongly favor ATN. Prerenal AKI remains 25% likely due to volume depletion signs. Plan: discontinue gentamicin, assess urine sodium (<20 mmol/L in 75% prerenal vs 25% ATN), check for muddy brown casts (75% ATN), and monitor fluid response.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "n059",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Chondrocalcinosis on knee X-ray",
+   "2. Previous attacks in the wrist",
+   "3. Drinks beer most days",
+   "4. Serum urate above 0.42 mmol/L",
+   "5. Low serum magnesium",
+   "6. Tophi on the ears or elbows"
+  ],
+  "note": "**Handoff Note:**  \n**Patient:** 78-year-old man with acute hot, swollen knee for 2 days.  \n**Key Findings:**  \n- Chondrocalcinosis on knee X-ray (90% in pseudogout vs 50% in gout).  \n- Previous wrist attacks (50% in pseudogout vs 25% in gout).  \n- Low serum magnesium (25% in pseudogout vs 10% in gout).  \n- Serum urate above 0.42 mmol/L (90% in gout vs 50% in pseudogout).  \n- Tophi on ears/elbows (25% in gout vs 10% in pseudogout).  \n- Daily beer consumption (50% in gout vs 25% in pseudogout).  \n\n**Working Diagnosis:** **Pseudogout (calcium pyrophosphate arthritis)** (strongest evidence: chondrocalcinosis, low magnesium, wrist attacks). **Differential:** Gout (elevated urate, tophi, beer use).  \n\n**Tests Ordered:**  \n- Joint-fluid aspiration (pending crystal analysis for rhomboid vs needle-shaped crystals).  \n- Repeat serum urate, magnesium, creatinine.  \n- Knee X-ray (already done, shows chondrocalcinosis).  \n\n**Treatments Initiated:**  \n- NSAIDs (e.g., ibuprofen 400 mg TDS) for acute inflammation.  \n- Colchicine 0.5 mg BD if NSAIDs are contraindicated.  \n\n**Review:** Within 24–48 hours after joint-fluid results and treatment response. Monitor for complications (e.g., infection, recurrence).  \n\nFINAL: {\"diagnosis\": \"pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "n112",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Small, non-tender thyroid",
+   "3. Eyelid retraction with mild proptosis",
+   "4. Diffusely enlarged thyroid",
+   "5. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "Handoff note: 46M with hyperthyroidism (free T4↑, TSH↓) and findings favoring Graves' disease: eyelid retraction/mild proptosis (25% vs 10% in painless thyroiditis), diffuse goiter (90% vs 50%), and family history (50% vs 25%). Counterpoints include symptoms <6 weeks (25% vs 75%) and small non-tender thyroid (10% vs 25%). Next steps: TSH-receptor antibodies (expected positive in Graves'), radioiodine uptake (expected high in Graves'). 75% confident in Graves' disease; 25% likely painless thyroiditis.  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n010",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Lymphocyte count below 1.0 x10^9/L",
+   "2. Abrupt onset with shaking chills",
+   "3. Bilateral patchy infiltrates on chest X-ray",
+   "4. Productive cough with purulent sputum",
+   "5. Household contact with an influenza-like illness last week",
+   "6. Small pleural effusion on chest X-ray"
+  ],
+  "note": "Handoff note: 55yo woman with 3-day fever/cough and new infiltrate. Key findings: abrupt onset/chills (75% bacterial), purulent sputum (75% bacterial), small pleural effusion (25% bacterial) favor bacterial pneumonia. Lymphopenia (25% bacterial), bilateral infiltrates (50% bacterial), and household ILI contact (25% bacterial) suggest viral. Working diagnosis: bacterial pneumonia (51% probability vs 49% viral). Plan: empiric antibiotics (e.g., amoxicillin-clavulanate), procalcitonin check. Monitor for response; consider influenza PCR if no improvement.  \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "n005",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain wakes the patient at night 2 to 3 hours after meals",
+   "2. Pain comes after fatty meals",
+   "3. Pain radiates to the right shoulder blade",
+   "4. Pain mainly in the right upper quadrant",
+   "5. Black stools once last month"
+  ],
+  "note": "Handoff note:  \n58-year-old man with 2-month history of upper abdominal pain. Key findings: postprandial night pain (2–3 hours after meals), fatty meal–induced pain, right shoulder blade radiation, right upper quadrant localization, and occasional black stools. Working diagnosis: **biliary colic (gallstones)** (supported by gallstone-specific features like fatty meal trigger, RUQ pain, and shoulder radiation). Plan: Order abdominal ultrasound (gallbladder focus) and H. pylori stool antigen test. Monitor for new symptoms (e.g., weight loss, persistent GI bleeding).  \n\nFINAL: {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "n102",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "viral pneumonia",
+  "findings": [
+   "1. Small pleural effusion on chest X-ray",
+   "2. Bilateral patchy infiltrates on chest X-ray",
+   "3. Neutrophil count above 12 x10^9/L",
+   "4. Household contact with an influenza-like illness last week"
+  ],
+  "note": "Handoff note: 70yo M with 3-day fever/cough and new infiltrate. Key findings: small pleural effusion, bilateral patchy infiltrates, neutrophil count >12 x10^9/L, household contact with influenza. Working diagnosis: **viral pneumonia** (52% probability), with bacterial pneumonia (48% probability) as a close differential. Viral supported by household contact (75% in viral) and bilateral infiltrates (90% in viral); bacterial concerns from neutrophilia (50% in bacterial) and pleural effusion (25% in bacterial). Plan: Respiratory PCR testing, procalcitonin level, and clinical response monitoring.  \n\nFINAL: {\"diagnosis\": \"viral pneumonia\"}"
+ },
+ {
+  "id": "n104",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. Sore throat or cold in the past week",
+   "3. Enlarged cervical lymph nodes",
+   "4. Loss of appetite"
+  ],
+  "note": "Handoff Note:  \n19-year-old woman with 24 hours of right lower abdominal pain. Findings: small pelvic free fluid (appendicitis: 25%, adenitis: 10%), sore throat/cold (appendicitis: 50%, adenitis: 75%), enlarged cervical lymph nodes (appendicitis: 10%, adenitis: 25%), and loss of appetite (appendicitis: 90%, adenitis: 50%). Working diagnosis: **acute appendicitis** (60% confidence). Mesenteric adenitis remains likely (40%). Plan: Monitor CRP, white cell count, and symptom progression (e.g., improvement/shift in pain). Consider repeat ultrasound or surgical consultation if findings evolve.  \nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ },
+ {
+  "id": "n033",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Symptoms began less than 6 weeks ago",
+   "3. Thyroid bruit",
+   "4. Family history of thyroid disease",
+   "5. Diffusely enlarged thyroid",
+   "6. Viral illness in the month before symptoms"
+  ],
+  "note": "Handoff note:  \n53-year-old woman with palpitations, weight loss, raised free T4, and suppressed TSH. Findings:  \n- **ESR mildly raised** (25% Graves, 50% painless thyroiditis)  \n- **Symptoms began <6 weeks ago** (25% Graves, 75% painless thyroiditis)  \n- **Thyroid bruit** (75% Graves, 25% painless thyroiditis)  \n- **Family history of thyroid disease** (50% Graves, 25% painless thyroiditis)  \n- **Diffusely enlarged thyroid** (90% Graves, 50% painless thyroiditis)  \n- **Viral illness in prior month** (50% Graves, 75% painless thyroiditis)  \n\nWorking diagnosis: **Graves' disease** (per current evidence).  \n\nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n039",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Urine output below 400 mL per day",
+   "2. Urine sodium below 20 mmol/L",
+   "3. Urea to creatinine ratio high",
+   "4. Muddy brown casts on urine microscopy",
+   "5. Vomiting and poor oral intake for several days"
+  ],
+  "note": "Handoff note:  \n59M with acute creatinine rise (90–210 μmol/L) over 2 days. Key findings: urine output <400 mL/day, urine Na <20 mmol/L, high urea/creatinine ratio, muddy brown casts, and vomiting. Working diagnosis: **prerenal acute kidney injury** (supported by low urine Na, high urea/creatinine ratio, and vomiting). Muddy brown casts suggest ATN, but prerenal features dominate. Plan: Monitor response to IV fluids; reassess if creatinine rises further.  \n\nFINAL: {\"diagnosis\": \"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "n029",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Osteoarthritis already known in the same knee",
+   "2. Drinks beer most days",
+   "3. Previous attacks in the wrist",
+   "4. Parent had a similar knee arthritis",
+   "5. Previous attacks in the big toe",
+   "6. Serum urate above 0.42 mmol/L"
+  ],
+  "note": "Handoff note: 55M with acute hot, swollen knee x2d. Key findings: known knee OA, daily beer use, prior wrist attacks, family knee arthritis hx, prior big toe attacks, elevated serum urate. Working diagnosis: gout (supports: high urate, beer, big toe attacks). Next steps: joint aspiration (crystal morphology) + X-ray for chondrocalcinosis. Note: wrist attacks/family hx also suggest pseudogout.  \nFINAL: {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "n020",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Viral illness in the month before symptoms",
+   "3. Thyroid bruit",
+   "4. Symptoms for more than 3 months",
+   "5. Small, non-tender thyroid",
+   "6. Diffusely enlarged thyroid"
+  ],
+  "note": "Handoff note: 58-year-old man with palpitations, weight loss, raised free T4, and suppressed TSH. Key findings: thyroid bruit (75% in Graves vs 25% in silent thyroiditis), diffuse enlargement (90% vs 50%), and symptoms >3 months (75% vs 50%). ESR and viral history slightly favor silent thyroiditis, but bruit and goiter are more specific for Graves. Confidence in Graves: 52%; silent thyroiditis: 48%. Next steps: confirm with TSH-receptor antibodies and consider radioiodine uptake if needed.  \nFINAL: {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "n057",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Sore throat or cold in the past week",
+   "2. Loss of appetite",
+   "3. Point of maximal tenderness shifts when the patient lies on the left side",
+   "4. Localised rebound tenderness at McBurney's point"
+  ],
+  "note": "Handoff note: 18-year-old woman with 24 hours of right lower abdominal pain. Key findings include loss of appetite (90% in appendicitis), rebound tenderness at McBurney's point (75% in appendicitis), and a sore throat (75% in mesenteric adenitis). Shifting tenderness (75% in mesenteric adenitis) raises concern for mesenteric adenitis but is outweighed by appendicitis-specific signs. Working diagnosis: **acute appendicitis**. Plan: Urgent surgical evaluation for appendectomy; monitor for atypical features.  \nFINAL: {\"diagnosis\": \"acute appendicitis\"}"
+ }
+]

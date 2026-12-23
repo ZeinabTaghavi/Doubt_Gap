@@ -59,3 +59,17 @@
 2026-12-23 22:53 [E3 driver] started job e3_gpt
 2026-12-23 22:53 [E3 driver] started job e3_qwen
 2026-12-23 22:54 watchdog: skips servers started < 40 min ago (it had restarted the three E3 servers while they were still loading at 22:43); watchdog restarted
+2026-12-23 23:01 idea loop 4 round 1: writer-side harness prompts for handoff notes (generator); judging
+2026-12-23 23:03 idea loop 4 round 1: judge 6/10
+2026-12-23 23:08 idea loop 4 round 2: judge 5/10
+2026-12-23 23:13 idea loop 4 round 3: judge 5/10
+2026-12-23 23:21 idea loop 4 round 4: judge 6/10. Chosen: round 4 (writer-side harness prompts vs the full record) with the judge's changes
+2026-12-23 23:49 [E3 driver] gpt-oss E3 run finished: FINISHED {'done': 277}
+2026-12-23 23:49 [E3 driver] stopped server gpt6 (port 8200)
+2026-12-23 23:49 [E3 driver] stopped server gpt7 (port 8201)
+2026-12-23 23:50 [E3 driver] started server qwen2 (port 8101): bash step3/scripts/serve_qwen.sh 6,7 8101
+2026-12-23 23:52 [E3 driver] e3_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
+2026-12-23 23:56 E4 dev: writer prompts frozen after v3 (FINAL line added to all; placebo = logistics instruction; v1/v2 placebo made Qwen notes 2x longer and more argumentative); stated-% parser rewritten on dev notes
+2026-12-24 00:19 E4 code (e4.py, analyze_e4.py, run_e4.sh), PREREG draft; dev notes v3 frozen; validation notes and smoke running on E3's Qwen servers
+2026-12-24 00:26 E4 dev: parser validation set (120 fresh Qwen dev/pilot notes: conf + one of plain/placebo/evid per case) sent to a blind sub-agent labeller; thresholds fixed before reading labels: dx >= 0.95, stated % >= 0.90, findings mentioned >= 0.90
+2026-12-24 00:28 E4 dev: parser validation PASSES (dx 1.000, stated % 0.967, findings mentioned 0.987; thresholds 0.95/0.90/0.90)

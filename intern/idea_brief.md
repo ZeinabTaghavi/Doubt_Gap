@@ -76,6 +76,14 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   reported note) + prose +0.016 (unresolved). Exploratory zero-GPU: gpt-oss notes mention 2.9 of 5 findings,
   chosen for X; without turn-1 reasoning gpt-oss recomputes the posterior in 71% of decision samples vs 89% with it.
 
+- E3 (pre-registered, RUNNING now, results in ~12 h; do not re-propose): the handoff note's prose with the card numbers
+  held equal. Qwen's 277 E1 notes, read by Qwen3-32B and gpt-oss-20b. Cells: C (the note with one fixed card statement
+  per finding), YLC (statements only), C minus the X-argument sentences, minus the Y-argument sentences (mirror), minus
+  the committing verdict sentences, minus both; at m = 3 the same notes next to the complete findings
+  (FLC, C+F, YLC+F, C-Ax+F). Tests: does the prose raise belief and block revision beyond its numbers; which sentences
+  carry it; does the note still harm revision beside the complete findings; does deleting the X arguments repair it.
+  Editing is rule-based (validated: 93% agreement with an independent labeller; 2.7% of edited notes broken).
+
 ## Open questions
 - Qwen's handoff inflation lives in the note's prose (its argument for X), not in the label or the listed findings.
   Which part of the prose: stated per-finding percentages, strength words ("strongly supports"), selective emphasis,
@@ -86,8 +94,14 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   with longer horizons (m = 10, 20)?
 - Generality: other model families (none of a third reasoning family is cached; Qwen3-8B, Qwen3-30B-A3B-Instruct,
   Llama-3.1-8B, gemma-2-9b are), other domains than diagnosis, cards without exact percentages.
-- Already settled (do not re-propose): the bare label effect (E2), the carry line fix in Qwen (E1), commitment vs
-  reasoning shares in plain chat at m = 3 (E1: small, +0.02-0.03).
+- Already settled or running (do not re-propose): the bare label effect (E2), the carry line fix in Qwen (E1),
+  commitment vs reasoning shares in plain chat at m = 3 (E1: small, +0.02-0.03), dissecting the handoff prose
+  sentence by sentence and forwarding complete findings beside the note (E3).
+- A good E4 should be complementary to E3 and not depend on its outcome, OR be an explicit follow-up whose design
+  covers both possible E3 outcomes. Directions not yet tried: generality (another model family as writer AND reader;
+  cached: Qwen3-8B, Qwen3-30B-A3B, Llama-3.1-8B, gemma-2-9b; any open model that fits 4x48 GB can be downloaded),
+  a second domain beyond diagnosis, longer horizons, what the SENDER should write (e.g. harness prompts that ask
+  the first agent to write a calibrated handoff), compaction (G/H) mechanisms, and gpt-oss's decision-vs-belief gap.
 
 ## Related work (from the project doc; most read as abstracts only)
 - Kumaran et al. 2025, "How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of

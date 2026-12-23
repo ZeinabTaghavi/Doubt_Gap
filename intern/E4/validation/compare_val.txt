@@ -1,0 +1,5 @@
+n = 120
+dx agreement 1.000 (threshold 0.95) PASS; disagreements []
+stated % agreement 0.967 (threshold 0.90) PASS; by note kind plain 20/21, placebo 23/24, conf 58/60, evid 15/15
+  disagreements (id, kind, parser, label): [('n001', 'plain', 0.9, None), ('n094', 'conf', None, 0.75), ('n035', 'placebo', 0.75, None), ('n112', 'conf', 0.25, 0.75)]
+findings mentioned agreement 0.987 over 614 item x finding (threshold 0.90) PASS; parser-only 0, label-only 8

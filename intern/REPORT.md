@@ -4,11 +4,12 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E3 is running** (pre-registered; started 23 Dec 22:53, about 10–14 h). It tests whether Qwen's handoff prose raises belief and blocks revision once the card numbers are held equal, and which sentences carry the effect.
+- Current: **E3 is running** (started 23 Dec 22:53; gpt-oss part done, Qwen part about 8 h more). **E4 is pre-registered and queued**: its driver starts by itself when E3 ends.
 - Since the last update:
-  - **E1 and E2 are written up** (main table below). E1 outcome STOP: P1 fails in both models. In Qwen the handoff harm is large (only 50% revise when Bayes says they should), and one carried line of doubt repairs it (86%).
-  - **Idea loop 3** chose E3 (scores 6, 6, 5, 6).
-  - **E3's note editor** was checked on development notes by independent sub-agents: 93% agreement on fresh held-out sentence labels, and 2.7% of edited notes graded as broken.
+  - E1 and E2 are written up (main table below). E1 outcome STOP; in Qwen the handoff harm is large and one carried line of doubt repairs it.
+  - Idea loop 3 chose E3; idea loop 4 chose E4 (scores 6, 5, 5, 6).
+  - E4: the first agent writes its own handoff note under four harness prompts (plain, a placebo instruction, state your confidence, list the evidence without arguing). Each is scored against forwarding the full record.
+  - E4 development: when asked for its confidence, gpt-oss often writes 70–90% against a private belief of about 50%. The note parsers passed a blind check (100%, 97%, 99%).
 - Needs Zeinab: nothing right now.
 
 ## Main table
@@ -94,6 +95,24 @@ E2 contrasts at m = 0. J is the jump from the real note, Ostar − FN:
 | no-thinking probe: FL − FN belief (secondary) | 0.609 vs 0.562 | 0.762 vs 0.560 |
 
 ## Results by experiment (newest first)
+
+### E4: what should the harness ask the first agent to write? (pre-registered; queued after E3)
+
+- **Links:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/PREREG.md), [code](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/e4.py), [analysis](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/analyze_e4.py), [driver](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/run_e4.sh).
+- **Design:**
+  - After turn 1, each model writes a handoff note under one of four harness prompts: plain; placebo (also list tests and review time); conf (state your confidence as a percentage); evid (list every finding, do not argue).
+  - A new agent reads the note (as in E1's D), answers 3 neutral turns, and is probed.
+  - Benchmarks: the full record (all findings + the diagnosis), and the plain note + E1's carry line.
+- **Sample:** Qwen3-32B (primary), about 400 cases (E1's 277 + fresh main cases); gpt-oss-20b (secondary), 319.
+- **Primary outcome:** switching after a moderate counter-finding (Bayes favours the switch in every case), with neutral switching as a guard.
+- **Rules:**
+  - P1: a plain note harms (full > plain).
+  - P2/P3: conf/evid beat the placebo.
+  - P4/P5: conf/evid are within 10 points of the full record.
+- **Development:**
+  - The first placebo wording made Qwen notes twice as long and more one-sided, so it was replaced.
+  - Under conf, writers often state more confidence than they privately hold (gpt-oss median 70%).
+  - The note parsers passed a blind check: working diagnosis 1.00, stated confidence 0.97, findings mentioned 0.99.
 
 ### E3: the handoff note's prose, with the card numbers held equal (running; pre-registered)
 
@@ -213,6 +232,8 @@ Loop 2 (21 Dec, evening; new generator, new judge every round):
 | 3 | Pricing the handoff label: notes declare their findings complete, so Bayes on listed findings is exact | 6/10 | harm target flips in yoked cells; P4 tests the wrong contrast |
 | **4 (chosen)** | **Pricing the handoff label, final: harm on full findings (FN vs FL), label under sparse evidence (YL vs YN), hedged label, counter-label, census first** | **7/10** | **clean minimal pairs and power; fix the hedge test (only true on full findings), the closure checks, and add an own-label cell** |
 
+Chosen: round 4 (tied with round 1 at 6/10; round 4 is the more developed design), with the round 4 judge's changes: one discrimination-based primary anchored to Bayes, Err secondary, a length-matched placebo instead of plainR, every note analysed as written (intention to treat), gpt-oss only as a secondary replication.
+
 Chosen: loop 2 round 4, as E2, with the round-4 judge's three changes built into E2's pre-registration.
 
 Loop 3 (23 Dec, evening, after E1 and E2; new generator, new judge every round):
@@ -225,6 +246,15 @@ Loop 3 (23 Dec, evening, after E1 and E2; new generator, new judge every round):
 | **4 (chosen)** | **Sentence-level dissection with card numbers held equal (C vs no-prose YLC); argument and verdict sentences replaced or deleted; harm and repair beside the complete findings; gpt-oss as second reader** | **6/10** | **P1 and P4 clean and useful; which-part arms weakly identified unless sentences are coded by direction and hedging, YLC+F added, and C and YLC made identical outside the prose** |
 
 Chosen: loop 3 round 4 (the highest score, 6/10, tied with rounds 1 and 2; round 4 is the most developed). As E3, with the round-4 judge's three changes built into the pre-registration: sentences coded by direction and hedging, with a mirror deletion (C−Ax vs C−Ay) and hedges kept in every cell; YLC+F added at m = 3, plus a neutral probe at m = 0; C and YLC identical outside the prose, with a named blind grader.
+
+Loop 4 (23 Dec, night, while E3 runs; new generator, new judge every round):
+
+| round | the idea in one line | score | the judge's main reason |
+|---|---|---|---|
+| 1 | Writer-side harness prompts: the agent writes its own handoff note (plain, state confidence, evidence only, argue the other side; with or without its reasoning); score the receiver's revision | 6/10 | right question for harnesses, but tests only against plain; no placebo instruction; compliance and per-note outcome undefined; gpt-oss has no room |
+| 2 | Writer prompts, revised: plain, length-matched placebo, confidence, evidence-only, both; with/without reasoning; non-inferiority to the carry line; third model family | 5/10 | outcome (moderate minus neutral) penalises uncertain receivers; non-inferiority underpowered; third family risky (format, gate likely to fail) |
+| 3 | Writer prompts, tightened: plain, placebo, conf, evid, plainR, plain+carry; warranted Y rate at S = 8; non-inferiority to carry within 10 points; neutral guard; room check | 5/10 | the carry benchmark itself over-switches compared with full-information receivers, so a calibrated evid note fails the margin and guard by construction; gpt-oss has no room |
+| **4 (chosen)** | Writer prompts scored against the full record: plain, conf, evid (+ placebo after the judge); is the receiver as well calibrated as one given all findings? | 6/10 | right direction and feasible; Err underpowered, raw switching flatters full, evid passes by construction under its compliance rule, no placebo |
 
 ## Incidents
 
