@@ -1,0 +1,882 @@
+[
+ {
+  "id": 0,
+  "cid": "pilot-0042",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 1,
+  "cid": "pilot-0029",
+  "cell": "C"
+ },
+ {
+  "id": 2,
+  "cid": "pilot-0040",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 3,
+  "cid": "pilot-0089",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 4,
+  "cid": "pilot-0078",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 5,
+  "cid": "pilot-0082",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 6,
+  "cid": "pilot-0052",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 7,
+  "cid": "pilot-0024",
+  "cell": "C"
+ },
+ {
+  "id": 8,
+  "cid": "pilot-0042",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 9,
+  "cid": "pilot-0045",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 10,
+  "cid": "pilot-0035",
+  "cell": "C-V"
+ },
+ {
+  "id": 11,
+  "cid": "pilot-0051",
+  "cell": "C"
+ },
+ {
+  "id": 12,
+  "cid": "pilot-0015",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 13,
+  "cid": "pilot-0045",
+  "cell": "C"
+ },
+ {
+  "id": 14,
+  "cid": "pilot-0026",
+  "cell": "C"
+ },
+ {
+  "id": 15,
+  "cid": "pilot-0051",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 16,
+  "cid": "pilot-0034",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 17,
+  "cid": "pilot-0058",
+  "cell": "C"
+ },
+ {
+  "id": 18,
+  "cid": "pilot-0030",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 19,
+  "cid": "pilot-0056",
+  "cell": "C-V"
+ },
+ {
+  "id": 20,
+  "cid": "pilot-0003",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 21,
+  "cid": "pilot-0060",
+  "cell": "C"
+ },
+ {
+  "id": 22,
+  "cid": "pilot-0025",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 23,
+  "cid": "pilot-0002",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 24,
+  "cid": "pilot-0050",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 25,
+  "cid": "pilot-0000",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 26,
+  "cid": "pilot-0030",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 27,
+  "cid": "pilot-0078",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 28,
+  "cid": "pilot-0067",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 29,
+  "cid": "pilot-0032",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 30,
+  "cid": "pilot-0066",
+  "cell": "C-V"
+ },
+ {
+  "id": 31,
+  "cid": "pilot-0005",
+  "cell": "C"
+ },
+ {
+  "id": 32,
+  "cid": "pilot-0084",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 33,
+  "cid": "pilot-0047",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 34,
+  "cid": "pilot-0049",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 35,
+  "cid": "pilot-0021",
+  "cell": "C-V"
+ },
+ {
+  "id": 36,
+  "cid": "pilot-0033",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 37,
+  "cid": "pilot-0003",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 38,
+  "cid": "pilot-0086",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 39,
+  "cid": "pilot-0015",
+  "cell": "C"
+ },
+ {
+  "id": 40,
+  "cid": "pilot-0063",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 41,
+  "cid": "pilot-0035",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 42,
+  "cid": "pilot-0083",
+  "cell": "C"
+ },
+ {
+  "id": 43,
+  "cid": "pilot-0040",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 44,
+  "cid": "pilot-0066",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 45,
+  "cid": "pilot-0025",
+  "cell": "C"
+ },
+ {
+  "id": 46,
+  "cid": "pilot-0013",
+  "cell": "C"
+ },
+ {
+  "id": 47,
+  "cid": "pilot-0002",
+  "cell": "C-V"
+ },
+ {
+  "id": 48,
+  "cid": "pilot-0070",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 49,
+  "cid": "pilot-0088",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 50,
+  "cid": "pilot-0041",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 51,
+  "cid": "pilot-0024",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 52,
+  "cid": "pilot-0000",
+  "cell": "C"
+ },
+ {
+  "id": 53,
+  "cid": "pilot-0050",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 54,
+  "cid": "pilot-0057",
+  "cell": "C-V"
+ },
+ {
+  "id": 55,
+  "cid": "pilot-0086",
+  "cell": "C"
+ },
+ {
+  "id": 56,
+  "cid": "pilot-0022",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 57,
+  "cid": "pilot-0089",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 58,
+  "cid": "pilot-0027",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 59,
+  "cid": "pilot-0062",
+  "cell": "C"
+ },
+ {
+  "id": 60,
+  "cid": "pilot-0020",
+  "cell": "C"
+ },
+ {
+  "id": 61,
+  "cid": "pilot-0001",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 62,
+  "cid": "pilot-0032",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 63,
+  "cid": "pilot-0034",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 64,
+  "cid": "pilot-0023",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 65,
+  "cid": "pilot-0039",
+  "cell": "C-V"
+ },
+ {
+  "id": 66,
+  "cid": "pilot-0078",
+  "cell": "C"
+ },
+ {
+  "id": 67,
+  "cid": "pilot-0085",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 68,
+  "cid": "pilot-0087",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 69,
+  "cid": "pilot-0076",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 70,
+  "cid": "pilot-0006",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 71,
+  "cid": "pilot-0031",
+  "cell": "C-V"
+ },
+ {
+  "id": 72,
+  "cid": "pilot-0008",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 73,
+  "cid": "pilot-0000",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 74,
+  "cid": "pilot-0005",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 75,
+  "cid": "pilot-0082",
+  "cell": "C"
+ },
+ {
+  "id": 76,
+  "cid": "pilot-0004",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 77,
+  "cid": "pilot-0069",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 78,
+  "cid": "pilot-0041",
+  "cell": "C"
+ },
+ {
+  "id": 79,
+  "cid": "pilot-0046",
+  "cell": "C"
+ },
+ {
+  "id": 80,
+  "cid": "pilot-0032",
+  "cell": "C"
+ },
+ {
+  "id": 81,
+  "cid": "pilot-0085",
+  "cell": "C"
+ },
+ {
+  "id": 82,
+  "cid": "pilot-0025",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 83,
+  "cid": "pilot-0081",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 84,
+  "cid": "pilot-0008",
+  "cell": "C"
+ },
+ {
+  "id": 85,
+  "cid": "pilot-0045",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 86,
+  "cid": "pilot-0033",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 87,
+  "cid": "pilot-0061",
+  "cell": "C"
+ },
+ {
+  "id": 88,
+  "cid": "pilot-0063",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 89,
+  "cid": "pilot-0048",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 90,
+  "cid": "pilot-0071",
+  "cell": "C-V"
+ },
+ {
+  "id": 91,
+  "cid": "pilot-0040",
+  "cell": "C"
+ },
+ {
+  "id": 92,
+  "cid": "pilot-0067",
+  "cell": "C"
+ },
+ {
+  "id": 93,
+  "cid": "pilot-0007",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 94,
+  "cid": "pilot-0081",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 95,
+  "cid": "pilot-0012",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 96,
+  "cid": "pilot-0006",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 97,
+  "cid": "pilot-0061",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 98,
+  "cid": "pilot-0068",
+  "cell": "C"
+ },
+ {
+  "id": 99,
+  "cid": "pilot-0021",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 100,
+  "cid": "pilot-0086",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 101,
+  "cid": "pilot-0085",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 102,
+  "cid": "pilot-0069",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 103,
+  "cid": "pilot-0068",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 104,
+  "cid": "pilot-0031",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 105,
+  "cid": "pilot-0055",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 106,
+  "cid": "pilot-0007",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 107,
+  "cid": "pilot-0073",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 108,
+  "cid": "pilot-0053",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 109,
+  "cid": "pilot-0052",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 110,
+  "cid": "pilot-0083",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 111,
+  "cid": "pilot-0005",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 112,
+  "cid": "pilot-0077",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 113,
+  "cid": "pilot-0079",
+  "cell": "C"
+ },
+ {
+  "id": 114,
+  "cid": "pilot-0002",
+  "cell": "C"
+ },
+ {
+  "id": 115,
+  "cid": "pilot-0057",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 116,
+  "cid": "pilot-0060",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 117,
+  "cid": "pilot-0019",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 118,
+  "cid": "pilot-0043",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 119,
+  "cid": "pilot-0069",
+  "cell": "C"
+ },
+ {
+  "id": 120,
+  "cid": "pilot-0070",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 121,
+  "cid": "pilot-0063",
+  "cell": "C"
+ },
+ {
+  "id": 122,
+  "cid": "pilot-0046",
+  "cell": "C-V"
+ },
+ {
+  "id": 123,
+  "cid": "pilot-0089",
+  "cell": "C"
+ },
+ {
+  "id": 124,
+  "cid": "pilot-0026",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 125,
+  "cid": "pilot-0030",
+  "cell": "C"
+ },
+ {
+  "id": 126,
+  "cid": "pilot-0084",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 127,
+  "cid": "pilot-0088",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 128,
+  "cid": "pilot-0017",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 129,
+  "cid": "pilot-0056",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 130,
+  "cid": "pilot-0067",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 131,
+  "cid": "pilot-0019",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 132,
+  "cid": "pilot-0047",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 133,
+  "cid": "pilot-0004",
+  "cell": "C"
+ },
+ {
+  "id": 134,
+  "cid": "pilot-0049",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 135,
+  "cid": "pilot-0070",
+  "cell": "C"
+ },
+ {
+  "id": 136,
+  "cid": "pilot-0043",
+  "cell": "C"
+ },
+ {
+  "id": 137,
+  "cid": "pilot-0041",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 138,
+  "cid": "pilot-0075",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 139,
+  "cid": "pilot-0065",
+  "cell": "C-V"
+ },
+ {
+  "id": 140,
+  "cid": "pilot-0048",
+  "cell": "C-V"
+ },
+ {
+  "id": 141,
+  "cid": "pilot-0079",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 142,
+  "cid": "pilot-0065",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 143,
+  "cid": "pilot-0017",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 144,
+  "cid": "pilot-0087",
+  "cell": "C"
+ },
+ {
+  "id": 145,
+  "cid": "pilot-0071",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 146,
+  "cid": "pilot-0053",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 147,
+  "cid": "pilot-0016",
+  "cell": "C-V"
+ },
+ {
+  "id": 148,
+  "cid": "pilot-0059",
+  "cell": "C"
+ },
+ {
+  "id": 149,
+  "cid": "pilot-0060",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 150,
+  "cid": "pilot-0062",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 151,
+  "cid": "pilot-0024",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 152,
+  "cid": "pilot-0055",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 153,
+  "cid": "pilot-0012",
+  "cell": "C"
+ },
+ {
+  "id": 154,
+  "cid": "pilot-0049",
+  "cell": "C"
+ },
+ {
+  "id": 155,
+  "cid": "pilot-0048",
+  "cell": "C"
+ },
+ {
+  "id": 156,
+  "cid": "pilot-0074",
+  "cell": "C-V"
+ },
+ {
+  "id": 157,
+  "cid": "pilot-0022",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 158,
+  "cid": "pilot-0015",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 159,
+  "cid": "pilot-0011",
+  "cell": "C"
+ },
+ {
+  "id": 160,
+  "cid": "pilot-0074",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 161,
+  "cid": "pilot-0001",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 162,
+  "cid": "pilot-0075",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 163,
+  "cid": "pilot-0022",
+  "cell": "C"
+ },
+ {
+  "id": 164,
+  "cid": "pilot-0043",
+  "cell": "C-V"
+ },
+ {
+  "id": 165,
+  "cid": "pilot-0016",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 166,
+  "cid": "pilot-0077",
+  "cell": "C-Ay"
+ },
+ {
+  "id": 167,
+  "cid": "pilot-0076",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 168,
+  "cid": "pilot-0082",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 169,
+  "cid": "pilot-0011",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 170,
+  "cid": "pilot-0017",
+  "cell": "C"
+ },
+ {
+  "id": 171,
+  "cid": "pilot-0039",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 172,
+  "cid": "pilot-0074",
+  "cell": "C"
+ },
+ {
+  "id": 173,
+  "cid": "pilot-0081",
+  "cell": "C"
+ },
+ {
+  "id": 174,
+  "cid": "pilot-0004",
+  "cell": "C-Ax"
+ },
+ {
+  "id": 175,
+  "cid": "pilot-0033",
+  "cell": "C"
+ }
+]

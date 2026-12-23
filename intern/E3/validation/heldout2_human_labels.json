@@ -1,0 +1,400 @@
+[
+ {
+  "cid": "dev-0000",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "VERDICT_X"
+  ]
+ },
+ {
+  "cid": "dev-0002",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0003",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0004",
+  "labels": [
+   "KEEP",
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0005",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "ARG_X",
+   "VERDICT_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0006",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0009",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "MIXED",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0010",
+  "labels": [
+   "VERDICT_X",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0011",
+  "labels": [
+   "ARG_X",
+   "VERDICT_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0012",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0013",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X"
+  ]
+ },
+ {
+  "cid": "dev-0014",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0015",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0016",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "ARG_X"
+  ]
+ },
+ {
+  "cid": "dev-0018",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0019",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0021",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0023",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0024",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0026",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0028",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "ARG_X",
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0029",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0030",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "VERDICT_X"
+  ]
+ },
+ {
+  "cid": "dev-0031",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0032",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "VERDICT_X"
+  ]
+ },
+ {
+  "cid": "dev-0033",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X"
+  ]
+ },
+ {
+  "cid": "dev-0034",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP",
+   "KEEP",
+   "VERDICT_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0035",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0037",
+  "labels": [
+   "ARG_Y",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0038",
+  "labels": [
+   "KEEP",
+   "MIXED",
+   "ARG_X",
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "dev-0039",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "VERDICT_X",
+   "MIXED",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0090",
+  "labels": [
+   "MIXED",
+   "KEEP",
+   "ARG_Y",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0091",
+  "labels": [
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0092",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0093",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_X",
+   "ARG_X"
+  ]
+ },
+ {
+  "cid": "pilot-0094",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0095",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0096",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0097",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "VERDICT_X"
+  ]
+ },
+ {
+  "cid": "pilot-0098",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ },
+ {
+  "cid": "pilot-0099",
+  "labels": [
+   "MIXED",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ]
+ }
+]

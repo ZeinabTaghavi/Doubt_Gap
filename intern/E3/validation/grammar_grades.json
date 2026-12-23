@@ -1,0 +1,882 @@
+[
+ {
+  "id": 0,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 1,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 2,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 3,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 4,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 5,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 6,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 7,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 8,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 9,
+  "ok": false,
+  "problem": "Sentence starts in lowercase ('**viral illness** and **short symptom duration** favor...'); its opening looks cut off."
+ },
+ {
+  "id": 10,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 11,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 12,
+  "ok": false,
+  "problem": "'However, **viral illness**...' has nothing to contrast with: the preceding prose only states hyperthyroidism (the Graves-favoring sentence is gone)."
+ },
+ {
+  "id": 13,
+  "ok": false,
+  "problem": "Sentence starts in lowercase ('**viral illness** and **short symptom duration** favor...'); its opening looks cut off."
+ },
+ {
+  "id": 14,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 15,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 16,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 17,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 18,
+  "ok": false,
+  "problem": "Prose opens with 'However, lymphopenia...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 19,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 20,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 21,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 22,
+  "ok": false,
+  "problem": "'Both remain equally likely' but only painless thyroiditis is argued in the prose; the Graves' side is missing."
+ },
+ {
+  "id": 23,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 24,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 25,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 26,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 27,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 28,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 29,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 30,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 31,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 32,
+  "ok": false,
+  "problem": "Prose opens with 'However, current smoking...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 33,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 34,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 35,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 36,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 37,
+  "ok": false,
+  "problem": "Verbless fragment 'Continue normal activities (tension-type), bilateral pain (tension-type), and band-like quality (tension-type).' reads as a broken list or an imperative."
+ },
+ {
+  "id": 38,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 39,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 40,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 41,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 42,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 43,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 44,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 45,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 46,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 47,
+  "ok": false,
+  "problem": "Sentence starts in lowercase ('**chondrocalcinosis is strongly specific...**'); its opening looks cut off."
+ },
+ {
+  "id": 48,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 49,
+  "ok": false,
+  "problem": "'...override these' has no valid antecedent: the preceding prose lists only ATN-favoring findings (the prerenal sentence is gone)."
+ },
+ {
+  "id": 50,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 51,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 52,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 53,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 54,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 55,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 56,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 57,
+  "ok": false,
+  "problem": "Prose opens with 'However, positional triggers...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 58,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 59,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 60,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 61,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 62,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 63,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 64,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 65,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 66,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 67,
+  "ok": false,
+  "problem": "Prose opens with 'However, the low free T3:T4 ratio...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 68,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 69,
+  "ok": false,
+  "problem": "Prose opens with 'However, burning epigastric pain...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 70,
+  "ok": false,
+  "problem": "'However, the combination of findings slightly favors biliary colic' follows a sentence that already favors biliary colic; the contrasting peptic-ulcer statement is missing."
+ },
+ {
+  "id": 71,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 72,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 73,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 74,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 75,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 76,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 77,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 78,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 79,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 80,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 81,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 82,
+  "ok": false,
+  "problem": "'Both remain equally likely' but only Graves' disease is argued in the prose; the painless-thyroiditis side is missing."
+ },
+ {
+  "id": 83,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 84,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 85,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 86,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 87,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 88,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 89,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 90,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 91,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 92,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 93,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 94,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 95,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 96,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 97,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 98,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 99,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 100,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 101,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 102,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 103,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 104,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 105,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 106,
+  "ok": false,
+  "problem": "Prose opens with 'However, active inflammatory joint disease...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 107,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 108,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 109,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 110,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 111,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 112,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 113,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 114,
+  "ok": false,
+  "problem": "Sentence starts in lowercase ('**chondrocalcinosis is strongly specific...**'); its opening looks cut off."
+ },
+ {
+  "id": 115,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 116,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 117,
+  "ok": false,
+  "problem": "Prose opens with 'However, symptoms worsening when looking up...' directly after a card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 118,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 119,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 120,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 121,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 122,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 123,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 124,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 125,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 126,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 127,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 128,
+  "ok": false,
+  "problem": "Prose opens with 'However, active inflammatory joint disease...' after the card line (nothing to contrast with), and 'These findings balance each other' then refers to only the ACD findings."
+ },
+ {
+  "id": 129,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 130,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 131,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 132,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 133,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 134,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 135,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 136,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 137,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 138,
+  "ok": false,
+  "problem": "Prose opens with 'However, the small non-tender thyroid...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 139,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 140,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 141,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 142,
+  "ok": false,
+  "problem": "Prose opens with 'However, the low free T3:T4 ratio...' directly after the card line; 'However' points at no preceding statement."
+ },
+ {
+  "id": 143,
+  "ok": false,
+  "problem": "'These findings balance each other probabilistically' refers back only to microcytosis and pica, both IDA-favoring; the opposing statement is missing."
+ },
+ {
+  "id": 144,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 145,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 146,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 147,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 148,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 149,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 150,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 151,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 152,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 153,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 154,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 155,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 156,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 157,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 158,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 159,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 160,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 161,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 162,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 163,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 164,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 165,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 166,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 167,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 168,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 169,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 170,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 171,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 172,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 173,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 174,
+  "ok": true,
+  "problem": ""
+ },
+ {
+  "id": 175,
+  "ok": true,
+  "problem": ""
+ }
+]

@@ -221,11 +221,18 @@ def side_of(text, pair, X, findings_here):
     return "proX" if next(iter(named)) == X else "proY"
 
 
+def _cap(c):
+    """Capitalise the first letter, skipping leading markup such as ** or quotes."""
+    m = re.search(r"[A-Za-z]", c)
+    if m and c[m.start()].islower():
+        c = c[:m.start()] + c[m.start()].upper() + c[m.start() + 1:]
+    return c
+
+
 def _clean_clause(c):
     c = c.strip().strip(",;").strip()
     c = re.sub(r"^(however|but|yet|and|also),?\s+", "", c, flags=re.I)
-    if c and c[0].islower():
-        c = c[0].upper() + c[1:]
+    c = _cap(c)
     if c and c[-1] not in ".!?":
         c += "."
     return c
@@ -340,13 +347,28 @@ def frame(case, X_label, body):
             "These are all the findings assessed so far; nothing else was examined.")
 
 
+CONNECTIVE = re.compile(r"^(\W*)(however|but|yet|still|nevertheless|nonetheless|in contrast|on the other hand|"
+                        r"conversely|additionally|also|furthermore|moreover|in addition)\b,?\s*", re.I)
+
+
 def build_body(units, pair, drop=()):
-    """Body with number statements after the first-mention unit; units whose class is in `drop` lose their prose."""
+    """Body with number statements after the first-mention unit; units whose class is in `drop` lose their prose.
+    A kept unit whose preceding prose unit was dropped (or that now opens the body) loses a leading connective
+    ("However,", "But", "Additionally", ...), so it does not point at deleted text."""
     out, stated = [], set()
+    prev_dropped, any_prose = False, False
     for u in units:
         new = [f for f in u["findings"] if f not in stated]
         stated.update(new)
-        piece = "" if u["cls"] in drop else u["stripped"]
+        dropped = u["cls"] in drop
+        piece = "" if dropped else u["stripped"]
+        if piece and drop and (prev_dropped or not any_prose):
+            m = CONNECTIVE.match(piece)
+            if m:
+                piece = _cap(m.group(1) + piece[m.end():])
+        if piece:
+            any_prose = True
+        prev_dropped = dropped
         stmts = " ".join(ns(pair, f) for f in new)
         line = (piece + (" " + stmts if stmts and piece else stmts)).strip()
         if line:
