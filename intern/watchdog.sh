@@ -32,6 +32,7 @@ while true; do
     [ -e "$f" ] || continue
     name=$(basename $f .on); name=${name#server_}
     read port startcmd < $f
+    [ $(( $(date +%s) - $(stat -c %Y $f) )) -lt 2400 ] && continue   # a server started < 40 min ago may still be loading
     if ! curl -s -m 20 localhost:$port/v1/models > /dev/null; then
       if [ -z "${restarted[srv_$name]}" ]; then
         echo "$(date '+%F %T') server $name (port $port) not answering: restarting once" >> logs/watchdog.log

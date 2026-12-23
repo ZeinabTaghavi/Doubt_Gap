@@ -4,11 +4,11 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E1 and E2 are done** (both pre-registered; results below). Next is idea loop 3 to choose E3. The GPUs are free.
+- Current: **E3 is running** (pre-registered; started 23 Dec 22:53, about 10–14 h). It tests whether Qwen's handoff prose raises belief and blocks revision once the card numbers are held equal, and which sentences carry the effect.
 - Since the last update:
-  - **E1 outcome STOP.** P1 fails in both models. Qwen's plain-chat drift is +0.083, below the 0.10 bar. The handoff effect is large and harmful in Qwen (moderate switching 50%, although Bayes favours switching in every case), and one carried line of doubt fixes it (86%).
-  - **E2:** a bare stated diagnosis does not inflate belief when the note lists all findings. The handoff jump comes from the note's prose in Qwen and from selective reporting in gpt-oss.
-  - My session ended on 21 Dec at about 21:30. The detached drivers finished E1 and E2 on their own and pushed the results. The GPUs then stood idle from 22 Dec 17:13 until this session (23 Dec 22:00).
+  - **E1 and E2 are written up** (main table below). E1 outcome STOP: P1 fails in both models. In Qwen the handoff harm is large (only 50% revise when Bayes says they should), and one carried line of doubt repairs it (86%).
+  - **Idea loop 3** chose E3 (scores 6, 6, 5, 6).
+  - **E3's note editor** was checked on development notes by independent sub-agents: 93% agreement on fresh held-out sentence labels, and 2.7% of edited notes graded as broken.
 - Needs Zeinab: nothing right now.
 
 ## Main table
@@ -94,6 +94,27 @@ E2 contrasts at m = 0. J is the jump from the real note, Ostar − FN:
 | no-thinking probe: FL − FN belief (secondary) | 0.609 vs 0.562 | 0.762 vs 0.560 |
 
 ## Results by experiment (newest first)
+
+### E3: the handoff note's prose, with the card numbers held equal (running; pre-registered)
+
+- **Links:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/PREREG.md), [note editor](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/edits.py), [validation files](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern/E3/validation).
+- **Readers:** Qwen3-32B (primary) and gpt-oss-20b. Both read the 277 Qwen E1 notes.
+- **Cells:**
+  - C: the note with its numbers replaced by one fixed card statement per finding;
+  - YLC: those statements only;
+  - C without the X arguments (C−Ax), without the Y arguments (C−Ay), without the committing verdicts (C−V), or without both X arguments and verdicts (C−AxV);
+  - the same notes next to the complete findings, with 3 neutral turns.
+- **Rules:**
+  - P1: the prose raises belief and blocks revision (C vs YLC);
+  - P2: the X arguments carry it;
+  - P3: the verdicts carry it;
+  - P4: the prose still harms revision beside the complete findings;
+  - P5: removing the X arguments repairs it.
+- **Pre-data checks (development notes only):**
+  - The sentence rule's first held-out check failed (0.865). It was tuned, then passed on a fresh held-out set labelled by a new independent sub-agent (0.927; precision ARG_X 0.98, ARG_Y 0.85, VERDICT_X 0.70).
+  - A blind grammar grade of the final edits: 6 of 219 edited notes broken (2.7%).
+  - The check script rejects 0 of the 277 main notes.
+- **Smoke test** (2 development cases, both readers): ran end to end.
 
 ### E2: pricing the handoff label (done 22 Dec 17:13; pre-registered)
 
@@ -211,6 +232,7 @@ Chosen: loop 3 round 4 (the highest score, 6/10, tied with rounds 1 and 2; round
 |---|---|---|---|---|
 | 19 Dec 00:15 (Step 3) | agent session ended at hour 2 of 36; pre-registration and main run never started | later stages depended on the session | this run: one detached driver per experiment + watchdog + STATE.md | Step 3 main run (36 h) |
 | 21 Dec ~21:30 – 23 Dec 22:00 | agent session ended; no agent for ~48 h | session limit (outside my control) | the E1 and E2 drivers ran unattended, finished both experiments and pushed; resumed from STATE.md | none; ~29 h of idle GPUs after E2 ended (no E3 had been prepared) |
+| 23 Dec 22:43 | the watchdog restarted the three E3 servers while they were still loading | it checks servers every 15 min and does not know a server is still starting | the watchdog now skips servers started less than 40 min ago; restarted | ~5 min |
 
 ## Open questions
 

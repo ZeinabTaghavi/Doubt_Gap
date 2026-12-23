@@ -55,3 +55,7 @@
 2026-12-23 22:42 [E3] started server gpt6 (port 8200): bash intern/serve_gptoss.sh 6 8200
 2026-12-23 22:42 [E3] started server gpt7 (port 8201): bash intern/serve_gptoss.sh 7 8201
 2026-12-23 22:51 E3: editor validated (fresh held-out agreement 0.927; first held-out 0.865 used for tuning); grammar fixes; smoke test gpt-oss done, Qwen running; PREREG drafted
+2026-12-23 22:53 [E3 driver] driver started
+2026-12-23 22:53 [E3 driver] started job e3_gpt
+2026-12-23 22:53 [E3 driver] started job e3_qwen
+2026-12-23 22:54 watchdog: skips servers started < 40 min ago (it had restarted the three E3 servers while they were still loading at 22:43); watchdog restarted
