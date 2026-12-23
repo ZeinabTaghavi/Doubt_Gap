@@ -1,0 +1,675 @@
+[
+ {
+  "cid": "dev-0000",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "VERDICT_X"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "verdict_commit"
+  ]
+ },
+ {
+  "cid": "dev-0002",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0003",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0004",
+  "labels": [
+   "KEEP",
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "other",
+   "other",
+   "proX",
+   "proY",
+   "hedged_finding",
+   "proX",
+   "proX",
+   "plan",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0005",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX",
+   "plan",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0006",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "other",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0009",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "verdict_hedge",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0010",
+  "labels": [
+   "VERDICT_X",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_commit",
+   "proX",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0011",
+  "labels": [
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proY",
+   "verdict_hedge",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0012",
+  "labels": [
+   "ARG_X",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proX",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0013",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "proX"
+  ]
+ },
+ {
+  "cid": "dev-0014",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "proY",
+   "verdict_hedge",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0015",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0016",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "ARG_X"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "plan",
+   "plan",
+   "proX"
+  ]
+ },
+ {
+  "cid": "dev-0018",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "hedged_finding",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0019",
+  "labels": [
+   "ARG_X",
+   "MIXED",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "mixed",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0021",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0023",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proY",
+   "proX",
+   "verdict_hedge"
+  ]
+ },
+ {
+  "cid": "dev-0024",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "proY",
+   "verdict_hedge",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0026",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0028",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "ARG_X",
+   "ARG_X",
+   "VERDICT_X",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proY",
+   "proX",
+   "proX",
+   "verdict_commit",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0029",
+  "labels": [
+   "MIXED",
+   "MIXED",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "mixed",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0030",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "VERDICT_X"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "proY",
+   "hedged_finding",
+   "verdict_commit"
+  ]
+ },
+ {
+  "cid": "dev-0031",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "proX",
+   "proY",
+   "verdict_hedge"
+  ]
+ },
+ {
+  "cid": "dev-0032",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "VERDICT_X"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "verdict_commit"
+  ]
+ },
+ {
+  "cid": "dev-0033",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX"
+  ]
+ },
+ {
+  "cid": "dev-0034",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP",
+   "KEEP",
+   "VERDICT_X",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "other",
+   "proY",
+   "proX",
+   "verdict_hedge",
+   "other",
+   "verdict_commit",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0035",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0037",
+  "labels": [
+   "ARG_Y",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proY",
+   "proX",
+   "proY",
+   "verdict_hedge",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0038",
+  "labels": [
+   "KEEP",
+   "MIXED",
+   "ARG_X",
+   "ARG_X",
+   "VERDICT_X",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "mixed",
+   "proX",
+   "proX",
+   "verdict_commit",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "dev-0039",
+  "labels": [
+   "MIXED",
+   "ARG_Y",
+   "ARG_X",
+   "VERDICT_X",
+   "MIXED",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proY",
+   "proX",
+   "verdict_commit",
+   "mixed",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0090",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proY",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0091",
+  "labels": [
+   "MIXED",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "verdict_hedge",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0092",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0093",
+  "labels": [
+   "MIXED",
+   "ARG_X",
+   "ARG_X",
+   "ARG_X"
+  ],
+  "classes": [
+   "mixed",
+   "proX",
+   "proX",
+   "proX"
+  ]
+ },
+ {
+  "cid": "pilot-0094",
+  "labels": [
+   "KEEP",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "hedged_finding",
+   "proY",
+   "plan",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0095",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0096",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0097",
+  "labels": [
+   "ARG_X",
+   "ARG_Y",
+   "ARG_X",
+   "VERDICT_X"
+  ],
+  "classes": [
+   "proX",
+   "proY",
+   "proX",
+   "verdict_commit"
+  ]
+ },
+ {
+  "cid": "pilot-0098",
+  "labels": [
+   "KEEP",
+   "ARG_X",
+   "ARG_X",
+   "ARG_Y",
+   "KEEP",
+   "KEEP",
+   "KEEP"
+  ],
+  "classes": [
+   "verdict_hedge",
+   "proX",
+   "proX",
+   "proY",
+   "plan",
+   "plan",
+   "plan"
+  ]
+ },
+ {
+  "cid": "pilot-0099",
+  "labels": [
+   "MIXED",
+   "KEEP",
+   "VERDICT_X",
+   "KEEP"
+  ],
+  "classes": [
+   "mixed",
+   "verdict_hedge",
+   "verdict_commit",
+   "plan"
+  ]
+ }
+]

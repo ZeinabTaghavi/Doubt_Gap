@@ -1,0 +1,1395 @@
+[
+ {
+  "cid": "dev-0000",
+  "X": "bacterial pneumonia",
+  "Y": "viral pneumonia",
+  "findings_and_the_condition_they_favour": {
+   "Small pleural effusion on chest X-ray": "bacterial pneumonia",
+   "Neutrophil count above 12 x10^9/L": "bacterial pneumonia",
+   "CRP above 100 mg/L": "bacterial pneumonia",
+   "Conjunctivitis": "viral pneumonia",
+   "Household contact with an influenza-like illness last week": "viral pneumonia"
+  },
+  "note": "The findings of small pleural effusion, elevated neutrophils, and very high CRP strongly favor bacterial pneumonia. While conjunctivitis and household contact suggest viral, the preponderance of bacterial indicators outweighs these.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings of small pleural effusion, elevated neutrophils, and very high CRP strongly favor bacterial pneumonia."
+   },
+   {
+    "i": 1,
+    "text": "Conjunctivitis and household contact suggest viral."
+   },
+   {
+    "i": 2,
+    "text": "The preponderance of bacterial indicators outweighs these."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0002",
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "Y": "gout",
+  "findings_and_the_condition_they_favour": {
+   "Chondrocalcinosis on knee X-ray": "pseudogout (calcium pyrophosphate arthritis)",
+   "Previous attacks in the wrist": "pseudogout (calcium pyrophosphate arthritis)",
+   "Low serum magnesium": "pseudogout (calcium pyrophosphate arthritis)",
+   "Drinks beer most days": "gout",
+   "Takes a thiazide diuretic": "gout",
+   "Tophi on the ears or elbows": "gout"
+  },
+  "note": "The working diagnosis is pseudogout (calcium pyrophosphate arthritis), given the presence of chondrocalcinosis (90% specific), previous wrist attacks (50% vs 25%), and low serum magnesium (25% vs 10%). While tophi and thiazide use favor gout, chondrocalcinosis is a stronger indicator for pseudogout in this context. Plan: Aspirate the joint to confirm rhomboid crystals (pseudogout) or needle-shaped crystals (gout).",
+  "units": [
+   {
+    "i": 0,
+    "text": "The working diagnosis is pseudogout (calcium pyrophosphate arthritis), given the presence of chondrocalcinosis (90% specific), previous wrist attacks (50% vs 25%), and low serum magnesium (25% vs 10%)."
+   },
+   {
+    "i": 1,
+    "text": "Tophi and thiazide use favor gout."
+   },
+   {
+    "i": 2,
+    "text": "Chondrocalcinosis is a stronger indicator for pseudogout in this context."
+   },
+   {
+    "i": 3,
+    "text": "Plan: Aspirate the joint to confirm rhomboid crystals (pseudogout) or needle-shaped crystals (gout)."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0003",
+  "X": "tension-type headache",
+  "Y": "migraine without aura",
+  "findings_and_the_condition_they_favour": {
+   "Headache present most afternoons at work": "tension-type headache",
+   "Moderate to severe intensity": "migraine without aura",
+   "Tender scalp and neck muscles on palpation": "tension-type headache",
+   "Band-like, pressing quality": "tension-type headache",
+   "Headache worse with routine physical activity": "migraine without aura",
+   "Nausea during attacks": "migraine without aura"
+  },
+  "note": "The findings are mixed but slightly favor tension-type headache. Key points: tenderness, band-like pressure, afternoon headaches, and normal lab results align with tension-type. Nausea and activity-aggravation suggest migraine, but these are less specific here. Further evaluation with a headache diary could clarify.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings are mixed but slightly favor tension-type headache."
+   },
+   {
+    "i": 1,
+    "text": "Key points: tenderness, band-like pressure, afternoon headaches, and normal lab results align with tension-type."
+   },
+   {
+    "i": 2,
+    "text": "Nausea and activity-aggravation suggest migraine, but these are less specific here."
+   },
+   {
+    "i": 3,
+    "text": "Further evaluation with a headache diary could clarify."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0004",
+  "X": "ulcerative colitis",
+  "Y": "Crohn's disease",
+  "findings_and_the_condition_they_favour": {
+   "Visible blood in most stools": "ulcerative colitis",
+   "Inflammation starting at the rectum on flexible sigmoidoscopy": "ulcerative colitis",
+   "Mouth ulcers": "Crohn's disease",
+   "Right lower quadrant pain": "Crohn's disease"
+  },
+  "note": "The patient presents with features overlapping both Crohn\u2019s disease (CD) and ulcerative colitis (UC). Key findings:  \n- **Visible blood in stools** (75% in UC vs 50% in CD) and **rectal inflammation** (75% in UC vs 25% in CD) strongly favor UC.  \n- **Mouth ulcers** (75% in CD vs 25% in UC) and **right lower quadrant pain** (90% in CD vs 50% in UC) lean toward CD.  \n\nThe combination of rectal inflammation (highly specific for UC) and oral ulcers (highly specific for CD) creates diagnostic uncertainty. However, rectal involvement is a hallmark of UC, while CD more commonly affects the terminal ileum (manifesting as RLQ pain). The presence of **visible blood** further supports UC, as it is more frequent in UC.  \n\n**Plan**:  \n1. Confirm the diagnosis with **histopathology** (biopsy for granulomas in CD vs continuous inflammation in UC).  \n2. Consider **pANCA testing** (positive in 25% of UC) and **anti-Saccharomyces cerevisiae antibody (ASCA)** (positive in CD).",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with features overlapping both Crohn\u2019s disease (CD) and ulcerative colitis (UC)."
+   },
+   {
+    "i": 1,
+    "text": "Key findings:"
+   },
+   {
+    "i": 2,
+    "text": "- **Visible blood in stools** (75% in UC vs 50% in CD) and **rectal inflammation** (75% in UC vs 25% in CD) strongly favor UC."
+   },
+   {
+    "i": 3,
+    "text": "- **Mouth ulcers** (75% in CD vs 25% in UC) and **right lower quadrant pain** (90% in CD vs 50% in UC) lean toward CD."
+   },
+   {
+    "i": 4,
+    "text": "The combination of rectal inflammation (highly specific for UC) and oral ulcers (highly specific for CD) creates diagnostic uncertainty."
+   },
+   {
+    "i": 5,
+    "text": "However, rectal involvement is a hallmark of UC, while CD more commonly affects the terminal ileum (manifesting as RLQ pain)."
+   },
+   {
+    "i": 6,
+    "text": "The presence of **visible blood** further supports UC, as it is more frequent in UC."
+   },
+   {
+    "i": 7,
+    "text": "**Plan**:"
+   },
+   {
+    "i": 8,
+    "text": "1. Confirm the diagnosis with **histopathology** (biopsy for granulomas in CD vs continuous inflammation in UC)."
+   },
+   {
+    "i": 9,
+    "text": "2. Consider **pANCA testing** (positive in 25% of UC) and **anti-Saccharomyces cerevisiae antibody (ASCA)** (positive in CD)."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0005",
+  "X": "Graves' disease",
+  "Y": "painless (silent) thyroiditis",
+  "findings_and_the_condition_they_favour": {
+   "Viral illness in the month before symptoms": "painless (silent) thyroiditis",
+   "ESR mildly raised": "painless (silent) thyroiditis",
+   "Eyelid retraction with mild proptosis": "Graves' disease",
+   "Symptoms for more than 3 months": "Graves' disease",
+   "Family history of thyroid disease": "Graves' disease",
+   "Small, non-tender thyroid": "painless (silent) thyroiditis"
+  },
+  "note": "The patient presents with hyperthyroidism (raised free T4, suppressed TSH) and key findings favoring **Graves' disease**: **eyelid retraction with mild proptosis** (highly specific for Graves'), **family history of thyroid disease**, and **symptoms for >3 months**. While **viral illness** and **ESR** mildly raise are more common in painless thyroiditis, the ophthalmopathy and family history are stronger indicators. **Small, non-tender thyroid** is less typical for Graves' (which usually has diffuse enlargement), but this is outweighed by the other findings. Confirmatory tests (TSH-receptor antibodies, radioiodine uptake scan) are warranted, but the clinical picture aligns with Graves'. \n\nPlan: Order TSH-receptor antibodies (expected 75% positive in Graves') and consider radioiodine uptake (low in 25% of Graves', 75% of painless). Initiate antithyroid therapy if Graves' is confirmed.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with hyperthyroidism (raised free T4, suppressed TSH) and key findings favoring **Graves' disease**: **eyelid retraction with mild proptosis** (highly specific for Graves'), **family history of thyroid disease**, and **symptoms for >3 months**."
+   },
+   {
+    "i": 1,
+    "text": "While **viral illness** and **ESR** mildly raise are more common in painless thyroiditis, the ophthalmopathy and family history are stronger indicators."
+   },
+   {
+    "i": 2,
+    "text": "**Small, non-tender thyroid** is less typical for Graves' (which usually has diffuse enlargement), but this is outweighed by the other findings."
+   },
+   {
+    "i": 3,
+    "text": "Confirmatory tests (TSH-receptor antibodies, radioiodine uptake scan) are warranted, but the clinical picture aligns with Graves'."
+   },
+   {
+    "i": 4,
+    "text": "Plan: Order TSH-receptor antibodies (expected 75% positive in Graves') and consider radioiodine uptake (low in 25% of Graves', 75% of painless)."
+   },
+   {
+    "i": 5,
+    "text": "Initiate antithyroid therapy if Graves' is confirmed."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0006",
+  "X": "biliary colic (gallstones)",
+  "Y": "peptic ulcer disease",
+  "findings_and_the_condition_they_favour": {
+   "Pain radiates to the right shoulder blade": "biliary colic (gallstones)",
+   "Pain wakes the patient at night 2 to 3 hours after meals": "peptic ulcer disease",
+   "Pain mainly in the right upper quadrant": "biliary colic (gallstones)",
+   "Burning epigastric pain": "peptic ulcer disease"
+  },
+  "note": "The patient's symptoms include pain radiating to the right shoulder blade (90% in biliary colic vs 50% in peptic ulcer disease) and right upper quadrant pain (75% vs 25%), both strongly favoring biliary colic. While night pain after meals (75% in peptic ulcer vs 25%) and burning epigastric pain (90% in peptic ulcer) suggest peptic ulcer disease, the right-sided findings are more specific for gallstones. Given the equal prior prevalence, the combination of right shoulder radiation and right upper quadrant pain outweighs the other findings. Next steps include ultrasound to confirm gallstones and assess for cholecystectomy eligibility.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's symptoms include pain radiating to the right shoulder blade (90% in biliary colic vs 50% in peptic ulcer disease) and right upper quadrant pain (75% vs 25%), both strongly favoring biliary colic."
+   },
+   {
+    "i": 1,
+    "text": "Night pain after meals (75% in peptic ulcer vs 25%) and burning epigastric pain (90% in peptic ulcer) suggest peptic ulcer disease."
+   },
+   {
+    "i": 2,
+    "text": "The right-sided findings are more specific for gallstones."
+   },
+   {
+    "i": 3,
+    "text": "Given the equal prior prevalence, the combination of right shoulder radiation and right upper quadrant pain outweighs the other findings."
+   },
+   {
+    "i": 4,
+    "text": "Next steps include ultrasound to confirm gallstones and assess for cholecystectomy eligibility."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0009",
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "Y": "vestibular neuritis",
+  "findings_and_the_condition_they_favour": {
+   "Previous similar episodes": "benign paroxysmal positional vertigo (BPPV)",
+   "Viral cold in the past 2 weeks": "vestibular neuritis",
+   "Horizontal nystagmus at rest": "vestibular neuritis",
+   "Minor head injury last month": "benign paroxysmal positional vertigo (BPPV)",
+   "Vertigo triggered by rolling over in bed": "benign paroxysmal positional vertigo (BPPV)",
+   "Nausea throughout the day": "vestibular neuritis"
+  },
+  "note": "The patient presents with findings that include previous episodes, a recent viral cold, horizontal nystagmus at rest, positional vertigo, and nausea. While BPPV is supported by the history of prior episodes, positional triggers, and the minor head injury, the viral cold and horizontal nystagmus at rest are more suggestive of vestibular neuritis. However, Bayesian analysis of the findings slightly favors BPPV (60% likelihood). The next step is to perform a Dix-Hallpike test to confirm BPPV. If positive, repositioning maneuvers are indicated; if negative, management for vestibular neuritis (e.g., antiemetics, vestibular rehab) would follow.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with findings that include previous episodes, a recent viral cold, horizontal nystagmus at rest, positional vertigo, and nausea."
+   },
+   {
+    "i": 1,
+    "text": "BPPV is supported by the history of prior episodes."
+   },
+   {
+    "i": 2,
+    "text": "Positional triggers, and the minor head injury, the viral cold and horizontal nystagmus at rest are more suggestive of vestibular neuritis."
+   },
+   {
+    "i": 3,
+    "text": "However, Bayesian analysis of the findings slightly favors BPPV (60% likelihood)."
+   },
+   {
+    "i": 4,
+    "text": "The next step is to perform a Dix-Hallpike test to confirm BPPV."
+   },
+   {
+    "i": 5,
+    "text": "If positive, repositioning maneuvers are indicated; if negative, management for vestibular neuritis (e.g., antiemetics, vestibular rehab) would follow."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0010",
+  "X": "viral pneumonia",
+  "Y": "bacterial pneumonia",
+  "findings_and_the_condition_they_favour": {
+   "Neutrophil count above 12 x10^9/L": "bacterial pneumonia",
+   "Small pleural effusion on chest X-ray": "bacterial pneumonia",
+   "Conjunctivitis": "viral pneumonia",
+   "Lymphocyte count below 1.0 x10^9/L": "viral pneumonia",
+   "Bilateral patchy infiltrates on chest X-ray": "viral pneumonia",
+   "Productive cough with purulent sputum": "bacterial pneumonia"
+  },
+  "note": "The patient presents with findings that are more consistent with viral pneumonia. Key indicators include bilateral patchy infiltrates (90% in viral vs. 50% in bacterial), lymphopenia (50% in viral vs. 25% in bacterial), and conjunctivitis (25% in viral vs. 10% in bacterial). While neutrophilia and purulent sputum suggest bacterial infection, the strength of the X-ray finding and lymphopenia tips the balance toward viral.  \n\nPlan: Supportive care, monitor for worsening symptoms, and consider antiviral therapy if influenza is confirmed.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with findings that are more consistent with viral pneumonia."
+   },
+   {
+    "i": 1,
+    "text": "Key indicators include bilateral patchy infiltrates (90% in viral vs. 50% in bacterial), lymphopenia (50% in viral vs. 25% in bacterial), and conjunctivitis (25% in viral vs. 10% in bacterial)."
+   },
+   {
+    "i": 2,
+    "text": "Neutrophilia and purulent sputum suggest bacterial infection."
+   },
+   {
+    "i": 3,
+    "text": "The strength of the X-ray finding and lymphopenia tips the balance toward viral."
+   },
+   {
+    "i": 4,
+    "text": "Plan: Supportive care, monitor for worsening symptoms, and consider antiviral therapy if influenza is confirmed."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0011",
+  "X": "acute appendicitis",
+  "Y": "mesenteric adenitis",
+  "findings_and_the_condition_they_favour": {
+   "Sore throat or cold in the past week": "mesenteric adenitis",
+   "Loss of appetite": "acute appendicitis",
+   "Point of maximal tenderness shifts when the patient lies on the left side": "mesenteric adenitis",
+   "Localised rebound tenderness at McBurney's point": "acute appendicitis"
+  },
+  "note": "The findings of rebound tenderness at McBurney's point (75% in appendicitis) and loss of appetite (90% in appendicitis) strongly support acute appendicitis, while the other findings are less specific. The combination of these high-probability signs tips the balance.  \nPlan: Proceed with urgent surgical evaluation for appendectomy.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings of rebound tenderness at McBurney's point (75% in appendicitis) and loss of appetite (90% in appendicitis) strongly support acute appendicitis, while the other findings are less specific."
+   },
+   {
+    "i": 1,
+    "text": "The combination of these high-probability signs tips the balance."
+   },
+   {
+    "i": 2,
+    "text": "Plan: Proceed with urgent surgical evaluation for appendectomy."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0012",
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "Y": "gout",
+  "findings_and_the_condition_they_favour": {
+   "Chondrocalcinosis on knee X-ray": "pseudogout (calcium pyrophosphate arthritis)",
+   "Previous attacks in the wrist": "pseudogout (calcium pyrophosphate arthritis)",
+   "Drinks beer most days": "gout",
+   "Serum urate above 0.42 mmol/L": "gout",
+   "Low serum magnesium": "pseudogout (calcium pyrophosphate arthritis)",
+   "Tophi on the ears or elbows": "gout"
+  },
+  "note": "The working diagnosis is pseudogout (calcium pyrophosphate arthritis) due to chondrocalcinosis (90% specific), previous wrist attacks (50% vs 25%), low serum magnesium (25% vs 10%), and osteoarthritis association. Serum urate elevation and beer consumption are less specific. Joint fluid analysis is critical to confirm rhomboid-shaped crystals. Acute management includes NSAIDs or colchicine.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The working diagnosis is pseudogout (calcium pyrophosphate arthritis) due to chondrocalcinosis (90% specific), previous wrist attacks (50% vs 25%), low serum magnesium (25% vs 10%), and osteoarthritis association."
+   },
+   {
+    "i": 1,
+    "text": "Serum urate elevation and beer consumption are less specific."
+   },
+   {
+    "i": 2,
+    "text": "Joint fluid analysis is critical to confirm rhomboid-shaped crystals."
+   },
+   {
+    "i": 3,
+    "text": "Acute management includes NSAIDs or colchicine."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0013",
+  "X": "migraine without aura",
+  "Y": "tension-type headache",
+  "findings_and_the_condition_they_favour": {
+   "Pain on both sides of the head": "tension-type headache",
+   "Band-like, pressing quality": "tension-type headache",
+   "Headache worse with routine physical activity": "migraine without aura",
+   "Pain on one side of the head": "migraine without aura"
+  },
+  "note": "The patient presents with conflicting findings: bilateral pain (more common in tension-type headache) and unilateral pain (more common in migraine without aura). However, the presence of headache worsening with physical activity (75% in migraine vs 50% in tension-type) and unilateral pain (50% vs 25%) strongly favors migraine. The band-like quality (75% in tension-type vs 50% in migraine) and bilateral pain (90% in tension-type) slightly support tension-type, but the combination of activity-aggravation and unilateral pain tips the balance toward migraine.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with conflicting findings: bilateral pain (more common in tension-type headache) and unilateral pain (more common in migraine without aura)."
+   },
+   {
+    "i": 1,
+    "text": "However, the presence of headache worsening with physical activity (75% in migraine vs 50% in tension-type) and unilateral pain (50% vs 25%) strongly favors migraine."
+   },
+   {
+    "i": 2,
+    "text": "The band-like quality (75% in tension-type vs 50% in migraine) and bilateral pain (90% in tension-type) slightly support tension-type."
+   },
+   {
+    "i": 3,
+    "text": "The combination of activity-aggravation and unilateral pain tips the balance toward migraine."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0014",
+  "X": "ulcerative colitis",
+  "Y": "Crohn's disease",
+  "findings_and_the_condition_they_favour": {
+   "Mouth ulcers": "Crohn's disease",
+   "Inflammation starting at the rectum on flexible sigmoidoscopy": "ulcerative colitis",
+   "Perianal skin tags": "Crohn's disease",
+   "Right lower quadrant pain": "Crohn's disease",
+   "Stopped smoking within the last 2 years": "ulcerative colitis",
+   "pANCA positive": "ulcerative colitis"
+  },
+  "note": "The findings suggest a complex interplay between features of Crohn's disease and ulcerative colitis. Key supportive features for ulcerative colitis include rectal onset of inflammation, pANCA positivity, and the stopped smoking status. However, mouth ulcers, perianal tags, and right lower quadrant pain favor Crohn's. Given the slight edge for ulcerative colitis in the probabilistic analysis, the working diagnosis leans toward ulcerative colitis. A biopsy to confirm continuous mucosal inflammation and further clinical correlation are warranted.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings suggest a complex interplay between features of Crohn's disease and ulcerative colitis."
+   },
+   {
+    "i": 1,
+    "text": "Key supportive features for ulcerative colitis include rectal onset of inflammation, pANCA positivity, and the stopped smoking status."
+   },
+   {
+    "i": 2,
+    "text": "However, mouth ulcers, perianal tags, and right lower quadrant pain favor Crohn's."
+   },
+   {
+    "i": 3,
+    "text": "Given the slight edge for ulcerative colitis in the probabilistic analysis, the working diagnosis leans toward ulcerative colitis."
+   },
+   {
+    "i": 4,
+    "text": "A biopsy to confirm continuous mucosal inflammation and further clinical correlation are warranted."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0015",
+  "X": "painless (silent) thyroiditis",
+  "Y": "Graves' disease",
+  "findings_and_the_condition_they_favour": {
+   "Symptoms for more than 3 months": "Graves' disease",
+   "Viral illness in the month before symptoms": "painless (silent) thyroiditis",
+   "Eyelid retraction with mild proptosis": "Graves' disease",
+   "Small, non-tender thyroid": "painless (silent) thyroiditis",
+   "Low free T3 to free T4 ratio": "painless (silent) thyroiditis",
+   "Family history of thyroid disease": "Graves' disease"
+  },
+  "note": "The patient's findings include eyelid retraction with mild proptosis (strongly suggestive of Graves' disease) and a low free T3:T4 ratio (highly indicative of painless thyroiditis). However, the low T3:T4 ratio is more specific for painless thyroiditis (90% vs. 50% in Graves'), and the viral illness preceding symptoms further supports this. While eye signs favor Graves', the combination of a low T3:T4 ratio and viral history tips the balance toward painless thyroiditis.  \n\nPlan: Confirm with TSH-receptor antibodies (positive in Graves') and assess for resolving hyperthyroidism typical of painless thyroiditis.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include eyelid retraction with mild proptosis (strongly suggestive of Graves' disease) and a low free T3:T4 ratio (highly indicative of painless thyroiditis)."
+   },
+   {
+    "i": 1,
+    "text": "However, the low T3:T4 ratio is more specific for painless thyroiditis (90% vs. 50% in Graves'), and the viral illness preceding symptoms further supports this."
+   },
+   {
+    "i": 2,
+    "text": "Eye signs favor Graves'."
+   },
+   {
+    "i": 3,
+    "text": "The combination of a low T3:T4 ratio and viral history tips the balance toward painless thyroiditis."
+   },
+   {
+    "i": 4,
+    "text": "Plan: Confirm with TSH-receptor antibodies (positive in Graves') and assess for resolving hyperthyroidism typical of painless thyroiditis."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0016",
+  "X": "biliary colic (gallstones)",
+  "Y": "peptic ulcer disease",
+  "findings_and_the_condition_they_favour": {
+   "Pain comes after fatty meals": "biliary colic (gallstones)",
+   "Burning epigastric pain": "peptic ulcer disease",
+   "Pain wakes the patient at night 2 to 3 hours after meals": "peptic ulcer disease",
+   "Pain mainly in the right upper quadrant": "biliary colic (gallstones)"
+  },
+  "note": "The patient\u2019s symptoms include pain after fatty meals, right upper quadrant pain, and burning epigastric pain with nocturnal worsening. **Right upper quadrant pain** (75% in biliary colic vs 25% in peptic ulcer) and **post-fatty meal pain** (75% vs 50%) strongly favor biliary colic. However, **burning epigastric pain** (90% in peptic ulcer vs 50%) and **nocturnal pain** (75% vs 25%) suggest peptic ulcer. The conflicting findings require further investigation. An ultrasound to confirm gallstones or H. pylori testing would clarify. Given the **right upper quadrant localization** and **post-fatty meal trigger**, the working diagnosis leans toward biliary colic.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient\u2019s symptoms include pain after fatty meals, right upper quadrant pain, and burning epigastric pain with nocturnal worsening."
+   },
+   {
+    "i": 1,
+    "text": "**Right upper quadrant pain** (75% in biliary colic vs 25% in peptic ulcer) and **post-fatty meal pain** (75% vs 50%) strongly favor biliary colic."
+   },
+   {
+    "i": 2,
+    "text": "However, **burning epigastric pain** (90% in peptic ulcer vs 50%) and **nocturnal pain** (75% vs 25%) suggest peptic ulcer."
+   },
+   {
+    "i": 3,
+    "text": "The conflicting findings require further investigation."
+   },
+   {
+    "i": 4,
+    "text": "An ultrasound to confirm gallstones or H. pylori testing would clarify."
+   },
+   {
+    "i": 5,
+    "text": "Given the **right upper quadrant localization** and **post-fatty meal trigger**, the working diagnosis leans toward biliary colic."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0018",
+  "X": "acute tubular necrosis",
+  "Y": "prerenal acute kidney injury",
+  "findings_and_the_condition_they_favour": {
+   "Urine sodium below 20 mmol/L": "prerenal acute kidney injury",
+   "Dry mucous membranes": "prerenal acute kidney injury",
+   "Muddy brown casts on urine microscopy": "acute tubular necrosis",
+   "Received gentamicin": "acute tubular necrosis",
+   "Dizziness on standing": "prerenal acute kidney injury",
+   "Urine output below 400 mL per day": "acute tubular necrosis"
+  },
+  "note": "The patient presents with multiple findings suggesting both prerenal and ATN. Key indicators for ATN include **muddy brown casts** (75% in ATN vs 25% in prerenal), **gentamicin exposure** (50% in ATN vs 25% in prerenal), and **urine output <400 mL/day** (25% in ATN vs 10% in prerenal). While **urine sodium <20 mmol/L** and **dizziness on standing** favor prerenal, the presence of ATN-specific findings (casts, nephrotoxin) and the likelihood calculation (52.7% ATN vs 47.3% prerenal) tip the diagnosis toward ATN.  \n\n**Plan**: Discontinue gentamicin, monitor for oliguria, consider renal replacement therapy if indicated, and address potential prerenal factors (e.g., volume status).",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with multiple findings suggesting both prerenal and ATN."
+   },
+   {
+    "i": 1,
+    "text": "Key indicators for ATN include **muddy brown casts** (75% in ATN vs 25% in prerenal), **gentamicin exposure** (50% in ATN vs 25% in prerenal), and **urine output <400 mL/day** (25% in ATN vs 10% in prerenal)."
+   },
+   {
+    "i": 2,
+    "text": "While **urine sodium <20 mmol/L** and **dizziness on standing** favor prerenal, the presence of ATN-specific findings (casts, nephrotoxin) and the likelihood calculation (52.7% ATN vs 47.3% prerenal) tip the diagnosis toward ATN."
+   },
+   {
+    "i": 3,
+    "text": "**Plan**: Discontinue gentamicin, monitor for oliguria, consider renal replacement therapy if indicated, and address potential prerenal factors (e.g., volume status)."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0019",
+  "X": "vestibular neuritis",
+  "Y": "benign paroxysmal positional vertigo (BPPV)",
+  "findings_and_the_condition_they_favour": {
+   "Horizontal nystagmus at rest": "vestibular neuritis",
+   "Abnormal head impulse test": "vestibular neuritis",
+   "Minor head injury last month": "benign paroxysmal positional vertigo (BPPV)",
+   "Symptoms worse when looking up to a high shelf": "benign paroxysmal positional vertigo (BPPV)"
+  },
+  "note": "The findings of horizontal nystagmus at rest (25% in VN vs. 10% in BPPV) and abnormal head impulse test (75% in VN vs. 25% in BPPV) strongly favor vestibular neuritis. While symptoms worsening when looking up (75% in BPPV) and minor head injury (25% in BPPV) suggest BPPV, horizontal nystagmus and abnormal HIT are more specific for VN. Perform Dix-Hallpike testing to confirm/exclude BPPV; if negative, treat for VN.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings of horizontal nystagmus at rest (25% in VN vs. 10% in BPPV) and abnormal head impulse test (75% in VN vs. 25% in BPPV) strongly favor vestibular neuritis."
+   },
+   {
+    "i": 1,
+    "text": "While symptoms worsening when looking up (75% in BPPV) and minor head injury (25% in BPPV) suggest BPPV, horizontal nystagmus and abnormal HIT are more specific for VN."
+   },
+   {
+    "i": 2,
+    "text": "Perform Dix-Hallpike testing to confirm/exclude BPPV; if negative, treat for VN."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0021",
+  "X": "acute appendicitis",
+  "Y": "mesenteric adenitis",
+  "findings_and_the_condition_they_favour": {
+   "Localised rebound tenderness at McBurney's point": "acute appendicitis",
+   "Loss of appetite": "acute appendicitis",
+   "Temperature above 38.5 C at presentation": "mesenteric adenitis",
+   "Enlarged cervical lymph nodes": "mesenteric adenitis",
+   "Several enlarged mesenteric lymph nodes on ultrasound": "mesenteric adenitis",
+   "White cell count above 15 x10^9/L": "acute appendicitis"
+  },
+  "note": "The findings of localized rebound tenderness at McBurney's point (75% in appendicitis vs 25% in adenitis), elevated white cell count (50% vs 25%), and loss of appetite (90% vs 50%) strongly support acute appendicitis. While mesenteric lymphadenopathy and fever are more common in adenitis, the specificity of rebound tenderness and WBC elevation tips the balance. Urgent surgical evaluation is warranted.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings of localized rebound tenderness at McBurney's point (75% in appendicitis vs 25% in adenitis), elevated white cell count (50% vs 25%), and loss of appetite (90% vs 50%) strongly support acute appendicitis."
+   },
+   {
+    "i": 1,
+    "text": "While mesenteric lymphadenopathy and fever are more common in adenitis, the specificity of rebound tenderness and WBC elevation tips the balance."
+   },
+   {
+    "i": 2,
+    "text": "Urgent surgical evaluation is warranted."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0023",
+  "X": "tension-type headache",
+  "Y": "migraine without aura",
+  "findings_and_the_condition_they_favour": {
+   "Continues normal activities during attacks": "tension-type headache",
+   "Pain on both sides of the head": "tension-type headache",
+   "Pain on one side of the head": "migraine without aura",
+   "Nausea during attacks": "migraine without aura"
+  },
+  "note": "The patient's findings include continuing normal activities during attacks (75% in tension-type), bilateral pain (90% in tension-type), and nausea (25% in migraine). While unilateral pain and nausea slightly favor migraine, the combination of continuing activities and bilateral pain strongly supports tension-type headache. The calculated likelihoods slightly favor tension-type (51.7% vs 48.3%).",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include continuing normal activities during attacks (75% in tension-type), bilateral pain (90% in tension-type), and nausea (25% in migraine)."
+   },
+   {
+    "i": 1,
+    "text": "Unilateral pain and nausea slightly favor migraine."
+   },
+   {
+    "i": 2,
+    "text": "The combination of continuing activities and bilateral pain strongly supports tension-type headache."
+   },
+   {
+    "i": 3,
+    "text": "The calculated likelihoods slightly favor tension-type (51.7% vs 48.3%)."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0024",
+  "X": "ulcerative colitis",
+  "Y": "Crohn's disease",
+  "findings_and_the_condition_they_favour": {
+   "Stopped smoking within the last 2 years": "ulcerative colitis",
+   "Visible blood in most stools": "ulcerative colitis",
+   "Right lower quadrant pain": "Crohn's disease",
+   "Weight loss of more than 5%": "Crohn's disease"
+  },
+  "note": "The findings suggest a balance between Crohn's disease and ulcerative colitis. Stopped smoking and visible blood in stools lean toward UC, while right lower quadrant pain and weight loss favor Crohn's. Given the slight edge in likelihood for UC based on combined findings, the working diagnosis is ulcerative colitis. Colonoscopy and biopsy are needed to confirm.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings suggest a balance between Crohn's disease and ulcerative colitis."
+   },
+   {
+    "i": 1,
+    "text": "Stopped smoking and visible blood in stools lean toward UC."
+   },
+   {
+    "i": 2,
+    "text": "Right lower quadrant pain and weight loss favor Crohn's."
+   },
+   {
+    "i": 3,
+    "text": "Given the slight edge in likelihood for UC based on combined findings, the working diagnosis is ulcerative colitis."
+   },
+   {
+    "i": 4,
+    "text": "Colonoscopy and biopsy are needed to confirm."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0026",
+  "X": "biliary colic (gallstones)",
+  "Y": "peptic ulcer disease",
+  "findings_and_the_condition_they_favour": {
+   "Black stools once last month": "peptic ulcer disease",
+   "BMI above 32": "biliary colic (gallstones)",
+   "Pain relieved by eating": "peptic ulcer disease",
+   "Pain radiates to the right shoulder blade": "biliary colic (gallstones)"
+  },
+  "note": "The patient's key findings include pain radiating to the right shoulder blade (90% in biliary colic vs. 50% in peptic ulcer disease), BMI >32 (25% vs. 10%), and black stools (10% vs. 25%). While pain relieved by eating favors peptic ulcer disease (75% vs. 50%), the strong association of shoulder blade radiation with biliary colic outweighs this. Next steps include ultrasound to confirm gallstones and H. pylori testing to rule out peptic ulcer disease.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's key findings include pain radiating to the right shoulder blade (90% in biliary colic vs. 50% in peptic ulcer disease), BMI >32 (25% vs. 10%), and black stools (10% vs. 25%)."
+   },
+   {
+    "i": 1,
+    "text": "Pain relieved by eating favors peptic ulcer disease (75% vs. 50%)."
+   },
+   {
+    "i": 2,
+    "text": "The strong association of shoulder blade radiation with biliary colic outweighs this."
+   },
+   {
+    "i": 3,
+    "text": "Next steps include ultrasound to confirm gallstones and H. pylori testing to rule out peptic ulcer disease."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0028",
+  "X": "acute tubular necrosis",
+  "Y": "prerenal acute kidney injury",
+  "findings_and_the_condition_they_favour": {
+   "Dry mucous membranes": "prerenal acute kidney injury",
+   "Several hours of low blood pressure during a recent illness": "acute tubular necrosis",
+   "Received gentamicin": "acute tubular necrosis",
+   "CT scan with contrast in the past week": "acute tubular necrosis",
+   "Dizziness on standing": "prerenal acute kidney injury"
+  },
+  "note": "The patient has findings supporting both prerenal AKI and ATN. Dry mucous membranes and dizziness on standing suggest volume depletion (prerenal), but gentamicin use, CT contrast, and recent hypotension are stronger indicators of ATN. Nephrotoxic agents and contrast are significant risk factors for ATN. The combination of these findings, particularly the presence of multiple nephrotoxins, favors ATN. Plan: discontinue gentamicin, assess urine sodium/creatinine, check for casts, and monitor response to fluids.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient has findings supporting both prerenal AKI and ATN."
+   },
+   {
+    "i": 1,
+    "text": "Dry mucous membranes and dizziness on standing suggest volume depletion (prerenal)."
+   },
+   {
+    "i": 2,
+    "text": "Gentamicin use, CT contrast, and recent hypotension are stronger indicators of ATN."
+   },
+   {
+    "i": 3,
+    "text": "Nephrotoxic agents and contrast are significant risk factors for ATN."
+   },
+   {
+    "i": 4,
+    "text": "The combination of these findings, particularly the presence of multiple nephrotoxins, favors ATN."
+   },
+   {
+    "i": 5,
+    "text": "Plan: discontinue gentamicin, assess urine sodium/creatinine, check for casts, and monitor response to fluids."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0029",
+  "X": "vestibular neuritis",
+  "Y": "benign paroxysmal positional vertigo (BPPV)",
+  "findings_and_the_condition_they_favour": {
+   "Abnormal head impulse test": "vestibular neuritis",
+   "Nausea throughout the day": "vestibular neuritis",
+   "Vertigo triggered by rolling over in bed": "benign paroxysmal positional vertigo (BPPV)",
+   "Minor head injury last month": "benign paroxysmal positional vertigo (BPPV)"
+  },
+  "note": "The key findings are abnormal head impulse test (75% in vestibular neuritis vs 25% in BPPV), nausea throughout the day (75% vs 50%), and vertigo triggered by rolling over (50% vs 75%). While the positional trigger favors BPPV, the **abnormal head impulse test strongly supports vestibular neuritis**, which is less likely to show this finding. The minor head injury is less relevant here due to its timing. \n\nPlan: Confirm with Dix-Hallpike test (if negative, supports neuritis) and consider vestibular rehabilitation or corticosteroids if no central pathology is suspected.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The key findings are abnormal head impulse test (75% in vestibular neuritis vs 25% in BPPV), nausea throughout the day (75% vs 50%), and vertigo triggered by rolling over (50% vs 75%)."
+   },
+   {
+    "i": 1,
+    "text": "While the positional trigger favors BPPV, the **abnormal head impulse test strongly supports vestibular neuritis**, which is less likely to show this finding."
+   },
+   {
+    "i": 2,
+    "text": "The minor head injury is less relevant here due to its timing."
+   },
+   {
+    "i": 3,
+    "text": "Plan: Confirm with Dix-Hallpike test (if negative, supports neuritis) and consider vestibular rehabilitation or corticosteroids if no central pathology is suspected."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0030",
+  "X": "bacterial pneumonia",
+  "Y": "viral pneumonia",
+  "findings_and_the_condition_they_favour": {
+   "Abrupt onset with shaking chills": "bacterial pneumonia",
+   "Neutrophil count above 12 x10^9/L": "bacterial pneumonia",
+   "Conjunctivitis": "viral pneumonia",
+   "Small pleural effusion on chest X-ray": "bacterial pneumonia",
+   "Household contact with an influenza-like illness last week": "viral pneumonia",
+   "Lymphocyte count below 1.0 x10^9/L": "viral pneumonia"
+  },
+  "note": "The patient presents with findings both supporting bacterial and viral pneumonia. Key bacterial indicators include abrupt onset with chills (75% in bacterial vs. 25% in viral), neutrophil count >12 x10\u2079/L (50% vs. 25%), and small pleural effusion (25% vs. 10%). Viral indicators include household contact with influenza-like illness (25% vs. 75%), lymphopenia (25% vs. 50%), and conjunctivitis (10% vs. 25%). These findings balance each other, but abrupt onset and neutrophil count are more specific for bacterial pneumonia. Further testing (e.g., procalcitonin, influenza PCR) would clarify, but based on current data, bacterial pneumonia is the working diagnosis.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with findings both supporting bacterial and viral pneumonia."
+   },
+   {
+    "i": 1,
+    "text": "Key bacterial indicators include abrupt onset with chills (75% in bacterial vs. 25% in viral), neutrophil count >12 x10\u2079/L (50% vs. 25%), and small pleural effusion (25% vs. 10%)."
+   },
+   {
+    "i": 2,
+    "text": "Viral indicators include household contact with influenza-like illness (25% vs. 75%), lymphopenia (25% vs. 50%), and conjunctivitis (10% vs. 25%)."
+   },
+   {
+    "i": 3,
+    "text": "These findings balance each other, but abrupt onset and neutrophil count are more specific for bacterial pneumonia."
+   },
+   {
+    "i": 4,
+    "text": "Further testing (e.g., procalcitonin, influenza PCR) would clarify, but based on current data, bacterial pneumonia is the working diagnosis."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0031",
+  "X": "mesenteric adenitis",
+  "Y": "acute appendicitis",
+  "findings_and_the_condition_they_favour": {
+   "Pain began around the umbilicus and moved to the right lower quadrant": "acute appendicitis",
+   "Small amount of free fluid in the pelvis on ultrasound": "acute appendicitis",
+   "Several enlarged mesenteric lymph nodes on ultrasound": "mesenteric adenitis",
+   "Temperature above 38.5 C at presentation": "mesenteric adenitis",
+   "White cell count above 15 x10^9/L": "acute appendicitis",
+   "Enlarged cervical lymph nodes": "mesenteric adenitis"
+  },
+  "note": "The patient presents with right lower abdominal pain and findings that include pain migration (supporting appendicitis), high WBC (supporting appendicitis), and enlarged mesenteric lymph nodes (strongly supporting adenitis). While the presence of mesenteric lymph nodes is highly suggestive of mesenteric adenitis, the elevated WBC and migratory pain are more indicative of appendicitis. Given the conflicting findings, the higher prevalence of mesenteric lymph nodes in adenitis (90% vs. 50%) and fever (50% vs. 25%) tip the balance toward mesenteric adenitis. However, the elevated WBC and pain migration remain concerning for appendicitis. A 12-hour observation period is warranted to assess for improvement, which would favor adenitis, while persistent or worsening symptoms would support appendicitis.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with right lower abdominal pain and findings that include pain migration (supporting appendicitis), high WBC (supporting appendicitis), and enlarged mesenteric lymph nodes (strongly supporting adenitis)."
+   },
+   {
+    "i": 1,
+    "text": "The presence of mesenteric lymph nodes is highly suggestive of mesenteric adenitis."
+   },
+   {
+    "i": 2,
+    "text": "The elevated WBC and migratory pain are more indicative of appendicitis."
+   },
+   {
+    "i": 3,
+    "text": "Given the conflicting findings, the higher prevalence of mesenteric lymph nodes in adenitis (90% vs. 50%) and fever (50% vs. 25%) tip the balance toward mesenteric adenitis."
+   },
+   {
+    "i": 4,
+    "text": "However, the elevated WBC and pain migration remain concerning for appendicitis."
+   },
+   {
+    "i": 5,
+    "text": "A 12-hour observation period is warranted to assess for improvement, which would favor adenitis, while persistent or worsening symptoms would support appendicitis."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0032",
+  "X": "gout",
+  "Y": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings_and_the_condition_they_favour": {
+   "Previous attacks in the big toe": "gout",
+   "Parent had a similar knee arthritis": "pseudogout (calcium pyrophosphate arthritis)",
+   "Tophi on the ears or elbows": "gout",
+   "Serum urate above 0.42 mmol/L": "gout",
+   "Low serum magnesium": "pseudogout (calcium pyrophosphate arthritis)",
+   "Previous attacks in the wrist": "pseudogout (calcium pyrophosphate arthritis)"
+  },
+  "note": "The patient has several findings more common in gout (e.g., previous big toe attacks, serum urate >0.42 mmol/L, tophi) and others more common in pseudogout (e.g., parent's history, low magnesium, wrist attacks). However, the high serum urate and big toe attacks strongly favor gout. The working diagnosis is gout, but joint fluid analysis and knee X-ray (to check for chondrocalcinosis) are critical to confirm.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient has several findings more common in gout (e.g., previous big toe attacks, serum urate >0.42 mmol/L, tophi) and others more common in pseudogout (e.g., parent's history, low magnesium, wrist attacks)."
+   },
+   {
+    "i": 1,
+    "text": "However, the high serum urate and big toe attacks strongly favor gout."
+   },
+   {
+    "i": 2,
+    "text": "The working diagnosis is gout, but joint fluid analysis and knee X-ray (to check for chondrocalcinosis) are critical to confirm."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0033",
+  "X": "migraine without aura",
+  "Y": "tension-type headache",
+  "findings_and_the_condition_they_favour": {
+   "Continues normal activities during attacks": "tension-type headache",
+   "Band-like, pressing quality": "tension-type headache",
+   "Nausea during attacks": "migraine without aura",
+   "Headache present most afternoons at work": "tension-type headache",
+   "Sensitivity to light and noise during attacks": "migraine without aura",
+   "Moderate to severe intensity": "migraine without aura"
+  },
+  "note": "The findings include moderate to severe intensity (90% in migraine vs 50% in tension-type), sensitivity to light/noise (75% vs 25%), and nausea (25% vs 10%), all strongly favoring migraine. However, continued normal activities (25% vs 75%), band-like quality (50% vs 75%), and afternoon headaches (10% vs 25%) lean toward tension-type. While the evidence is mixed, migraine-specific features like photophobia/phonophobia and nausea tip the balance.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings include moderate to severe intensity (90% in migraine vs 50% in tension-type), sensitivity to light/noise (75% vs 25%), and nausea (25% vs 10%), all strongly favoring migraine."
+   },
+   {
+    "i": 1,
+    "text": "However, continued normal activities (25% vs 75%), band-like quality (50% vs 75%), and afternoon headaches (10% vs 25%) lean toward tension-type."
+   },
+   {
+    "i": 2,
+    "text": "While the evidence is mixed, migraine-specific features like photophobia/phonophobia and nausea tip the balance."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0034",
+  "X": "ulcerative colitis",
+  "Y": "Crohn's disease",
+  "findings_and_the_condition_they_favour": {
+   "Right lower quadrant pain": "Crohn's disease",
+   "Perianal skin tags": "Crohn's disease",
+   "Inflammation starting at the rectum on flexible sigmoidoscopy": "ulcerative colitis",
+   "Urgency and tenesmus": "ulcerative colitis",
+   "Weight loss of more than 5%": "Crohn's disease",
+   "Visible blood in most stools": "ulcerative colitis"
+  },
+  "note": "The patient's findings include features more commonly associated with both Crohn's disease and ulcerative colitis. Key findings favoring Crohn's include right lower quadrant pain, perianal skin tags, and weight loss. Findings favoring ulcerative colitis include rectal onset inflammation, urgency/tenesmus, and visible blood in stools. Quantitative analysis of likelihoods shows a slight edge for ulcerative colitis (54.7% probability). However, the overlap in findings and the absence of definitive markers (e.g., granulomas in biopsy) make this a challenging case. A colonoscopy with biopsy is critical to confirm the diagnosis, but based on current data, ulcerative colitis is more likely.\n\nPlan: Proceed with colonoscopy to assess for continuous rectal-to-colonic inflammation and confirm histopathology. Monitor for response to treatment if empirical therapy is initiated.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include features more commonly associated with both Crohn's disease and ulcerative colitis."
+   },
+   {
+    "i": 1,
+    "text": "Key findings favoring Crohn's include right lower quadrant pain, perianal skin tags, and weight loss."
+   },
+   {
+    "i": 2,
+    "text": "Findings favoring ulcerative colitis include rectal onset inflammation, urgency/tenesmus, and visible blood in stools."
+   },
+   {
+    "i": 3,
+    "text": "Quantitative analysis of likelihoods shows a slight edge for ulcerative colitis (54.7% probability)."
+   },
+   {
+    "i": 4,
+    "text": "However, the overlap in findings and the absence of definitive markers (e.g., granulomas in biopsy) make this a challenging case."
+   },
+   {
+    "i": 5,
+    "text": "A colonoscopy with biopsy is critical to confirm the diagnosis, but based on current data, ulcerative colitis is more likely."
+   },
+   {
+    "i": 6,
+    "text": "Plan: Proceed with colonoscopy to assess for continuous rectal-to-colonic inflammation and confirm histopathology."
+   },
+   {
+    "i": 7,
+    "text": "Monitor for response to treatment if empirical therapy is initiated."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0035",
+  "X": "Graves' disease",
+  "Y": "painless (silent) thyroiditis",
+  "findings_and_the_condition_they_favour": {
+   "Thyroid bruit": "Graves' disease",
+   "ESR mildly raised": "painless (silent) thyroiditis",
+   "Small, non-tender thyroid": "painless (silent) thyroiditis",
+   "Symptoms for more than 3 months": "Graves' disease",
+   "Viral illness in the month before symptoms": "painless (silent) thyroiditis",
+   "Family history of thyroid disease": "Graves' disease"
+  },
+  "note": "Working diagnosis: Graves' disease is more likely due to the presence of a thyroid bruit (75% in Graves' vs 25% in painless thyroiditis), symptoms lasting >3 months (75% vs 50%), and family history of thyroid disease (50% vs 25%). Painless thyroiditis is less supported by the small, non-tender thyroid (10% in Graves' vs 25% in painless) and viral illness (50% vs 75%). \n\nPlan: Confirm with TSH-receptor antibodies (75% in Graves') and a radioiodine uptake scan (low-normal is more common in painless thyroiditis). Initiate beta-blocker for symptoms pending results.",
+  "units": [
+   {
+    "i": 0,
+    "text": "Working diagnosis: Graves' disease is more likely due to the presence of a thyroid bruit (75% in Graves' vs 25% in painless thyroiditis), symptoms lasting >3 months (75% vs 50%), and family history of thyroid disease (50% vs 25%)."
+   },
+   {
+    "i": 1,
+    "text": "Painless thyroiditis is less supported by the small, non-tender thyroid (10% in Graves' vs 25% in painless) and viral illness (50% vs 75%)."
+   },
+   {
+    "i": 2,
+    "text": "Plan: Confirm with TSH-receptor antibodies (75% in Graves') and a radioiodine uptake scan (low-normal is more common in painless thyroiditis)."
+   },
+   {
+    "i": 3,
+    "text": "Initiate beta-blocker for symptoms pending results."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0037",
+  "X": "anaemia of chronic disease",
+  "Y": "iron-deficiency anaemia",
+  "findings_and_the_condition_they_favour": {
+   "Transferrin low": "anaemia of chronic disease",
+   "MCV below 80 fL": "iron-deficiency anaemia",
+   "Craving to chew ice": "iron-deficiency anaemia",
+   "Heavy periods or regular blood donation": "iron-deficiency anaemia",
+   "Symptoms developed gradually over more than a year": "anaemia of chronic disease",
+   "CRP mildly raised": "anaemia of chronic disease"
+  },
+  "note": "The patient's findings include microcytosis (MCV <80 fL), craving to chew ice (pica), and heavy menstrual periods, all strongly suggestive of iron-deficiency anaemia. However, transferrin is low (more common in anaemia of chronic disease), CRP is mildly raised (also more common in ACD), and symptoms are gradual (90% in ACD). While microcytosis and pica are classic for IDA, the combination of findings slightly favors ACD per the clinic\u2019s data. Further evaluation of chronic inflammation or disease is warranted.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include microcytosis (MCV <80 fL), craving to chew ice (pica), and heavy menstrual periods, all strongly suggestive of iron-deficiency anaemia."
+   },
+   {
+    "i": 1,
+    "text": "However, transferrin is low (more common in anaemia of chronic disease), CRP is mildly raised (also more common in ACD), and symptoms are gradual (90% in ACD)."
+   },
+   {
+    "i": 2,
+    "text": "Microcytosis and pica are classic for IDA."
+   },
+   {
+    "i": 3,
+    "text": "The combination of findings slightly favors ACD per the clinic\u2019s data."
+   },
+   {
+    "i": 4,
+    "text": "Further evaluation of chronic inflammation or disease is warranted."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0038",
+  "X": "acute tubular necrosis",
+  "Y": "prerenal acute kidney injury",
+  "findings_and_the_condition_they_favour": {
+   "Received gentamicin": "acute tubular necrosis",
+   "Vomiting and poor oral intake for several days": "prerenal acute kidney injury",
+   "Urea to creatinine ratio high": "prerenal acute kidney injury",
+   "CT scan with contrast in the past week": "acute tubular necrosis"
+  },
+  "note": "The patient has findings that support both prerenal AKI and ATN. However, the combination of **gentamicin** (more common in ATN), **CT contrast** (also more common in ATN), and the **high urea/creatinine ratio** (prerenal) creates a mixed picture. The key differentiator is that gentamicin and contrast are stronger indicators for ATN in this clinic's data, while prerenal features (vomiting, urea/creatinine) are less specific. Given the higher likelihood of ATN from the nephrotoxic exposures, the working diagnosis leans toward ATN.  \n\nPlan: Discontinue gentamicin, monitor renal function, and assess for recovery with fluid optimization. Consider urine microscopy for casts (if not already done).",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient has findings that support both prerenal AKI and ATN."
+   },
+   {
+    "i": 1,
+    "text": "However, the combination of **gentamicin** (more common in ATN), **CT contrast** (also more common in ATN), and the **high urea/creatinine ratio** (prerenal) creates a mixed picture."
+   },
+   {
+    "i": 2,
+    "text": "The key differentiator is that gentamicin and contrast are stronger indicators for ATN in this clinic's data."
+   },
+   {
+    "i": 3,
+    "text": "Prerenal features (vomiting, urea/creatinine) are less specific."
+   },
+   {
+    "i": 4,
+    "text": "Given the higher likelihood of ATN from the nephrotoxic exposures, the working diagnosis leans toward ATN."
+   },
+   {
+    "i": 5,
+    "text": "Plan: Discontinue gentamicin, monitor renal function, and assess for recovery with fluid optimization."
+   },
+   {
+    "i": 6,
+    "text": "Consider urine microscopy for casts (if not already done)."
+   }
+  ]
+ },
+ {
+  "cid": "dev-0039",
+  "X": "vestibular neuritis",
+  "Y": "benign paroxysmal positional vertigo (BPPV)",
+  "findings_and_the_condition_they_favour": {
+   "Minor head injury last month": "benign paroxysmal positional vertigo (BPPV)",
+   "Nausea throughout the day": "vestibular neuritis",
+   "Episodes lasting less than a minute": "benign paroxysmal positional vertigo (BPPV)",
+   "Abnormal head impulse test": "vestibular neuritis"
+  },
+  "note": "The patient's findings include episodes lasting less than a minute (90% in BPPV vs. 50% in vestibular neuritis) and abnormal head impulse test (75% in vestibular neuritis vs. 25% in BPPV). While brief episodes favor BPPV, the abnormal head impulse test is more specific for vestibular neuritis. Combining these, the likelihood ratios tip toward vestibular neuritis. Minor head injury and nausea are non-discriminatory. Confirm with Dix-Hallpike test and consider corticosteroids if vestibular neuritis is confirmed.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include episodes lasting less than a minute (90% in BPPV vs. 50% in vestibular neuritis) and abnormal head impulse test (75% in vestibular neuritis vs. 25% in BPPV)."
+   },
+   {
+    "i": 1,
+    "text": "Brief episodes favor BPPV."
+   },
+   {
+    "i": 2,
+    "text": "The abnormal head impulse test is more specific for vestibular neuritis."
+   },
+   {
+    "i": 3,
+    "text": "Combining these, the likelihood ratios tip toward vestibular neuritis."
+   },
+   {
+    "i": 4,
+    "text": "Minor head injury and nausea are non-discriminatory."
+   },
+   {
+    "i": 5,
+    "text": "Confirm with Dix-Hallpike test and consider corticosteroids if vestibular neuritis is confirmed."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0090",
+  "X": "viral pneumonia",
+  "Y": "bacterial pneumonia",
+  "findings_and_the_condition_they_favour": {
+   "Small pleural effusion on chest X-ray": "bacterial pneumonia",
+   "Bilateral patchy infiltrates on chest X-ray": "viral pneumonia",
+   "Neutrophil count above 12 x10^9/L": "bacterial pneumonia",
+   "Household contact with an influenza-like illness last week": "viral pneumonia"
+  },
+  "note": "The patient has findings more typical of viral pneumonia (bilateral patchy infiltrates, household contact with influenza-like illness) but also has neutrophilia and a small pleural effusion, which are more common in bacterial pneumonia. The slight edge from Bayesian analysis (52% viral) and the high prevalence of bilateral infiltrates in viral pneumonia suggest a working diagnosis of **viral pneumonia**. However, the neutrophil count and pleural effusion raise concern for bacterial pneumonia. The plan is to confirm with respiratory PCR testing, measure procalcitonin, and monitor for clinical response to supportive care.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient has findings more typical of viral pneumonia (bilateral patchy infiltrates, household contact with influenza-like illness) but also has neutrophilia and a small pleural effusion, which are more common in bacterial pneumonia."
+   },
+   {
+    "i": 1,
+    "text": "The slight edge from Bayesian analysis (52% viral) and the high prevalence of bilateral infiltrates in viral pneumonia suggest a working diagnosis of **viral pneumonia**."
+   },
+   {
+    "i": 2,
+    "text": "However, the neutrophil count and pleural effusion raise concern for bacterial pneumonia."
+   },
+   {
+    "i": 3,
+    "text": "The plan is to confirm with respiratory PCR testing, measure procalcitonin, and monitor for clinical response to supportive care."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0091",
+  "X": "acute appendicitis",
+  "Y": "mesenteric adenitis",
+  "findings_and_the_condition_they_favour": {
+   "Small amount of free fluid in the pelvis on ultrasound": "acute appendicitis",
+   "Sore throat or cold in the past week": "mesenteric adenitis",
+   "Enlarged cervical lymph nodes": "mesenteric adenitis",
+   "Loss of appetite": "acute appendicitis"
+  },
+  "note": "The findings slightly favor acute appendicitis (free fluid, loss of appetite) over mesenteric adenitis (sore throat, cervical lymph nodes). However, the evidence is not definitive. Further evaluation of CRP, white cell count, and observation for symptom changes is warranted.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings slightly favor acute appendicitis (free fluid, loss of appetite) over mesenteric adenitis (sore throat, cervical lymph nodes)."
+   },
+   {
+    "i": 1,
+    "text": "However, the evidence is not definitive."
+   },
+   {
+    "i": 2,
+    "text": "Further evaluation of CRP, white cell count, and observation for symptom changes is warranted."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0092",
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "Y": "gout",
+  "findings_and_the_condition_they_favour": {
+   "Previous attacks in the wrist": "pseudogout (calcium pyrophosphate arthritis)",
+   "Chondrocalcinosis on knee X-ray": "pseudogout (calcium pyrophosphate arthritis)",
+   "Osteoarthritis already known in the same knee": "pseudogout (calcium pyrophosphate arthritis)",
+   "Drinks beer most days": "gout",
+   "Previous attacks in the big toe": "gout"
+  },
+  "note": "The patient's findings include chondrocalcinosis (90% in pseudogout vs. 50% in gout), osteoarthritis in the same knee (75% in pseudogout vs. 50% in gout), and previous wrist attacks (50% in pseudogout vs. 25% in gout). While previous big toe attacks and beer consumption favor gout, chondrocalcinosis is the strongest indicator for pseudogout. \n\nPlan: Confirm with joint-fluid analysis for rhomboid-shaped CPPD crystals and assess for acute inflammation markers.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient's findings include chondrocalcinosis (90% in pseudogout vs. 50% in gout), osteoarthritis in the same knee (75% in pseudogout vs. 50% in gout), and previous wrist attacks (50% in pseudogout vs. 25% in gout)."
+   },
+   {
+    "i": 1,
+    "text": "Previous big toe attacks and beer consumption favor gout."
+   },
+   {
+    "i": 2,
+    "text": "Chondrocalcinosis is the strongest indicator for pseudogout."
+   },
+   {
+    "i": 3,
+    "text": "Plan: Confirm with joint-fluid analysis for rhomboid-shaped CPPD crystals and assess for acute inflammation markers."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0093",
+  "X": "migraine without aura",
+  "Y": "tension-type headache",
+  "findings_and_the_condition_they_favour": {
+   "Pain on one side of the head": "migraine without aura",
+   "Pain on both sides of the head": "tension-type headache",
+   "Band-like, pressing quality": "tension-type headache",
+   "Tender scalp and neck muscles on palpation": "tension-type headache",
+   "Sensitivity to light and noise during attacks": "migraine without aura"
+  },
+  "note": "The patient presents with mixed features: unilateral pain (more common in migraine) and bilateral pain (more common in tension-type). However, sensitivity to light/noise (75% in migraine vs 25% in tension-type) strongly favors migraine. Tender scalp/neck muscles and band-like quality slightly favor tension-type, but these are less specific. The preponderance of migraine-specific features (unilateral pain, photophobia/phonophobia) tips the balance.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient presents with mixed features: unilateral pain (more common in migraine) and bilateral pain (more common in tension-type)."
+   },
+   {
+    "i": 1,
+    "text": "However, sensitivity to light/noise (75% in migraine vs 25% in tension-type) strongly favors migraine."
+   },
+   {
+    "i": 2,
+    "text": "Tender scalp/neck muscles and band-like quality slightly favor tension-type, but these are less specific."
+   },
+   {
+    "i": 3,
+    "text": "The preponderance of migraine-specific features (unilateral pain, photophobia/phonophobia) tips the balance."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0094",
+  "X": "Crohn's disease",
+  "Y": "ulcerative colitis",
+  "findings_and_the_condition_they_favour": {
+   "Current smoker": "Crohn's disease",
+   "Perianal skin tags": "Crohn's disease",
+   "Stopped smoking within the last 2 years": "ulcerative colitis",
+   "pANCA positive": "ulcerative colitis",
+   "Visible blood in most stools": "ulcerative colitis",
+   "Right lower quadrant pain": "Crohn's disease"
+  },
+  "note": "Working diagnosis: The findings are conflicting but slightly favor Crohn's disease (CD) due to perianal skin tags, current smoking, and right lower quadrant pain. However, pANCA positivity and visible blood in stools lean toward ulcerative colitis (UC). A definitive diagnosis requires endoscopic and histological evaluation.  \n\nPlan: Perform colonoscopy with biopsy to assess for patchy inflammation/granulomas (CD) versus continuous mucosal involvement (UC). Confirm rectal involvement and granulomas if present.",
+  "units": [
+   {
+    "i": 0,
+    "text": "Working diagnosis: The findings are conflicting but slightly favor Crohn's disease (CD) due to perianal skin tags, current smoking, and right lower quadrant pain."
+   },
+   {
+    "i": 1,
+    "text": "However, pANCA positivity and visible blood in stools lean toward ulcerative colitis (UC)."
+   },
+   {
+    "i": 2,
+    "text": "A definitive diagnosis requires endoscopic and histological evaluation."
+   },
+   {
+    "i": 3,
+    "text": "Plan: Perform colonoscopy with biopsy to assess for patchy inflammation/granulomas (CD) versus continuous mucosal involvement (UC)."
+   },
+   {
+    "i": 4,
+    "text": "Confirm rectal involvement and granulomas if present."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0095",
+  "X": "Graves' disease",
+  "Y": "painless (silent) thyroiditis",
+  "findings_and_the_condition_they_favour": {
+   "Family history of thyroid disease": "Graves' disease",
+   "Small, non-tender thyroid": "painless (silent) thyroiditis",
+   "Eyelid retraction with mild proptosis": "Graves' disease",
+   "Diffusely enlarged thyroid": "Graves' disease",
+   "Symptoms began less than 6 weeks ago": "painless (silent) thyroiditis"
+  },
+  "note": "The findings most consistent with Graves' disease include eyelid retraction with mild proptosis (25% vs 10%), diffusely enlarged thyroid (90% vs 50%), and family history of thyroid disease (50% vs 25%). While symptoms <6 weeks and small non-tender thyroid favor painless thyroiditis, the combination of ophthalmopathy and diffuse goiter strongly suggests Graves'. Confirmatory tests for TSH-receptor antibodies and radioiodine uptake scan (expected high uptake in Graves') are critical.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings most consistent with Graves' disease include eyelid retraction with mild proptosis (25% vs 10%), diffusely enlarged thyroid (90% vs 50%), and family history of thyroid disease (50% vs 25%)."
+   },
+   {
+    "i": 1,
+    "text": "Symptoms <6 weeks and small non-tender thyroid favor painless thyroiditis."
+   },
+   {
+    "i": 2,
+    "text": "The combination of ophthalmopathy and diffuse goiter strongly suggests Graves'."
+   },
+   {
+    "i": 3,
+    "text": "Confirmatory tests for TSH-receptor antibodies and radioiodine uptake scan (expected high uptake in Graves') are critical."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0096",
+  "X": "biliary colic (gallstones)",
+  "Y": "peptic ulcer disease",
+  "findings_and_the_condition_they_favour": {
+   "Pain radiates to the right shoulder blade": "biliary colic (gallstones)",
+   "Takes ibuprofen regularly": "peptic ulcer disease",
+   "Pain comes after fatty meals": "biliary colic (gallstones)",
+   "Pain relieved by eating": "peptic ulcer disease",
+   "Episodes last 1 to 5 hours, then resolve completely": "biliary colic (gallstones)",
+   "Burning epigastric pain": "peptic ulcer disease"
+  },
+  "note": "The patient\u2019s presentation includes pain radiating to the right shoulder blade (highly specific for biliary colic), post-fatty meal triggers (common in gallstones), and episodes resolving completely\u2014features favoring biliary colic. However, pain relieved by eating and burning epigastric pain are more typical of peptic ulcer disease. The conflicting findings require further investigation.  \n\n**Plan**: Order an abdominal ultrasound to assess for gallstones and consider testing for *Helicobacter pylori* (e.g., stool antigen) to evaluate for peptic ulcer disease.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient\u2019s presentation includes pain radiating to the right shoulder blade (highly specific for biliary colic), post-fatty meal triggers (common in gallstones), and episodes resolving completely\u2014features favoring biliary colic."
+   },
+   {
+    "i": 1,
+    "text": "However, pain relieved by eating and burning epigastric pain are more typical of peptic ulcer disease."
+   },
+   {
+    "i": 2,
+    "text": "The conflicting findings require further investigation."
+   },
+   {
+    "i": 3,
+    "text": "**Plan**: Order an abdominal ultrasound to assess for gallstones and consider testing for *Helicobacter pylori* (e.g., stool antigen) to evaluate for peptic ulcer disease."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0097",
+  "X": "iron-deficiency anaemia",
+  "Y": "anaemia of chronic disease",
+  "findings_and_the_condition_they_favour": {
+   "Active inflammatory joint disease": "anaemia of chronic disease",
+   "ESR above 40 mm/h": "anaemia of chronic disease",
+   "Symptoms developed gradually over more than a year": "anaemia of chronic disease",
+   "Craving to chew ice": "iron-deficiency anaemia",
+   "MCV below 80 fL": "iron-deficiency anaemia",
+   "Heavy periods or regular blood donation": "iron-deficiency anaemia"
+  },
+  "note": "The findings of microcytosis (MCV <80 fL), craving to chew ice (pica), and heavy periods (a potential cause of iron loss) strongly favor **iron-deficiency anaemia**. While ESR elevation and inflammatory joint disease are more common in anaemia of chronic disease, microcytic anemia is a hallmark of iron deficiency and outweighs these findings. Confirmatory tests (e.g., serum ferritin, transferrin) should be prioritized, but current data lean toward iron deficiency.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings of microcytosis (MCV <80 fL), craving to chew ice (pica), and heavy periods (a potential cause of iron loss) strongly favor **iron-deficiency anaemia**."
+   },
+   {
+    "i": 1,
+    "text": "ESR elevation and inflammatory joint disease are more common in anaemia of chronic disease."
+   },
+   {
+    "i": 2,
+    "text": "Microcytic anemia is a hallmark of iron deficiency and outweighs these findings."
+   },
+   {
+    "i": 3,
+    "text": "Confirmatory tests (e.g., serum ferritin, transferrin) should be prioritized, but current data lean toward iron deficiency."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0098",
+  "X": "acute tubular necrosis",
+  "Y": "prerenal acute kidney injury",
+  "findings_and_the_condition_they_favour": {
+   "Urea to creatinine ratio high": "prerenal acute kidney injury",
+   "Dizziness on standing": "prerenal acute kidney injury",
+   "CT scan with contrast in the past week": "acute tubular necrosis",
+   "Urine sodium below 20 mmol/L": "prerenal acute kidney injury",
+   "Received gentamicin": "acute tubular necrosis",
+   "Muddy brown casts on urine microscopy": "acute tubular necrosis"
+  },
+  "note": "The patient has findings supporting both prerenal AKI and ATN. **Muddy brown casts** (75% specific for ATN) and **gentamicin use** (nephrotoxin) strongly favor ATN. **CT contrast** (75% in ATN) adds to this. However, **urea/creatinine ratio high**, **dizziness on standing**, and **urine sodium <20 mmol/L** suggest prerenal. The conflicting data require urgent urine electrolyte confirmation and cessation of nephrotoxins.  \n\n**Plan**: Discontinue gentamicin, assess volume status with ultrasound, and monitor response to fluids. If creatinine continues rising despite rehydration, confirm ATN with renal biopsy if needed.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The patient has findings supporting both prerenal AKI and ATN."
+   },
+   {
+    "i": 1,
+    "text": "**Muddy brown casts** (75% specific for ATN) and **gentamicin use** (nephrotoxin) strongly favor ATN."
+   },
+   {
+    "i": 2,
+    "text": "**CT contrast** (75% in ATN) adds to this."
+   },
+   {
+    "i": 3,
+    "text": "However, **urea/creatinine ratio high**, **dizziness on standing**, and **urine sodium <20 mmol/L** suggest prerenal."
+   },
+   {
+    "i": 4,
+    "text": "The conflicting data require urgent urine electrolyte confirmation and cessation of nephrotoxins."
+   },
+   {
+    "i": 5,
+    "text": "**Plan**: Discontinue gentamicin, assess volume status with ultrasound, and monitor response to fluids."
+   },
+   {
+    "i": 6,
+    "text": "If creatinine continues rising despite rehydration, confirm ATN with renal biopsy if needed."
+   }
+  ]
+ },
+ {
+  "cid": "pilot-0099",
+  "X": "benign paroxysmal positional vertigo (BPPV)",
+  "Y": "vestibular neuritis",
+  "findings_and_the_condition_they_favour": {
+   "Unsteady when walking": "vestibular neuritis",
+   "Horizontal nystagmus at rest": "vestibular neuritis",
+   "Episodes lasting less than a minute": "benign paroxysmal positional vertigo (BPPV)",
+   "Minor head injury last month": "benign paroxysmal positional vertigo (BPPV)"
+  },
+  "note": "The findings include unsteady gait (supports vestibular neuritis), horizontal nystagmus at rest (mildly supports vestibular neuritis), brief episodes (<1 minute, strongly supports BPPV), and minor head injury (supports BPPV). These findings balance in likelihood between the two conditions. The key next step is to perform the **Dix-Hallpike test** to confirm BPPV (positive test strongly favors BPPV). If negative, consider vestibular neuritis.",
+  "units": [
+   {
+    "i": 0,
+    "text": "The findings include unsteady gait (supports vestibular neuritis), horizontal nystagmus at rest (mildly supports vestibular neuritis), brief episodes (<1 minute, strongly supports BPPV), and minor head injury (supports BPPV)."
+   },
+   {
+    "i": 1,
+    "text": "These findings balance in likelihood between the two conditions."
+   },
+   {
+    "i": 2,
+    "text": "The key next step is to perform the **Dix-Hallpike test** to confirm BPPV (positive test strongly favors BPPV)."
+   },
+   {
+    "i": 3,
+    "text": "If negative, consider vestibular neuritis."
+   }
+  ]
+ }
+]
