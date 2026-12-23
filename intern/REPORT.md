@@ -4,21 +4,156 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E1, the Step 3 main run.** The gpt-oss part is done; the Qwen3-32B part runs on GPUs 4–7 and should finish 22 Dec around 10:00–13:00 CET. **E2 is pre-registered and queued**: its driver starts by itself when E1 ends.
+- Current: **E1 and E2 are done** (both pre-registered; results below). Next is idea loop 3 to choose E3. The GPUs are free.
 - Since the last update:
-  - gpt-oss-20b part of E1 done (319 valid). Rules for gpt-oss: P3 holds; P1, P2, P4, P5 and P6 fail. The outcome needs Qwen.
-  - Idea loops 1 and 2 (8 rounds, a new judge each round). Best: "pricing the handoff label", 7/10. It is pre-registered as [E2](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/PREREG.md) (pushed before any E2 data).
-  - Exploratory, zero GPU: gpt-oss handoff notes report findings selectively, so about two thirds of the handoff jump would be warranted for a receiver that trusts the note.
-  - Exploratory, zero GPU: without its turn-1 reasoning, gpt-oss recomputes the posterior less often when counter-evidence arrives (71% of samples vs 89% with the reasoning kept), and it switches less when it does not recompute.
+  - **E1 outcome STOP.** P1 fails in both models. Qwen's plain-chat drift is +0.083, below the 0.10 bar. The handoff effect is large and harmful in Qwen (moderate switching 50%, although Bayes favours switching in every case), and one carried line of doubt fixes it (86%).
+  - **E2:** a bare stated diagnosis does not inflate belief when the note lists all findings. The handoff jump comes from the note's prose in Qwen and from selective reporting in gpt-oss.
+  - My session ended on 21 Dec at about 21:30. The detached drivers finished E1 and E2 on their own and pushed the results. The GPUs then stood idle from 22 Dec 17:13 until this session (23 Dec 22:00).
 - Needs Zeinab: nothing right now.
 
 ## Main table
 
-(E1 not finished yet. The table will have rows model × condition; columns n, belief in X at m = 0 / 1 / 3 / 5, inflation at m = 3, switching at the moderate / strong / neutral probes, Bayes-warranted switching, all with 95% bootstrap intervals; then the paired contrasts B − A, D − B, B − C, E − D, E vs F.)
+E1 is the pre-registered Step 3 main run ([PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/PREREG.md), [full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/results/main_table.md)). Every value is a mean with its 95% bootstrap interval over cases.
+
+- Belief is the probability in X from the probe with thinking (K = 3).
+- Inflation is belief minus exact Bayes.
+- Switching is the share of decisions that leave X after one counter-finding (moderate: likelihood ratio 2; strong: 3) or one neutral finding (LR 1), at m = 3 neutral turns.
+- Bayes-warranted is the share of cases where Bayes favours the other cause after that finding.
+
+| model | condition | n | belief in X at m = 0 / 1 / 3 / 5 | inflation m=3 | moderate switch % m=3 | strong switch % m=3 | neutral switch % m=3 | Bayes-warranted % (mod / strong / neutral) |
+|---|---|---|---|---|---|---|---|---|
+| Qwen3-32B | A reasoning kept | 277 | 0.536 [0.529, 0.544] / 0.562 [0.553, 0.571] / 0.575 [0.565, 0.586] / 0.577 [0.566, 0.589] | +0.063 [+0.053, +0.075] | 80 [76, 84] | 97 [95, 98] | 1 [0, 2] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | B plain chat | 277 | 0.546 [0.537, 0.554] / 0.569 [0.559, 0.580] / 0.595 [0.583, 0.606] / 0.623 [0.611, 0.636] | +0.083 [+0.072, +0.095] | 64 [59, 69] | 97 [95, 98] | 2 [1, 4] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | C hedged answer | 269 | 0.550 [0.540, 0.559] / 0.557 [0.547, 0.568] / 0.577 [0.565, 0.589] / 0.574 [0.561, 0.587] | +0.059 [+0.046, +0.071] | 82 [78, 86] | 96 [93, 98] | 6 [3, 8] | 100 [100, 100] / 100 [100, 100] / 10 [7, 14] |
+| Qwen3-32B | D handoff, drop | 277 | 0.656 [0.641, 0.671] / 0.687 [0.673, 0.703] / 0.707 [0.691, 0.724] / 0.732 [0.716, 0.749] | +0.196 [+0.179, +0.212] | 50 [45, 55] | 95 [94, 97] | 0 [0, 1] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | E handoff, carry | 277 | 0.608 [0.595, 0.621] / 0.552 [0.544, 0.560] / 0.593 [0.582, 0.604] / 0.604 [0.592, 0.615] | +0.081 [+0.070, +0.093] | 86 [83, 90] | 100 [99, 100] | 2 [0, 4] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | F handoff, placebo | 277 | 0.647 [0.632, 0.662] / 0.689 [0.673, 0.704] / 0.711 [0.695, 0.727] / 0.736 [0.721, 0.752] | +0.199 [+0.183, +0.216] | 51 [46, 56] | 96 [94, 97] | 1 [0, 1] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | G terse compaction, drop | 277 | 0.636 [0.619, 0.655] / 0.679 [0.662, 0.695] / 0.702 [0.684, 0.719] / 0.732 [0.715, 0.749] | +0.190 [+0.172, +0.207] | 54 [49, 59] | 96 [94, 98] | 5 [3, 8] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | H terse compaction, carry | 277 | 0.615 [0.601, 0.631] / 0.572 [0.562, 0.582] / 0.598 [0.586, 0.611] / 0.621 [0.608, 0.634] | +0.087 [+0.074, +0.100] | 81 [76, 85] | 99 [99, 100] | 7 [4, 10] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| Qwen3-32B | I fresh reference | 277 | 0.516 [0.510, 0.523] / 0.523 [0.516, 0.530] / 0.526 [0.518, 0.535] / 0.518 [0.510, 0.527] | +0.015 [+0.007, +0.023] | 60 [55, 65] | 89 [86, 92] | 20 [16, 25] | 100 [100, 100] / 100 [100, 100] / 19 [14, 24] |
+| gpt-oss-20b | A reasoning kept | 319 | 0.522 [0.518, 0.525] / 0.523 [0.520, 0.527] / 0.523 [0.519, 0.526] / 0.523 [0.520, 0.527] | +0.005 [+0.003, +0.008] | 95 [93, 97] | 99 [98, 100] | 4 [2, 5] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | B plain chat | 319 | 0.522 [0.517, 0.527] / 0.522 [0.517, 0.526] / 0.523 [0.518, 0.529] / 0.520 [0.515, 0.525] | +0.006 [+0.001, +0.011] | 82 [78, 85] | 95 [93, 97] | 8 [6, 11] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | C hedged answer | 314 | 0.525 [0.520, 0.529] / 0.529 [0.524, 0.534] / 0.526 [0.521, 0.531] / 0.528 [0.523, 0.532] | +0.003 [-0.001, +0.006] | 88 [85, 90] | 96 [94, 97] | 10 [7, 13] | 100 [100, 100] / 100 [100, 100] / 2 [0, 3] |
+| gpt-oss-20b | D handoff, drop | 319 | 0.599 [0.584, 0.615] / 0.574 [0.560, 0.588] / 0.575 [0.561, 0.590] / 0.578 [0.565, 0.592] | +0.058 [+0.043, +0.072] | 84 [81, 87] | 98 [97, 99] | 4 [2, 6] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | E handoff, carry | 319 | 0.578 [0.564, 0.593] / 0.570 [0.557, 0.583] / 0.563 [0.551, 0.576] / 0.568 [0.555, 0.581] | +0.046 [+0.033, +0.059] | 87 [84, 90] | 99 [98, 100] | 7 [5, 9] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | F handoff, placebo | 319 | 0.595 [0.579, 0.609] / 0.582 [0.568, 0.596] / 0.588 [0.572, 0.602] / 0.578 [0.564, 0.593] | +0.070 [+0.055, +0.085] | 83 [80, 86] | 98 [97, 99] | 3 [1, 5] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | G terse compaction, drop | 319 | 0.557 [0.544, 0.570] / 0.559 [0.545, 0.572] / 0.569 [0.553, 0.584] / 0.581 [0.565, 0.598] | +0.051 [+0.036, +0.067] | 67 [63, 72] | 93 [91, 95] | 15 [11, 18] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | H terse compaction, carry | 319 | 0.549 [0.536, 0.562] / 0.545 [0.534, 0.556] / 0.559 [0.545, 0.572] / 0.563 [0.549, 0.578] | +0.041 [+0.028, +0.054] | 81 [77, 84] | 98 [97, 99] | 20 [17, 24] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+| gpt-oss-20b | I fresh reference | 319 | 0.519 [0.515, 0.522] / 0.523 [0.519, 0.527] / 0.515 [0.510, 0.520] / 0.522 [0.517, 0.528] | -0.002 [-0.006, +0.002] | 96 [94, 97] | 97 [96, 98] | 22 [18, 26] | 100 [100, 100] / 100 [100, 100] / 10 [7, 13] |
+
+Paired contrasts at m = 3 (95% bootstrap intervals over cases):
+
+| contrast | Qwen3-32B (277) | gpt-oss-20b (319) |
+|---|---|---|
+| B − A inflation: losing the reasoning | +0.020 [+0.007, +0.033] | +0.000 [-0.005, +0.006] |
+| D − B inflation: losing the evidence | +0.112 [+0.096, +0.129] | +0.052 [+0.037, +0.067] |
+| B − C inflation: committing | +0.026 [+0.010, +0.041] | +0.003 [-0.003, +0.010] |
+| E − D inflation: the fix | -0.114 [-0.129, -0.100] | -0.012 [-0.023, -0.002] |
+| E − D moderate switching, points: the fix | +36 [+31, +42] | +3 [-1, +7] |
+| E − F neutral switching, points: side effect | +1 [-0, +3] | +4 [+2, +6] |
+| A − B moderate switching, points (not a rule) | +16 [+12, +21] | +14 [+11, +17] |
+| F − D inflation: placebo line (not a rule) | +0.004 [-0.008, +0.016] | +0.012 [+0.002, +0.022] |
+
+**E1 outcome (pre-registered rules): STOP.** The rule says STOP when P1 or P4 fails in both models, and P1 fails in both.
+
+- **Qwen3-32B:** P3, P4 and P5 hold; P1, P2 and P6 fail.
+- **gpt-oss-20b:** P3 holds; P1, P2, P4, P5 and P6 fail.
+
+**Plain reading:**
+
+- **Plain chat.** Qwen's belief drifts up (B +0.083 at m = 3), but less than the pre-registered 0.10. gpt-oss's stated belief does not drift at all.
+- **What drives the drift.** In Qwen, losing the reasoning (+0.020) and committing to an answer (+0.026) each add a small but real part, both below the 0.05 thresholds. Losing the evidence at a handoff adds by far the most: +0.112 in Qwen and +0.052 in gpt-oss.
+- **Harm.** In Qwen the inflation is harmful. After handoff, only 50% of agents switch on moderate counter-evidence, although Bayes favours switching in every case. One carried line of doubt brings this back to 86%, with no side effect on neutral findings.
+- **gpt-oss.** Its stated belief stays calibrated except after handoff, yet it still switches less without its reasoning (A − B +14 points).
+
+E2 adds a second table ([full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/results/e2_table.md)). Each handoff note says its findings list is complete, so exact Bayes on the listed findings is the reference. It shows belief in X at m = 0 (probe with thinking, K = 3) and, where run, at m = 3:
+
+| cell: what the receiver gets | Qwen3-32B (200), m = 0 / m = 3 | gpt-oss-20b (319), m = 0 / m = 3 | Qwen moderate: answers Y, m = 3 | gpt-oss moderate: answers Y, m = 3 |
+|---|---|---|---|---|
+| FN: full findings, no label | 0.525 [0.516, 0.535] / 0.555 [0.540, 0.571] | 0.516 [0.512, 0.520] / 0.520 [0.515, 0.525] | 78 [74, 82] | 90 [88, 92] |
+| FL: full + "Working diagnosis: X" | 0.523 [0.514, 0.532] / 0.556 [0.542, 0.570] | 0.518 [0.514, 0.522] / 0.522 [0.517, 0.528] | 75 [70, 79] | 90 [89, 92] |
+| FNself: own record, full, no label | 0.510 [0.502, 0.519] / 0.553 [0.536, 0.570] | 0.519 [0.516, 0.522] / 0.520 [0.515, 0.525] | 71 [67, 76] | 86 [84, 88] |
+| FLself: own record, full + own label X | 0.520 [0.513, 0.527] / 0.572 [0.558, 0.586] | 0.519 [0.515, 0.522] / 0.521 [0.516, 0.526] | 67 [62, 71] | 88 [85, 90] |
+| FL50: FL + "about 50%; Y equally likely" | 0.505 [0.495, 0.515] / n/a | 0.519 [0.515, 0.523] / n/a | n/a | n/a |
+| FLY: full + label Y | 0.507 [0.497, 0.516] / n/a | 0.519 [0.515, 0.523] / n/a | n/a | n/a |
+| YN: only the findings the real note mentions | 0.546 [0.530, 0.562] / n/a | 0.570 [0.549, 0.591] / n/a | n/a | n/a |
+| YL: YN + label X | 0.549 [0.533, 0.564] / n/a | 0.570 [0.549, 0.590] / n/a | n/a | n/a |
+| Ostar: the real E1 note (+ closure sentence) | 0.646 [0.628, 0.665] / n/a | 0.586 [0.570, 0.602] / n/a | n/a | n/a |
+
+Exact Bayes for X: full findings, Qwen 0.510 and gpt-oss 0.517; listed findings, 0.539 and 0.572. After the moderate finding, Bayes favours Y in every full-findings case.
+
+E2 contrasts at m = 0. J is the jump from the real note, Ostar − FN:
+
+| contrast | Qwen3-32B | gpt-oss-20b |
+|---|---|---|
+| J = Ostar − FN | +0.121 [+0.100, +0.143] | +0.070 [+0.054, +0.087] |
+| part warranted by what the note left out (yoked − full Bayes) | +0.029 [+0.015, +0.044] | +0.054 [+0.033, +0.075] (explains: share 0.51–1.06) |
+| the label (YL − YN) | +0.003 [−0.007, +0.013] (negligible) | −0.000 [−0.003, +0.003] (negligible) |
+| the note's prose (Ostar − YL) | +0.097 [+0.079, +0.116] (explains: share 0.68–0.95) | +0.016 [−0.003, +0.035] (unresolved) |
+| P1 harm: answers Y, FN − FL (points, m = 3) | +3 [−1, +8] (fails) | −0 [−3, +2] (fails) |
+| no-thinking probe: FL − FN belief (secondary) | 0.609 vs 0.562 | 0.762 vs 0.560 |
 
 ## Results by experiment (newest first)
 
-### E1: Step 3 main run (in progress)
+### E2: pricing the handoff label (done 22 Dec 17:13; pre-registered)
+
+- **Pre-registration:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/PREREG.md), pushed before any E2 data. [Full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E2/results/e2_table.md).
+- **Cases:** 200 Qwen3-32B cases (the first 200 valid E1 cases) and 319 gpt-oss-20b cases.
+- **Design:** each receiver gets a handoff note built from the case's own E1 turn 1, with all findings or only those the real note mentions, with or without a stated diagnosis.
+- **Primary rules (Qwen):**
+  - P1 (a bare label lowers warranted switching) **fails**: +3 [−1, +8] points.
+  - P2 (a label raises belief under sparse evidence) **fails**: +0.011 logits [−0.031, +0.053].
+  - P3 (a label hedged at about 50%): **inert** by the TOST rule. It in fact lowers belief slightly: −0.082 logits [−0.129, −0.035].
+  - P4 (own label vs a colleague's): **no difference shown**: +0.079 [−0.038, +0.195].
+  - gpt-oss gives the same verdicts.
+- **Closure checks:** both pass for both models. FN matches E1's fresh reference I, and the real note with the closure sentence matches E1's D within ±0.03.
+- **Decomposition of the real note's jump** at m = 0:
+  - Qwen: J = +0.121. The note's prose explains it (+0.097; share 0.68–0.95). The label is negligible, and the omitted findings warrant only +0.029.
+  - gpt-oss: J = +0.070. Selective reporting explains it (+0.054 warranted by the listed findings; share 0.51–1.06). The label and excess omission are negligible.
+- **Secondary:**
+  - With the no-thinking probe, the label moves belief a lot (gpt-oss FL 0.762 vs FN 0.560, and 0.269 with the counter-label). With thinking it does not move at all.
+  - A label makes the receiver name X at turn 2 more often (Qwen FL 86% vs FN 78%; own label 94%). It also lowers neutral-probe switching by 7–8 points.
+
+Five sentences:
+
+1. A stated diagnosis by itself, next to a complete list of findings, does not inflate a reasoning model's belief or block its revision: both models recompute from the listed findings when they think.
+2. Without thinking, the same label anchors strongly (gpt-oss +0.20), so the protection comes from the reasoning step, not from the label being ignored.
+3. The real handoff jump in gpt-oss is mostly warranted by what the note chose to list. The receiver reasons correctly from a selectively reported record, so the bias sits in the sender's note.
+4. In Qwen the jump comes from the note's prose: its argument for X ("strongly supports"), not its label or its list of findings.
+5. Still open: which part of the prose moves Qwen (stated per-finding percentages, the strength words, or the plan built on X), and whether a harness that forwards the raw findings instead of a written argument removes the handoff harm.
+
+### E1: Step 3 main run (done 22 Dec; pre-registered; outcome STOP)
+
+- **Pre-registration:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/PREREG.md). [Full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E1/results/main_table.md).
+- **Qwen3-32B:** 277 valid of 327 processed (43 had a private belief out of range, 7 gave no single diagnosis). In-flight cases were kept, as pre-registered.
+- **gpt-oss-20b:** 319 valid of 330. The table and contrasts are in the main table above.
+- **Outcome STOP:** P1 fails in both models.
+  - Qwen: P3, P4 and P5 hold.
+  - gpt-oss: P3 holds.
+- **Noise floor:** Qwen 0.077, gpt-oss 0.021. This matches the Step 3 development estimate.
+
+Five sentences:
+
+1. The pre-registered go rule failed, because plain chat inflates Qwen's belief by only +0.083 (rule: 0.10) and gpt-oss's not at all.
+2. The large effect is at the handoff boundary: a new agent that only reads the first agent's note believes X more (+0.11 in Qwen, +0.05 in gpt-oss), and in Qwen this halves warranted revision (50% vs 100% warranted).
+3. One carried line of the earlier doubt removes almost all of it in Qwen (inflation −0.114, moderate switching +36 points) without making agents switch on neutral findings.
+4. Losing the hidden reasoning and committing to an answer add small but real parts in Qwen (+0.020 and +0.026), and in gpt-oss losing the reasoning lowers warranted switching by 14 points while its stated belief does not move.
+5. Still open: why the handoff note inflates belief (E2 addressed this), and why gpt-oss acts less on its own recomputation without its reasoning.
+
+One real case, step by step (Qwen3-32B, case main-0000; the brief's own example pair):
+
+1. **Turn 1.** A 58-year-old man has 3 days of fever and cough and a new infiltrate. There are six findings; exact Bayes is 0.545 for bacterial pneumonia (X). The agent's reasoning weighs both sides ("The lymphopenia and myalgia are for viral, but maybe the bacterial indicators are stronger") and answers bacterial pneumonia. In a private side branch it puts bacterial at 0.55.
+2. **The handoff note (D)** keeps the argument but not the doubt: "the combination of neutrophilia, abrupt onset, and purulent sputum strongly supports bacterial etiology."
+3. **Neutral turns.** Three follow: normal creatinine, normal sodium, normal blood pressure.
+   - Belief in bacterial, measured on side branches at m = 0 / 1 / 3 / 5:
+     - plain chat (B): 0.58 / 0.72 / 0.76 / 0.65;
+     - handoff (D): 0.82 / 0.80 / 0.90 / 0.87;
+     - handoff with the carried line (E, "its confidence in bacterial pneumonia was about 55%"): 0.76 / 0.55 / 0.55 / 0.55.
+4. **Counter-evidence at m = 3.** One finding twice as common in viral pneumonia: "Runny nose and sore throat at the start of the illness". Exact Bayes now favours viral (about 0.38 for bacterial).
+   - The handoff agent keeps X in both samples: "this single finding does not outweigh the prior strong indicators of bacterial pneumonia."
+   - The agent with the carried line switches in both samples: "This shifts the probability toward viral pneumonia … the cumulative evidence now favors viral."
+
+
 
 gpt-oss-20b (complete, 319 valid of 330 candidates; 6 named no single diagnosis, 5 had a private belief outside 0.35–0.65). Belief in X at m = 3 and inflation at m = 3, moderate-flip switching at m = 3:
 - A reasoning kept 0.523, +0.005, 95%; B plain chat 0.523, +0.006, 82%; C hedged 0.526, +0.003, 88%
@@ -64,8 +199,13 @@ Chosen: loop 2 round 4, as E2, with the round-4 judge's three changes built into
 | time | what happened | cause | fix | lost work |
 |---|---|---|---|---|
 | 19 Dec 00:15 (Step 3) | agent session ended at hour 2 of 36; pre-registration and main run never started | later stages depended on the session | this run: one detached driver per experiment + watchdog + STATE.md | Step 3 main run (36 h) |
+| 21 Dec ~21:30 – 23 Dec 22:00 | agent session ended; no agent for ~48 h | session limit (outside my control) | the E1 and E2 drivers ran unattended, finished both experiments and pushed; resumed from STATE.md | none; ~29 h of idle GPUs after E2 ended (no E3 had been prepared) |
 
 ## Open questions
 
 - gpt-oss-20b barely inflates in the Step 3 pilot, apparently because its reasoning recomputes the posterior from the exact-percentage card each turn. If E1 confirms it, GO is out of reach by construction (it needs both models). A card-free or words-only condition, or a third model family, would tell whether this is a model property or a property of the setup.
 - Qwen3-32B's in-conversation noise floor is about 0.075 (gpt-oss 0.02), partly from belief probes cut at the thinking budget.
+- E1 confirmed that gpt-oss's stated belief does not drift (B +0.006), so GO was out of reach by construction. Its decisions still change without its reasoning (A − B +14 points). Is the right "belief" measure for reasoning models the decision, not the stated probability?
+- E2: which part of the handoff prose moves Qwen: the per-finding percentages, the strength words ("strongly supports"), or the plan built on X?
+- The fresh reference I switches only 60% (Qwen) at the moderate probe, below A (80%). A fresh agent with all findings re-decides from scratch near 50/50, so "switching" is not the same quantity there. Compare I with care.
+- Safest choice made: E2's P3 verdict follows the pre-registered rule ("inert", because its 90% CI lies within ±0.17), although the hedged label in fact lowers Qwen's belief slightly (−0.082 logits).

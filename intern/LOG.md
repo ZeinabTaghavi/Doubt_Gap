@@ -38,3 +38,10 @@
 2026-12-22 12:35 [E2 driver] e2_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
 2026-12-22 17:11 [E2 driver] Qwen E2 run finished: FINISHED {'done': 200}
 2026-12-22 17:13 [E2 driver] E2 analysis written: intern/E2/results/e2_table.md
+2026-12-22 17:13 [E2 driver] pushed E2 results
+2026-12-22 17:13 [E2 driver] stopped server qwen (port 8100)
+2026-12-22 17:13 [E2 driver] stopped server qwen2 (port 8101)
+2026-12-22 17:13 [E2 driver] stopped server gpt6 (port 8200)
+2026-12-22 17:13 [E2 driver] stopped server gpt7 (port 8201)
+2026-12-22 17:13 [E2 driver] E2 driver done; GPUs 4-7 free
+2026-12-23 22:03 new session (previous one ended 21 Dec ~21:30). E1 and E2 finished unattended via their drivers (E1 STOP; E2 P1, P2 fail, P3 inert, P4 no difference). GPUs 4-7 free since 22 Dec 17:13. Writing up E1 and E2.
