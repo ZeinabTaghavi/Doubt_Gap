@@ -1,6 +1,6 @@
 # STATE (always current; read this first)
 
-Updated: 2026-12-24 00:30 CET
+Updated: 2026-12-24 03:15 CET
 
 ## Current experiment
 E3 running (pre-registered, commit 6fe6ca0): driver intern/E3/run_e3.sh started 22:53 as job driver_e3.
@@ -16,7 +16,8 @@ E3 running (pre-registered, commit 6fe6ca0): driver intern/E3/run_e3.sh started 
 
 ## Next action
 1. Every ~20 min: check intern/STOP; E3 progress (`wc -l intern/E3/runs/e3_qwen/cases.jsonl`, driver_e3.log); errors; driver_e4 alive.
-2. E4 smoke (pre-data, shared E3 servers): intern/E4/runs/smoke_qwen (2 pilot cases) and smoke_qwen_new (2 dev cases, fresh turn 1).
+2. (done 01:50) E4 smoke passed on both paths; result appended to intern/E4/PREREG.md (commit 0dcb501).
+   Old note: intern/E4/runs/smoke_qwen (2 pilot cases) and smoke_qwen_new (2 dev cases, fresh turn 1).
    When both log FINISHED: `python intern/E4/analyze_e4.py --run qwen3-32b=intern/E4/runs/smoke_qwen --out /tmp/claude-1004/s/161069354634/scratchpad/smoke_e4.md`
    (and smoke_qwen_new); check records (notes, cells, belief_mod, decisions S=8/4); append a dated "Smoke result" line to
    intern/E4/PREREG.md; fix code if needed (never rules); push. Must happen before E3 ends (~08:00).
