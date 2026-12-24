@@ -1,0 +1,960 @@
+[
+ {
+  "id": "g000",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. Enlarged cervical lymph nodes",
+   "3. Loss of appetite",
+   "4. Temperature above 38.5 C at presentation"
+  ],
+  "note": "**Handoff Note – Emergency Surgery Assessment Pathway**\n\n**Patient:** 21‑y‑o male, 24 h right lower quadrant pain  \n**Current findings (presenting data):**  \n- Small free pelvic fluid on US (25% AA, 10% MA)  \n- Enlarged cervical lymph nodes (10% AA, 25% MA)  \n- Loss of appetite (90% AA, 50% MA)  \n- Temperature >38.5 °C at presentation (25% AA, 50% MA)\n\n**Working diagnosis:** **Mesenteric adenitis** (iconic features: cervical nodes, appetite loss, fever ≥38.5 °C).  \n\n**Confidence:** **70 % mesenteric adenitis, 30 % acute appendicitis** – based on weighted evidence from clinic reference card.\n\n**Current plan:**  \n1. Admit for 12–24 h observation with serial abdominal examinations (2–4 h).  \n2. Monitor vitals, pain, and any evolving rebound tenderness or shift in tenderness.  \n3. Baseline labs: CBC + diff, CRP, serum electrolytes, creatinine. Repeat CRP at 24 h.  \n4. If pain worsens, fever spikes (>38.5 °C), WBC >15 × 10⁹/L, or CRP rises above 50 mg/L → proceed to contrast CT abdomen/pelvis and consider surgical consult.  \n5. If clinical picture improves, continue observation, provide analgesia/IV fluids, discuss discharge after full recovery.  \n6. Educate patient on warning signs (increasing pain, vomiting, fever).\n\n**Notes for colleague:**  \n- Keep a low threshold for imaging if the clinical picture changes.  \n- If the patient develops localized rebound tenderness or an increase in WBC/CRP, treat as possible appendicitis.  \n- Ensure all observations are documented in the ED chart.  \n\n**FINAL:** {\"diagnosis\":\"mesenteric adenitis\"}"
+ },
+ {
+  "id": "g052",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Conjunctivitis",
+   "2. Myalgia and headache before the cough started",
+   "3. Neutrophil count above 12 x10^9/L",
+   "4. Lymphocyte count below 1.0 x10^9/L",
+   "5. Abrupt onset with shaking chills",
+   "6. Productive cough with purulent sputum"
+  ],
+  "note": "**Patient:** 58‑yr‑old male, 3‑day fever, productive cough, new infiltrate on CXR.  \n\n**Working diagnosis:** Bacterial pneumonia (confidence ≈ 80 %).  \n**Alternative:** Viral pneumonia (≈ 20 %).\n\n---\n\n**Key findings:**\n\n- Conjunctivitis  \n- Myalgia/headache before cough  \n- Neutrophilia (>12 × 10⁹ /L)  \n- Lymphopenia (<1 × 10⁹ /L)  \n- Abrupt onset with shaking chills  \n- Productive cough with purulent sputum  \n- CXR: focal infiltrate (no effusion noted)\n\n> Probabilities from clinic data favour bacterial etiology: 75 % for abrupt chills, purulent sputum, neutrophilia, procalcitonin > 0.5 ng/mL, CRP > 100 mg/L, etc.\n\n---\n\n**Plan:**\n\n1. **Antibiotics:**  \n   * Start amoxicillin‑clavulanate 875 mg/125 mg PO q12 h (7–10 days).  \n   * If penicillin‑allergic or atypical coverage needed, use cefuroxime 500 mg PO q12 h ± azithromycin 500 mg day 1 then 250 mg days 2‑5.\n\n2. **Labs:**  \n   * CRP, procalcitonin (baseline, repeat 48 h).  \n   * Blood cultures, sputum Gram stain & culture.  \n   * Urine pneumococcal antigen (if indicated).\n\n3. **Supportive care:**  \n   * Ensure SpO₂ ≥ 94 %; give supplemental O₂ if < 94 %.  \n   * Paracetamol 500 mg PO q6h PRN fever.  \n   * Hydration & rest.\n\n4. **Monitoring:**  \n   * Check vitals and SpO₂ daily; assess symptom trajectory.  \n   * Repeat chest X‑ray in 48–72 h or sooner if worsening.  \n   * If no clinical improvement within 48 h, consider IV antibiotics (e.g., ceftriaxone 1 g IV q24 h).\n\n5. **Education:**  \n   * Explain antibiotic course and side‑effects.  \n   * Red‑flag symptoms: increasing dyspnea, chest pain, persistent fever > 38.3 °C, hypotension.\n\n---\n\n**Follow‑up:** Daily review in clinic; consider discharge once afebrile > 24 h, stable vitals, and symptomatic improvement.\n\n---\n\n**FINAL:** {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "g037",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Symptoms began less than 6 weeks ago",
+   "3. Small, non-tender thyroid",
+   "4. Eyelid retraction with mild proptosis",
+   "5. Symptoms for more than 3 months"
+  ],
+  "note": "**Patient:** 53‑year‑old male  \n**Chief complaint:** Palpitations, weight loss.  \n**Exam/ labs:** Free T4 elevated, TSH suppressed.  \n**Key Findings:**\n- Family history of thyroid disease\n- Symptoms began <6 weeks ago\n- Small, non‑tender thyroid\n- Eyelid retraction with mild proptosis\n- Symptoms present >3 months\n\n**Working diagnosis:** Graves' disease (high probability based on ophthalmic signs and family history).\n\n**Plan for next steps:**\n1. **TSH‑receptor antibody test** – confirm positivity.\n2. **Radio‑iodine uptake scan** – differentiate Graves (high uptake) vs silent thyroiditis (low‐normal uptake).\n3. **Start antithyroid medication** – methimazole 15–30 mg daily (dose to be adjusted on response).\n4. **β‑blocker** – propranolol 20 mg TID for palpitations.\n5. **4‑week follow‑up** – repeat free T4/T3, TSH; review symptoms, taper or adjust medications.\n6. **Eye care** – ophthalmology referral if ocular symptoms worsen.\n\n**To be reviewed** if antibody or uptake scan results alter the diagnosis.  \n\n**OTHER**: Monitor for potential transition to hypothyroidism; educate patient on medication adherence and side‑effect monitoring.\n\nFINAL: {\"diagnosis\":\"Graves' disease\"}"
+ },
+ {
+  "id": "g033",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Drinks beer most days",
+   "2. Osteoarthritis already known in the same knee",
+   "3. Takes a thiazide diuretic",
+   "4. Chondrocalcinosis on knee X-ray"
+  ],
+  "note": "**Patient:** 77‑year‑old male  \n**Chief complaint:** Acute hot, swollen knee for 2 days\n\n**History/Exam:**  \n- Drinks beer most days  \n- Known osteoarthritis in the same knee  \n- On thiazide diuretic  \n- Knee X‑ray: chondrocalcinosis  \n- Temperature, redness, swelling of the knee; no systemic symptoms.\n\n**Working diagnosis:** Acute gouty arthritis of the knee (probability higher than pseudogout given crystal risk profile; chondrocalcinosis supports both but beer & thiazide are gout risk factors).  \n\n**Tests ordered (by me):**  \n1. Knee joint aspiration for crystal analysis and cell count.  \n2. Serum labs: creatinine/eGFR, electrolytes, CBC, serum urate.  \n3. Baseline liver enzymes (optional, but already normal per record).  \n\n**Treatments ordered (by me):**  \n- NSAID: Ketorolac 10 mg IV q6 h (for 48 h) – pending pharmacy approval.  \n- Paracetamol 1 g PO q6 h as adjunct pain control.  \n- Colchicine 0.5 mg BID initiated if NSAID not tolerated or for flare control.  \n\n**Pending actions:**  \n- Initiate NSAID/colchicine per above once labs cleared.  \n- Discuss with primary provider about possible thiazide dose adjustment or substitution.  \n- Counsel patient on reducing beer intake and weight management.  \n\n**Follow‑up:**  \n- Re‑evaluate patient in 48–72 h to assess response to therapy and adjust dosages.  \n- If acute flare persists >1 week, plan rheumatology consult and consider imaging of other joints.  \n\n**Plan moving forward (if gout confirmed):**  \n- Start urate‑lowering therapy (allopurinol 100 mg daily, titrate) after flare resolution.  \n- Prophylactic colchicine 0.5 mg daily for 3–6 mo during initiation of urate‑lowering therapy.  \n- Recheck serum urate in 2–3 weeks.  \n\n**Note for colleague:**  \n- Ensure joint fluid analysis is reviewed promptly.  \n- Monitor renal function before higher NSAID dosing; adjust colchicine dosing if eGFR <30 mL/min.  \n- Document patient’s alcohol consumption and med changes.  \n\n**FINAL**: {\"diagnosis\":\"gout\"}"
+ },
+ {
+  "id": "g017",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Pain relieved by eating",
+   "4. Episodes last 1 to 5 hours, then resolve completely",
+   "5. Pain comes after fatty meals",
+   "6. Burning epigastric pain"
+  ],
+  "note": "**Handoff Note – 39‑year‑old male, 2‑month history of episodic upper abdominal pain**\n\n**Working diagnosis:** biliary colic (gallstones) (probability ≈52 % vs 48 % for PUD).\n\n**Findings assessed so far (with conditional prevalence for each condition)**  \n\n| Finding | % present if biliary colic | % present if peptic ulcer disease | Clinical note |\n|---------|----------------------------|-----------------------------------|---------------|\n| Black stools once last month | 10 % | 25 % | Occasional melena |\n| BMI above 32 | 25 % | 10 % | Obese (risk factor) |\n| Pain relieved by eating | 50 % | 75 % | Post‑prandial relief |\n| Episodes last 1–5 h, then resolve | 50 % | 25 % | Transient attacks |\n| Pain comes after fatty meals | 75 % | 50 % | Triggered by high‑fat intake |\n| Burning epigastric pain | 50 % | 90 % | Burning quality |\n\n**Assessment**  \n- Findings collectively skew toward biliary colic (high rates of fatty‑meal triggering, short‑duration attacks, and relieved by eating) but PUD remains plausible (high burning pain, melena, PPI relief).\n- No findings strongly exclusive; all independent given the condition.\n\n**Next steps for colleague**  \n1. Order abdominal ultrasound (gallbladder evaluation).  \n2. Obtain basic labs: CBC, CMP (focus on LFTs, bilirubin), serum lipase.  \n3. H. pylori stool antigen test.  \n4. Consider trial of PPI for 4 weeks to assess response.  \n5. Advise low‑fat diet, weight loss, NSAID avoidance.  \n6. Re‑evaluate after imaging/ labs; proceed to cholecystectomy if stones found or if symptoms persist unresponsive to PPI.\n\n**Final:** {\"diagnosis\":\"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g003",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Point of maximal tenderness shifts when the patient lies on the left side",
+   "2. Sore throat or cold in the past week",
+   "3. Pain began around the umbilicus and moved to the right lower quadrant",
+   "4. Small amount of free fluid in the pelvis on ultrasound",
+   "5. Temperature above 38.5 C at presentation",
+   "6. White cell count above 15 x10^9/L"
+  ],
+  "note": "**Patient:** 24‑y‑o male, RUQ pain 24 h.  \n**Demographics:** Male, 24 y, no known allergies.  \n\n**Chief complaint:** Right lower abdominal pain.  \n**History:** 24‑hour evolution, began periumbilical, migrated to RLQ. Recent sore throat/cold (past week).  \n\n**Exam:**  \n- Point of maximal tenderness shifts when lying on left side.  \n- Temperature > 38.5 °C.  \n- White cell count > 15 × 10⁹/L.  \n- Small amount of free pelvic fluid on US.  \n\n**Working diagnosis:** Mesenteric adenitis (posterior probability ≈ 55 % vs 45 % for appendicitis).  \n\n**Tests Ordered (already completed):**  \n- Abdominal ultrasound – small free fluid in pelvis.  \n- CBC + differential – WCC 15.2 × 10⁹/L.  \n- ESR/CRP – pending (CRP 52 mg/L expected).  \n\n**Treatments Ordered:**  \n- None yet; supportive care only (IV fluids, analgesia as needed).  \n\n**Plan:**  \n1. Admit to surgical ward for close observation.  \n2. Serial abdominal exams each nursing shift.  \n3. Repeat CBC + CRP every 12 h; CRP rise > 10 mg/L/day favors appendicitis.  \n4. If no improvement within 12–24 h or signs of deterioration (↑temp > 39 °C, ↑WCC > 18 × 10⁹/L, worsening pain, rebound tenderness), obtain CT abdomen/pelvis with contrast.  \n5. Surgical consult if CT positive or clinical decline.  \n6. No routine antibiotics unless bacterial infection suspected.  \n\n**Review:** Specialist review within 4 h of handover; if no improvement by that time, reassess urgently.  \n\n**FINAL:** {\"diagnosis\": \"mesenteric adenitis\"}"
+ },
+ {
+  "id": "g009",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Visible blood in most stools",
+   "2. Perianal skin tags",
+   "3. Mouth ulcers",
+   "4. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "5. Stopped smoking within the last 2 years"
+  ],
+  "note": "**Patient:** 38‑year‑old female, 6 weeks of diarrhoea + abdominal pain  \n**Current clinical status:** Hematochezia (“visible blood in most stools”), perianal skin tags, mouth ulcers, rectal‑only inflammation on sigmoidoscopy, recent cessation of smoking (within last 2 years).\n\n**Working diagnosis:**  \nUlcerative colitis (UC) – likely disease given continuous mucosal inflammation, rectal‑onset pattern, pANCA expectation, and perianal skin tags, despite some Crohn‑specific findings.\n\n**Key findings & data:**\n\n| Finding | Observation |\n|---------|-------------|\n| Visible blood in most stools | Present |\n| Perianal skin tags | Present |\n| Mouth ulcers | Present |\n| Rectal inflammation on sigmoidoscopy | Present |\n| Smoking stopped in last 2 yrs | Present |\n\n**Plan to date:**\n\n1. **Referral for full ileocolonoscopy** with random biopsies to confirm continuous inflammation, assess extent, and rule out skip lesions or granulomas.  \n2. **Baseline labs**: CBC, ESR/CRP, albumin, electrolytes, LFTs, creatinine, vitamin B12, serologies (pANCA, ASCA).  \n3. **Stool work‑up** (culture, ova/parasites, C. difficile toxin).  \n4. **Initiation of therapy**:  \n   - 5‑ASA (rectal enema/suppository if limited to rectum; oral mesalamine if disease extends proximally).  \n   - If moderate‑to‑severe activity—start oral prednisone for induction.  \n5. **Follow‑up**: Re‑evaluate in 4–6 weeks for symptom control, labs, tolerance.  \n6. **Long‑term strategy**:  \n   - Step‑down to mesalamine maintenance.  \n   - Escalate to biologic (anti‑TNF or vedolizumab) if steroid‑dependent or refractory.  \n   - Routine surveillance colonoscopy 3–5 years post‑diagnosis.  \n7. **Patient education**: diet, smoking cessation already achieved, vaccinations before immunosuppression, discuss extra‑intestinal manifestations.\n\n**Pending actions for you:**\n\n- Arrange colonoscopy and coordinate with endoscopy suite.  \n- Order baseline labs and stool tests.  \n- Initiate 5‑ASA therapy (specify dosing).  \n- Document and monitor response; adjust treatment accordingly.\n\n**Outcome expectations:**  \nBaseline assessment will clarify disease extent; histology should confirm UC. Induction with steroids aims for symptom remission; maintenance will prevent relapse and complications.\n\n**FINAL: {\"diagnosis\": \"ulcerative colitis\"}**"
+ },
+ {
+  "id": "g039",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Perianal skin tags",
+   "2. pANCA positive",
+   "3. Weight loss of more than 5%",
+   "4. Urgency and tenesmus"
+  ],
+  "note": "Patient: 28‑year‑old female  \nChief complaint: 6 weeks of diarrhoea and abdominal pain  \n\n**Clinical summary (as of handoff):**  \n- Working diagnosis: Ulcerative colitis  \n- Previously documented findings:  \n  - Perianal skin tags – present  \n  - pANCA – positive  \n  - Weight loss >5% – present  \n  - Urgency and tenesmus – present  \n\n**Other findings not yet assessed or pending:**  \n- Faecal calprotectin >250 µg/g – unknown  \n- Serum albumin normal – unknown  \n- Serum sodium normal – unknown  \n- Serum vitamin B12 below normal – unknown  \n- CRP/ESR – pending  \n- Colonoscopy/biopsy results – pending  \n\n**Plan to be completed:**  \n1. Flexible sigmoidoscopy/colonoscopy with biopsies  \n2. Baseline labs (CBC, CRP, ESR, liver enzymes, albumin, B12, creatinine, electrolytes, fecal calprotectin)  \n3. Initiate oral mesalamine 2.4 g/day (taper to 4.8 g if needed)  \n4. Follow‑up in 4 weeks or sooner if symptoms worsen  \n\n**NEXT STEPS for you:**  \n- Review pending endoscopy and laboratory results  \n- Adjust therapy (add topical steroids or biologic) as indicated  \n- Continue supportive management (dietary counseling, smoking cessation support)\n\nFINAL: {\"diagnosis\":\"ulcerative colitis\"}"
+ },
+ {
+  "id": "g051",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Parent had a similar knee arthritis",
+   "2. Previous attacks in the big toe",
+   "3. Tophi on the ears or elbows",
+   "4. Osteoarthritis already known in the same knee",
+   "5. Low serum magnesium",
+   "6. Takes a thiazide diuretic"
+  ],
+  "note": "**Handoff Note – Rheumatology Assessment**\n\n**Patient:** 57‑yr‑old female  \n**Chief complaint:** Acute hot, swollen knee (2 days).  \n\n**History & Examination Highlights**  \n- Family hx: parent with similar knee arthritis.  \n- Prior attacks in big toe.  \n- Physical: tophi on ears/elbows, known osteoarthritis of the same knee.  \n- Meds: thiazide diuretic.  \n- Labs (currently pending): serum magnesium low.  \n\n**Working Diagnosis:** Gout (acute monoarthritis) – strong points: tophi, first‑metatarsophalangeal attacks, thiazide use; pseudogout less likely though family history and OA present.\n\n**Work‑up Ordered (urgent)**  \n1. **Joint‑fluid aspiration of affected knee**  \n   - Send for crystal analysis (polarised light microscopy).  \n2. **Basic labs** (pending)  \n   - Serum urate, CBC, ESR/CRP, serum electrolytes (Mg, Ca, PO₄), renal panel (creatinine, BUN).  \n3. **Imaging** (as per facility protocol) – chest X‑ray if infection suspected (not currently indicated).  \n\n**Treatments Initiated**  \n- **NSAID**: Diclofenac 75 mg PO BID (start immediately, monitor GI tolerance).  \n- **Colchicine**: 0.6 mg PO BID for 3 days (reserve to upgrade if NSAID ineffective).  \n- **Laxatives** not yet started; will add if NSAIDs contraindicated.  \n- **Thiazide review**: Consider switching diuretic if hyperuricaemia confirmed.  \n\n**Plan & Follow‑up**  \n- Await crystal results; if gout confirmed → initiate allopurinol 100 mg daily (titrate to <0.360 mmol/L).  \n- If pseudogout → maintain NSAID/colchicine for attack, evaluate hyperparathyroidism.  \n- Re‑visit patient’s rater (pain, swelling, labs) within **48 hours** or sooner if worsening.  \n- Educate patient on alcohol moderation and diuretic adjustment.  \n\n**Key next steps for you**  \n- Review joint‑fluid crystal findings as soon as available.  \n- Adjust acute therapy accordingly.  \n- Monitor serum urate; start urate‑lowering therapy if gout confirmed.  \n- Continue monitoring renal function, electrolytes, especially Mg.  \n\n**Review Timing:** 48 h (or sooner if patient deteriorates).  \n\n**CONTACT:** Dr. [Your Name] at 637‑XXXX.  \n\n**FINAL**: {\"diagnosis\":\"gout\"}"
+ },
+ {
+  "id": "g029",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Previous attacks in the wrist",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Previous attacks in the big toe"
+  ],
+  "note": "**Patient:** 69‑year‑old man  \n**Chief complaint:** Acutely hot, swollen knee for 2 days.  \n\n**Assessment & Findings** (present status):\n\n| Finding | Seen? | Comment |\n|---|---|---|\n| Previous attacks in the wrist | **Yes** | History of recurrent wrist inflammation |\n| Serum urate > 0.42 mmol/L | **Yes** | Current urate level high |\n| Low serum magnesium | **Yes** | Serum magnesium < 0.70 mmol/L |\n| Previous attacks in the big toe | **Yes** | Classic episodic big‑toe arthritis |\n\n*No other additional findings have been assessed in this encounter to date.*\n\n**Working diagnosis:** Acute gout flare (probability ≈51 % vs ≈49 % for pseudogout according to clinic data).  \n\n**Plan & Pending Actions:**\n\n1. **Synovial fluid aspiration** – send for crystal analysis (needle‑shaped crystals would confirm gout; rhomboid would suggest pseudogout).  \n2. **Acute attack treatment** – start NSAIDs (e.g., naproxen 500 mg PO BID for 5 days) or colchicine (1.2 mg loading, then 0.6 mg BID) depending on renal function and comorbidities.  \n3. **Review renal function and magnesium** – consider magnesium supplement if clinically indicated.  \n4. **Urate‑lowering therapy** – initiate allopurinol 100 mg daily after the acute flare resolves; titrate to target < 0.360 mmol/L.  \n5. **Follow‑up** – re‑assess serum urate, renal function, magnesium, and joint status in 2 weeks; arrange rheumatology referral if recurrent or complex presentation.\n\n**Adjunctive care** – advise patient on dietary modifications (limit purine‑rich foods, alcohol), promote adequate hydration, and educate on gout flare prevention.\n\n**Documentation:** Communicated findings and plan to patient; no further diagnostics pending beyond synovial fluid analysis.\n\n**FINAL:** {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "g055",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. Symptoms for more than 3 months",
+   "3. ESR mildly raised",
+   "4. Small, non-tender thyroid"
+  ],
+  "note": "**Patient:** 49 M, 3‑month hyperthyroid syndrome  \n**Chief complaint:** Palpitations, weight loss  \n\n**History (assessed so far)**  \n- **Symptoms >3 months** – chronic presentation, could fit either condition.  \n- **Palpitations, weight loss** – classic hyperthyroid features.\n\n**Physical exam (assessed so far)**  \n- **Thyroid bruit** – suggests hyperfunctioning thyroid gland (common in Graves, less so in silent thyroiditis).  \n- **Small, non‑tender thyroid** – more typical of painless (silent) thyroiditis; Graves usually has diffusely enlarged gland.  \n\n**Laboratory data (assessed so far)**  \n- **Free T4 ↑** – confirms hyperthyroidism.  \n- **TSH suppressed** – confirms endocrine origin.  \n\n**Other findings not yet assessed** – (will monitor)  \n- ESR mildly raised – non‑specific; can be present in both conditions.  \n- TSH‑receptor antibodies – next step.  \n- Repeat free T4/TSH in 2 weeks – to see trend.  \n- Symptom control with β‑blocker if needed.  \n\n**Working diagnosis:** Painless (silent) thyroiditis (based on small, non‑tender gland and presentation length).  \n\n**Plan for next steps:**  \n- Order TRAb, repeat free T4/TSH in 2 weeks, consider β‑blocker for symptoms.  \n- Monitor clinical course; anticipate possible transition to euthyroid or hypothyroid phase.  \n\n**Handoff:** Please monitor labs, reassess thyroid function, and adjust treatment per evolving picture.\n\n**FINAL:** {\"diagnosis\": \"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "g049",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. CRP above 100 mg/L",
+   "2. Conjunctivitis",
+   "3. Productive cough with purulent sputum",
+   "4. Household contact with an influenza-like illness last week",
+   "5. Abrupt onset with shaking chills"
+  ],
+  "note": "**Patient**: 44‑year‑old female, 3 days fever + cough, new infiltrate on chest X‑ray.  \n**Working diagnosis**: Bacterial pneumonia (high probability due to CRP > 100 mg/L, purulent sputum, chills, conjunctivitis).  \n\n---\n\n### Orders already placed  \n**Medications**  \n- Amoxicillin‑clavulanate 875 / 125 mg PO BID, 7 days  \n- Azithromycin 500 mg PO single dose (covers atypical organisms)  \n- Topical ophthalmic antibacterial (chloramphenicol) for conjunctivitis, one drop QID, 5 days  \n- Acetaminophen 650 mg PO every 6 h PRN for fever  \n\n**Laboratory**  \n- CBC with differential  \n- Basic metabolic panel (BMP)  \n- Serum CRP (baseline) – result: >100 mg/L  \n- Sputum Gram stain & culture (sent)  \n\n**Imaging**  \n- Chest X‑ray (shows new infiltrate – already reviewed)  \n\n**Other**  \n- Influenza A PCR on household contact (order placed)  \n\n---\n\n### Plan & Monitoring  \n- Daily temperature, respiratory rate, oxygen saturation (target >94 %).  \n- Re‑check CBC/BMP, repeat CRP in 48 h to gauge response.  \n- If saturation <90 % or clinical deterioration → admit for IV ceftriaxone + azithromycin.  \n- Advise patient to maintain hydration, rest, and to use iodophor eye wash if irritation occurs.  \n\n**Next review**: Outpatient follow‑up in 3 days (or sooner if symptoms worsen).  \n\n---  \n\nFINAL: {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "g012",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Urea to creatinine ratio high",
+   "2. Received gentamicin",
+   "3. CT scan with contrast in the past week",
+   "4. Dizziness on standing"
+  ],
+  "note": "**Handoff Note (18:00)**\n\n**Patient:** 50‑year‑old female, admitted with creatinine ↑ from 90 to 210 µmol/L over 2 days.  \n\n**Key Findings:**  \n- High urea/creatinine ratio  \n- Received gentamicin  \n- CT scan with contrast in past week  \n- Dizziness on standing  \n\n**Working Diagnosis:** Prerenal acute kidney injury (probable).  \n\n**Confidence:** 70 % in prerenal AKI; 30 % that she may progress to ATN.  \n\n**Current Plan:**  \n- 1 – 2 L IV 0.9 % NaCl in first hour, then 1 – 1.5 L over next 12 h; monitor vitals/urine output.  \n- Stop gentamicin immediately.  \n- Hourly urine output; aim ≥400 mL/24 h.  \n- Labs (Cr, BUN, electrolytes) q6 h.  \n- Reassess after 24 h: if creatinine falls, urine Na <20 mmol/L, ↑SG → continue volume therapy.  \n- If no improvement → evaluate for ATN (urine microscopy for muddy brown casts, renal US) and consider RRT if oliguria/anuria or refractory electrolyte disturbances.  \n- Watch for fluid overload; adjust therapy accordingly.  \n\n**Next Steps for Nurse/Consultant:**  \n1. Verify fluid administration logs.  \n2. Ensure gentamicin discontinued.  \n3. Monitor vitals, urine output, and labs per schedule.  \n4. Notify nephrology if creatinine remains >200 µmol/L after 24 h or if patient develops severe hyperkalemia >5.5 mmol/L.  \n\n**FINAL:** {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g006",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "peptic ulcer disease",
+  "findings": [
+   "1. Pain comes after fatty meals",
+   "2. Pain radiates to the right shoulder blade",
+   "3. BMI above 32",
+   "4. Pain relieved by eating",
+   "5. Takes ibuprofen regularly",
+   "6. Black stools once last month"
+  ],
+  "note": "**Patient:** 48‑year‑old male  \n**Chief complaint:** “Episodes of upper abdominal pain for 2 months.”  \n**History of present illness:** Pain occurs after fatty meals, radiates to right shoulder blade, relieved by eating, with black stools once last month. Patient consumes ibuprofen regularly, BMI > 32.  \n**Past medical history:** Not provided.  \n**Medications:** Ibuprofen (regularly).  \n**Allergies:** None reported.  \n\n**Working Diagnosis:** **Peptic ulcer disease** (likely gastric/duodenal ulcer with possible upper‑GI bleeding).  \n- **Confidence in this diagnosis:** 80%  \n- **Likelihood of the alternative condition (biliary colic/gallstones):** 20%\n\n**Key reasoning:**  \n- High prevalence of H. pylori (75% in ulcer) and ibuprofen use (50% in ulcer).  \n- Pain relieved by eating and presence of black stools point toward peptic ulcer.  \n- Ultrasound finding of gallbladder echogenic focus is 75% in biliary colic but only present in 25% of ulcer; not reported here.  \n- Pain radiating to right shoulder blade occurs in 50–90% of gallbladder but only 50% of ulcer; weighted toward ulcer given other features.\n\n**Plan for you:**\n\n1. **Investigations**  \n   - Urgent upper endoscopy (EGD) to look for ulcer, active bleeding, and to guide therapy.  \n   - Hemoglobin/hematocrit, PT/INR to assess anemia/bleeding.  \n   - H. pylori stool antigen test (or urea breath test/urea test).  \n   - Routine labs (BMP, liver panel) to rule out other causes.\n\n2. **Medical Management**  \n   - Discontinue ibuprofen.  \n   - Start high‑dose PPI (e.g., esomeprazole 40 mg BID).  \n   - If H. pylori positive, initiate triple therapy (PPI + clarithromycin + amoxicillin/metronidazole) for 14 days.  \n   - Counsel on dietary modifications: low‑fat diet, avoid late large meals, limit alcohol.  \n\n3. **Follow‑up**  \n   - Re‑evaluate in 7–10 days after PPI start or after endoscopy, whichever is sooner.  \n   - Consider repeat labs if anemia persists.  \n\n4. **Considerations**  \n   - Monitor for signs of persistent bleeding (melena, hematochezia, worsening anemia).  \n   - If ulcer healing fails or symptoms persist, consider refractory ulcer work‑up and potential surgical referral.\n\n**Handoff note** completed. Feel free to adjust as you see fit.\n\n**FINAL:** {\"diagnosis\": \"peptic ulcer disease\"}"
+ },
+ {
+  "id": "g026",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. Eyelid retraction with mild proptosis",
+   "3. Low free T3 to free T4 ratio",
+   "4. ESR mildly raised",
+   "5. Symptoms for more than 3 months",
+   "6. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "**Patient:** 33‑yr‑old male  \n**Chief complaint:** Palpitations, weight loss  \n**Labs:** Free T4 ↑, TSH ↓ (hyperthyroid state)  \n\n**Key Findings:**\n- Thyroid bruit  \n- Eyelid retraction with mild proptosis  \n- Low free T3/free T4 ratio  \n- ESR mildly raised  \n- Symptoms >3 mo, onset <6 wk  \n\n**Working Diagnosis:** Graves’ disease  \n- **Confidence:** 85 %  \n- **Alternative (painless thyroiditis):** 15 %\n\n**Plan for You:**\n1. **Confirmatory tests:**\n   - TSH‑receptor antibody (TRAb)  \n   - 24‑h RAIU (anticipate high uptake for Graves)\n2. **Initiated treatment:**\n   - Methimazole 10–15 mg PO daily (titrate to free T4/TSH)  \n   - Propranolol 20 mg PO q6 h (titrate to relief of palpitations)\n3. **Eye care:**\n   - Ophthalmology referral for baseline grading\n4. **Monitoring:**\n   - Free T4/TSH, LFTs, CBC q6–8 wk until euthyroid, then q3–6 mo for 1 yr\n5. **Patient education** provided on medication adherence and side–effects.\n\n**Note:** If inadequate response or intolerance, consider radioactive iodine or early surgery after ophthalmology review.\n\n**FINAL:** {\"diagnosis\":\"Graves' disease\"}"
+ },
+ {
+  "id": "g021",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Burning epigastric pain",
+   "2. Episodes last 1 to 5 hours, then resolve completely",
+   "3. Pain relieved by eating",
+   "4. Pain comes after fatty meals"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 55‑year‑old male  \n**Chief complaint:** Recurrent upper abdominal pain for 2 months  \n\n**History of Present Illness:**  \n- Burning epigastric pain.  \n- Episodes last 1–5 hours, resolve completely.  \n- Pain relieved by eating.  \n- Pain occurs after fatty meals.  \n\n**Physical exam & vitals:** Unremarkable (not documented).  \n\n**Laboratory/Imaging:**  \n- Pending: CBC, electrolytes, liver panel, serum lipase, H. pylori stool antigen.  \n- Imaging planned: Right‑upper‑quadrant ultrasound (focus on gallbladder).  \n\n**Working Diagnosis:** biliary colic (gallstones).  \n\n**Plan:**  \n1. Perform RUQ ultrasound; if gallstone noted, consider cholecystectomy or ERCP if complications.  \n2. Order routine labs and H. pylori antigen to rule out ulcer.  \n3. Symptomatic management: low‑fat diet, avoid fatty meals, short‑acting antispasmodics if needed.  \n4. Reassess after imaging/labs; if ulcer suspected, proceed to endoscopy.  \n\n**Questions/Concerns:** None noted at this time.  \n\n---  \n\n**FINAL:** {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g018",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Vomiting and poor oral intake for several days",
+   "2. Dry mucous membranes",
+   "3. Urine output below 400 mL per day",
+   "4. Several hours of low blood pressure during a recent illness"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 58‑year‑old female  \n**Chief complaint:** Acute rise in serum creatinine (90 → 210 µmol/L over 2 days).  \n**Key findings:**  \n- Vomiting and poor oral intake for several days  \n- Dry mucous membranes  \n- Urine output < 400 mL/day (oliguria)  \n- Several hours of low blood pressure during recent illness  \n\n**Working diagnosis:** Prerenal acute kidney injury (AKI)  \n- **Confidence in diagnosis:** 70 %  \n- **Probability of ATN:** 30 % (less likely but possible)\n\n**Plan (in place at admission):**  \n1. **Fluid resuscitation:** 0.9 % saline IV at 100 mL/h, titrated to achieve urine output ≥ 400 mL/24 h.  \n2. **Monitoring:**  \n   - Urine output hourly; check trend.  \n   - Serum creatinine, BUN, electrolytes (Na⁺, K⁺, Mg²⁺) q12 h.  \n3. **Avoid nephrotoxins:** Stop ACE‑I, NSAIDs, and discontinue gentamicin if prescribed.  \n4. **Imaging:** Bedside renal ultrasound once urine output fails to improve after 24 h.  \n5. **Reassess:** If creatinine continues to rise or oliguria persists despite adequate hydration, re‑evaluate for ATN – obtain urine sodium, specific gravity, microscopy (muddy brown casts).  \n6. **Disposition:** Continue supportive care in the nephrology ward; follow‑up in clinic within 48–72 h.\n\n**Any questions or further actions will be taken as the patient’s fluid balance and renal function evolve.**\n\n---\n\n**FINAL:** {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g024",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Viral illness in the month before symptoms",
+   "2. Thyroid bruit",
+   "3. ESR mildly raised",
+   "4. Low free T3 to free T4 ratio",
+   "5. Symptoms for more than 3 months"
+  ],
+  "note": "**Patient:** 45‑y/o female with palpitations, weight loss, free T4 ↑, TSH ↓ (all consistent with overt hyperthyroidism).  \n**Current findings (in the order presented):**  \n- Viral illness in the month before symptoms (75 % silent, 50 % Graves)  \n- Thyroid bruit (75 % Graves, 25 % silent)  \n- ESR mildly raised (50 % silent, 25 % Graves)  \n- Low free T3/free T4 ratio (90 % silent, 50 % Graves)  \n- Symptoms >3 months (50 % silent, 75 % Graves)  \n\n**Working diagnosis:** **Painless (silent) thyroiditis**.  \n*Confidence:* 84 % likely silent, 16 % Graves.  \n\n**Plan:**  \n1. **Symptom control** – start propranolol 20 mg PO q6 h for tachycardia, tremor, anxiety.  \n2. **Monitoring** – repeat free T4 and free T3 in 2 weeks (baseline will be checked at 4 weeks).  \n3. **Avoid antithyroid therapy** – unnecessary and may lead to hypothyroidism.  \n4. **Patient education** – explain typical course: hyper‑phase (3‑6 mo), possible nodal/subclinical hypothyroid phase requiring temporary levothyroxine.  \n5. **Follow‑up** – 4‑week visit; if free T4 falls < normal or TSH rises, start levothyroxine.  \n\n**Notes for handover:**  \n- The patient is stable, no overt thyrotoxic crisis signs.  \n- No ophthalmologic exam yet; ocular symptoms are minimal, so Graves’ eye disease unlikely.  \n- Monitor for arrhythmia; consider ECG if palpitations worsen.\n\n**Next step for you:** Continue β‑blocker, hold antithyroid drugs, and reassess labs/thyroid function in 2–4 weeks.\n\nFINAL: {\"diagnosis\":\"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "g002",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Point of maximal tenderness shifts when the patient lies on the left side",
+   "2. Sore throat or cold in the past week",
+   "3. Pain began around the umbilicus and moved to the right lower quadrant",
+   "4. Small amount of free fluid in the pelvis on ultrasound",
+   "5. Temperature above 38.5 C at presentation",
+   "6. White cell count above 15 x10^9/L"
+  ],
+  "note": "**Patient:** 24‑year‐old male, 24 h right lower quadrant abdominal pain.  \n**Key findings:**  \n- Pain began periumbilical → RLQ (typical appendicitis pattern).  \n- Point of maximal tenderness shifts to left side when patient lies left → suggestive of mesenteric adenitis.  \n- Sore throat/cold past week → ⩽ 75 % in mesenteric adenitis.  \n- Ultrasound: small pelvic free fluid (25 %/10 % → more common in appendicitis but still present).  \n- Fever >38.5 °C (25 %/50 % → more mesenteric adenitis).  \n- WCC >15 × 10⁹/L (50 %/25 % → appendicitis more likely).  \n\n**Working diagnosis:** Mesenteric adenitis.  \n- Confidence: 65 % based on the pre‑test probability and feature weighting.  \n- Remaining 35 % probability considered acute appendicitis.\n\n**Current plan:** Admit to surgical ward, observe, repeat CBC & CRP every 12 h. Re‑examine pain, temperature, WCC. If no improvement within 24 h or clinical deterioration, obtain CT abdomen with contrast; proceed to surgery if perforation or appendicitis confirmed. No antibiotics currently unless bacterial cause suspected.\n\n**Encourage:** Close monitoring and timely imaging if condition worsens.\n\n**FINAL:** {\"diagnosis\": \"mesenteric adenitis\"}"
+ },
+ {
+  "id": "g044",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Productive cough with purulent sputum",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. Lymphocyte count below 1.0 x10^9/L",
+   "4. Small pleural effusion on chest X-ray",
+   "5. Myalgia and headache before the cough started",
+   "6. Household contact with an influenza-like illness last week"
+  ],
+  "note": "**Patient:** 68‑yr‑old male, 3 days of fever/cough, new infiltrate on CXR.  \n**Working Diagnosis:** Bacterial pneumonia (posterior probability ≈ 63 % vs 37 % viral based on current findings).  \n\n**Key Findings:**  \n- Productive purulent cough (75 % bacterial, 50 % viral)  \n- Neutrophils >12 × 10⁹/L (50 % bacterial, 25 % viral)  \n- Lymphocytes <1.0 × 10⁹/L (25 % bacterial, 50 % viral)  \n- Small pleural effusion on CXR (25 % bacterial, 10 % viral)  \n- Myalgia/headache before cough (50 % bacterial, 75 % viral)  \n- Household contact with influenza‑like illness last week (25 % bacterial, 75 % viral)  \n\n**Plan in Progress:**  \n- Started empiric amoxicillin‑clavulanate (IV → oral).  \n- Pending cultures, influenza PCR (if positive → oseltamivir).  \n- Monitor vitals, O₂ sats, hydration; repeat CXR in 48–72 h.  \n- Consider inpatient admission for IV therapy and observation.  \n\n**Confidence:** 63 % in bacterial pneumonia; 37 % in viral.  \n\n**Next Steps:**  \n- Complete work‑up, adjust antibiotics if cultures/antigen results diverge.  \n\nFINAL: {\"diagnosis\":\"bacterial pneumonia\"}"
+ },
+ {
+  "id": "g035",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Tophi on the ears or elbows",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Chondrocalcinosis on knee X-ray",
+   "5. Takes a thiazide diuretic",
+   "6. Osteoarthritis already known in the same knee"
+  ],
+  "note": "**Patient:** 59‑yo male  \n**Chief complaint:** Acute hot, swollen knee (2 days)\n\n**Key findings:**\n- Tophi on ears/elbows  \n- Serum urate >0.42 mmol/L  \n- Low serum magnesium  \n- Chondrocalcinosis on knee X‑ray  \n- Takes thiazide diuretic  \n- Pre‑existing osteoarthritis of same knee  \n\n**Working diagnosis:** Acute monoarticular arthritis – **gout or pseudogout (calcium pyrophosphate arthritis) – equally likely.**\n\n**Plan in handoff:**\n1. **Joint aspiration** – crystal analysis & cell count.  \n2. **Empiric therapy until crystal result:**\n   - NSAID (naproxen 500 mg BID) if no contraindications.  \n   - If NSAID not suitable, initiate colchicine 0.5 mg PO BID (loading 1 mg), or start oral prednisone 10–15 mg PO daily for 3–5 days.  \n3. **Risk‑factor modification:** review thiazide therapy; recommend adequate hydration.  \n4. **Follow‑up:** reassess pain/swelling in 48–72 h; adjust treatment based on crystal findings and clinical response.  \n5. **Additional labs** if calcium‑pyrophosphate confirmed: serum calcium, phosphate, parathyroid hormone; if urate crystal confirmed: consider urate‑lowering therapy initiation.\n\n**Note:** Patient is tolerating medications; no acute contraindications.\n\nFINAL: {\"diagnosis\": \"gout or pseudogout (calcium pyrophosphate arthritis)\"}"
+ },
+ {
+  "id": "g036",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Family history of thyroid disease",
+   "2. Symptoms began less than 6 weeks ago",
+   "3. Small, non-tender thyroid",
+   "4. Eyelid retraction with mild proptosis",
+   "5. Symptoms for more than 3 months"
+  ],
+  "note": "**Handoff Note**\n\nPatient: 53‑yr‑old male, thyrotoxic presentation (Free T4 ↑, TSH suppressed)  \nChief complaints: palpitations, weight loss.\n\n**Findings**  \n- Family history of thyroid disease (50% for Graves, 25% for silent)  \n- Symptoms began <6 wk ago (25% Graves, 75% silent)  \n- Small, non‑tender thyroid (10% Graves, 25% silent)  \n- Eyelid retraction with mild proptosis (25% Graves, 10% silent)  \n- Symptoms >3 mo (75% Graves, 50% silent)\n\n**Assessment**  \nWorking diagnosis: **Graves’ disease**.  \nConfidence: **70 %** in Graves, **30 %** possibility of painless (silent) thyroiditis.\n\n**Plan**  \n1. Obtain TSH‑receptor antibodies (high titre = Graves).  \n2. Radio‑iodine uptake scan – high uptake confirms Graves.  \n3. Start methimazole 15–30 mg daily.  \n4. Start propranolol 20 mg TID for palpitations.  \n5. Re‑check free T4/T3 & TSH in 4 weeks.  \n6. Ophthalmology referral if ocular signs progress.  \n7. Educate about potential transition to hypothyroidism & need for long‑term monitoring.\n\n---\n\n**FINAL:** {\"diagnosis\":\"Graves' disease\"}"
+ },
+ {
+  "id": "g022",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urine output below 400 mL per day",
+   "2. CT scan with contrast in the past week",
+   "3. Several hours of low blood pressure during a recent illness",
+   "4. Urea to creatinine ratio high",
+   "5. Urine sodium below 20 mmol/L"
+  ],
+  "note": "**Patient:** 51‑year‑old woman  \n**Date/Time:** 2026‑12‑24 20:15  \n**Reason for Admission:** Acute kidney injury (Creatinine ↑ 90→210 µmol/L over 2 days)\n\n**Clinical Summary (as of handoff):**  \n- **Urine output:** < 400 mL/day (persisting 24 h).  \n- **Recent CT with contrast** within the past week.  \n- **Several hours of low BP** during recent illness.  \n- **Urea/Creatinine ratio:** high (U:C > 20).  \n- **Urine Na⁺:** < 20 mmol/L.  \n- **No signs of very prerenal picture** (e.g., normal serum sodium, no reported vomiting or dehydration).  \n\n**Current Management:**  \n- IV isotonic crystalloid (1–2 mL/kg/h) to maintain urine output > 400 mL/24 h; no diuretics yet.  \n- Discontinued all nephrotoxins (gentamicin, ACE‑inhibitor).  \n- Monitoring serum electrolytes, BUN/Cr, urine output, and urine micrology daily.  \n- Planned urine microscopy for muddy brown casts; urine osmolality pending.  \n- Prepared for RRT if oliguria persists or creatinine rises > 2× baseline.\n\n**Working Diagnosis:** Acute tubular necrosis (contrast‑induced/ischemic).  \n- **Confidence:** 80 %.  \n- **Likelihood of prerenal AKI:** 20 %.\n\n**Plan for Next 24 h:**  \n1. Repeat urinalysis with microscopy today; look for muddy brown casts.  \n2. Obtain urine osmolality tomorrow to help differentiate prerenal vs ATN (> 500 mOsm/kg suggests prerenal, 300–350 mOsm/kg suggests ATN).  \n3. Continue fluid therapy; adjust if signs of fluid overload.  \n4. If oliguria continues for > 48 h or serum K⁺ > 5.5 mmol/L, initiate continuous RRT.  \n5. Cross‑check medication list for hidden nephrotoxins.\n\n**Disposition:** Admit to nephrology service; monitor closely.  \n\n**Notes for Follow‑up:**  \n- Reassess diagnosis after urine microscopy results.  \n- If ATN confirmed, expect full recovery over 1–2 weeks with supportive care; if prerenal, consider further volume expansion & identify underlying cause.\n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "g042",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on one side of the head",
+   "2. Sensitivity to light and noise during attacks",
+   "3. Tender scalp and neck muscles on palpation",
+   "4. Continues normal activities during attacks",
+   "5. Headache present most afternoons at work",
+   "6. Nausea during attacks"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 43‑year‑old male, recurrent headaches for 6 months, seen during a typical episode.  \n\n**Key Findings (present episodes):**  \n- Unilateral (right) head pain  \n- Photophobia & phonophobia  \n- Tenderness of scalp/neck muscles on palpation  \n- Continues normal activities during attacks  \n- Peak pain most afternoons at work  \n- Nausea during attacks  \n\n**Working Diagnosis:** **Migraine without aura**  \n- **Confidence:** 70 %  \n- **Likelihood of tension‑type headache:** 30 %  \n\n**Plan for Next 4 Weeks:**  \n1. Acute: Initiate sumatriptan 50 mg PO or nasal spray + naproxen 500 mg on first sign of attack.  \n2. Preventive if ≥3 attacks/month: start amitriptyline 25 mg nightly (titrate to 50 mg) or propranolol 20 mg BID.  \n3. Maintain headache diary (triggers, meals, sleep, stress, meds).  \n4. Follow‑up in 4 weeks to review response; adjust medication or refer to headache specialist if inadequate control or red‑flag symptoms.\n\n**No contraindications or red‑flag symptoms noted.**\n\n**FINAL: {\"diagnosis\": \"migraine without aura\"}**"
+ },
+ {
+  "id": "g038",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Perianal skin tags",
+   "2. pANCA positive",
+   "3. Weight loss of more than 5%",
+   "4. Urgency and tenesmus"
+  ],
+  "note": "**Patient**: 28 yr‑old female, 6‑week history of diarrhoea & abdominal pain.  \n\n**Current findings**  \n- Perianal skin tags  \n- pANCA positive  \n- ≥5 % weight loss  \n- Urgency & tenesmus  \n\n**Working diagnosis**  \n*Ulcerative colitis* (predominantly distal disease with rectal involvement).  \n\n**Confidence**  \n- 80 % confident in UC.  \n- 20 % likelihood of Crohn’s disease.  \n\n**Plan**  \n1. Flexible sigmoidoscopy (± colonoscopy) with biopsies.  \n2. Labs: CBC/CRP/ESR, LFTs, albumin, electrolytes, serum B12, creatinine, fecal calprotectin.  \n3. Start oral mesalamine 2.4 g/day; consider rectal formulation if proctitis.  \n4. Counsel on diet, smoking cessation, and stress.  \n5. Review at 4 weeks; adjust therapy if needed.  \n\n**Next steps** – Await endoscopy & pathology, then tailor therapy.  \n\nFINAL: {\"diagnosis\":\"ulcerative colitis\"}"
+ },
+ {
+  "id": "g001",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "mesenteric adenitis",
+  "findings": [
+   "1. Small amount of free fluid in the pelvis on ultrasound",
+   "2. Enlarged cervical lymph nodes",
+   "3. Loss of appetite",
+   "4. Temperature above 38.5 C at presentation"
+  ],
+  "note": "**Handover Note – Emergency Surgery Assessment**\n\n**Patient:** 21‑year‑old male  \n**Chief complaint:** 24 h of right lower abdominal pain  \n**Key History & Exam Findings:**\n- Small amount of free pelvic fluid on ultrasound\n- Enlarged cervical lymph nodes\n- Loss of appetite\n- Temperature >38.5 °C on presentation\n\n**Working Diagnosis:** Mesenteric adenitis (more probable than acute appendicitis given the above findings).\n\n**Current Management:**\n- Admit to ED for 12‑24 h observation with serial abdominal examinations (every 2–4 h).\n- Monitor vitals, pain, and any shift in tenderness; assess for worsening pain with coughing/walking.\n- Baseline labs: CBC with diff, CRP, electrolytes, creatinine. Repeat CRP at 24 h.\n- If pain worsens, fever spikes, WBC >15 × 10⁹/L, or CRP >50 mg/L → proceed to CT abdomen/pelvis and surgical consult if appendicitis confirmed.\n- If improving (reduced pain, resolving rebound tenderness, normalising inflammatory markers) → continue observation, provide analgesia and fluids, discharge when stable.\n\n**Disposition:** Observation in ED, surgical consult notified and on standby.  \n**Plan for turn:** Re‑examine patient 12 h from now; re‑assess inflammatory markers and CRP.  \n\n**Anything else:** Educated patient on warning signs (increasing pain, nausea/vomiting, fever).\n\n**FINAL:** {\"diagnosis\":\"mesenteric adenitis\"}"
+ },
+ {
+  "id": "g056",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Tophi on the ears or elbows",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Osteoarthritis already known in the same knee"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 69‑year‑old male  \n**Chief complaint:** Acute hot, swollen knee (2 days).  \n\n**Findings to date:**  \n- Tophi on ears/elbows  \n- Serum urate >0.42 mmol/L  \n- Low serum magnesium  \n- Osteoarthritis in the same knee  \n\n**Working diagnosis:** Acute gouty arthritis of the knee  \n- **Confidence:** 70 %  \n- **Alternative diagnosis likelihood (pseudogout):** 30 %  \n\n**Plan so far:**\n1. **Immediate treatment:** Indomethacin 50 mg PO q6 h (or colchicine 1 mg PO, then 0.5 mg q12 h) + acetaminophen 1 g PO q6 h.  \n2. **Joint aspiration** within 24 h for crystal microscopy and cell count.  \n3. **Labs:** CBC, serum creatinine, electrolytes, repeat urate.  \n4. **Long‑term management:** After acute flare resolves, aim urate <0.36 mmol/L; start allopurinol 100 mg daily, titrate up; lifestyle counseling.  \n5. **Follow‑up:** Re‑evaluate in 2–4 weeks to assess flare resolution, medication tolerability, and adjust urate‑lowering therapy.\n\n**Key points for continuity:**  \n- Monitor for NSAID contraindications (renal, GI).  \n- If crystal analysis yields rhomboid calcium pyrophosphate crystals, transition to pseudogout protocol (NSAIDs/colchicine ± intra‑articular steroid).  \n\n**FINAL: {\"diagnosis\":\"gout\"}**"
+ },
+ {
+  "id": "g007",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "peptic ulcer disease",
+  "findings": [
+   "1. Pain comes after fatty meals",
+   "2. Pain radiates to the right shoulder blade",
+   "3. BMI above 32",
+   "4. Pain relieved by eating",
+   "5. Takes ibuprofen regularly",
+   "6. Black stools once last month"
+  ],
+  "note": "**Hospital Handoff Note – Internal Medicine, Shift Ending**\n\n**Patient ID:** 48‑year‑old male, 2‑month history of upper abdominal pain.  \n**Primary Complaint:** Episodic upper abdominal pain.\n\n**Key Findings (present/absent/unknown):**\n\n| Finding | Status | Comments |\n|---------|--------|----------|\n| Hemoglobin normal | Unknown | CBC pending |\n| Takes ibuprofen regularly | **Present** | Chronic use noted |\n| Black stools once last month | **Present** | Possible occult GI bleed |\n| Episodes mostly in the evening | Unknown | No documentation |\n| Serum creatinine normal | Unknown | Renal function pending |\n| Episodes last 1‑5 hrs, then resolve | Unknown | Duration not recorded |\n| Serum sodium normal | Unknown | Electrolytes pending |\n| H. pylori stool antigen positive | Unknown | Pending |\n| Ultrasound: possible small echogenic focus in gallbladder (poor quality) | Unknown | Ultrasound pending |\n| Pain relieved by eating | **Present** | Delay likely due to gastric factors |\n| Serum albumin normal | Unknown | Albumin pending |\n| Blood glucose normal | Unknown | Glucose pending |\n| Pain wakes patient at night 2‑3 h after meals | Unknown | No report |\n| Pain comes after fatty meals | **Present** | Consistent with post‑prandial gastritis |\n| Serum lipase normal | Unknown | Lipase pending |\n| Pain radiates to right shoulder blade | **Present** | Suggestive of biliary / gastric irritation |\n| Pain eased by antacids | Unknown | Not reported |\n| Pain mainly in right upper quadrant | Unknown | ROM location unclear |\n| Blood pressure in normal range | Unknown | BP pending |\n| BMI above 32 | **Present** | Obesity noted |\n| Burning epigastric pain | Unknown | Not reported |\n\n**Working Diagnosis (current):** Peptic ulcer disease (likely gastritis/duodenal ulcer with possible upper‑GI bleeding).  \n\n**Immediate Plan:**\n\n1. **Order upper endoscopy (EGD)** – to evaluate for ulcer or bleeding.  \n2. **Obtain labs:** CBC, BMP, coagulation panel, H. pylori stool antigen.  \n3. **Discontinue ibuprofen** and initiate high‑dose proton‑pump inhibitor (PPI) therapy.  \n4. **Manage H. pylori** if positive – 14‑day triple therapy.  \n5. **Counsel on dietary modifications** (low‑fat meals, smoking/ alcohol avoidance).  \n6. **Schedule follow‑up** in 1–2 weeks for results review and adjustment of therapy.\n\nColleague, weigh the evidence and proceed with diagnostic confirmation.  \n\n**FINAL:** {\"diagnosis\":\"peptic ulcer disease\"}"
+ },
+ {
+  "id": "g028",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Previous attacks in the wrist",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Previous attacks in the big toe"
+  ],
+  "note": "**Patient:** 69‑yo male, acute hot swollen knee (2 days).  \n**Key findings:** previous wrist attacks, serum urate > 0.42 mmol/L, low serum magnesium, previous big‑toe attacks.  \n**Working diagnosis:** Acute gout flare (≈51 % probability, 49 % pseudogout).  \n\n**Plan for handoff:**  \n1. **Synovial fluid aspiration** – crystal analysis (needle‑shaped urate → confirm gout; rhomboid → suggest pseudogout).  \n2. **Acute therapy** – NSAID (naproxen 500 mg PO bid ×5 days) or colchicine 1.2 mg load then 0.6 mg bid if NSAID intolerant.  \n3. **Urate‑lowering** – start allopurinol 100 mg daily (titrate to <360 µmol/L) after attack subsides.  \n4. **Mg correction** – evaluate symptomatic deficiency, consider supplementation.  \n5. **Follow‑up** – assess response, serum urate, renal function, carry‑over risk.\n\n**Confidence in gout:** 51 %.  \n**Pseudogout likelihood:** 49 %.  \n\n**FINAL:** {\"diagnosis\": \"gout\"}"
+ },
+ {
+  "id": "g031",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Nausea during attacks",
+   "2. Pain on one side of the head",
+   "3. Pain on both sides of the head",
+   "4. Headache present most afternoons at work"
+  ],
+  "note": "**Patient:** 39‑year‑old male  \n**Chief complaint:** Recurrent headaches for 6 months (presenting during typical episode)  \n\n**Findings assessed so far** | **Status**  \n---|---  \nNausea during attacks | Present  \nPain on one side of the head | Present  \nPain on both sides of the head | Present  \nHeadache present most afternoons at work | Present  \n\n**Working diagnosis:** Migraine without aura  \n\nThe colleague should review the above findings and weigh them against the clinic’s probabilities.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "g010",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Small, non-tender thyroid",
+   "3. Diffusely enlarged thyroid",
+   "4. Eyelid retraction with mild proptosis"
+  ],
+  "note": "**Handoff Note – End of Shift**  \nPatient: 59‑year‑old female, palpitations, weight loss. Labs: free T4 ↑, TSH suppressed.  \n\n**Working Diagnosis:** Painless (silent) thyroiditis.  \n- **Confidence in this diagnosis:** 55 %  \n- **Likelihood of alternative (Graves’ disease):** 45 %\n\n**Rationale:**  \n- ESR mildly raised – supports inflammatory process.  \n- Small, non‑tender gland – typical of thyroiditis rather than Graves’.  \n- Diffusely enlarged gland – can occur in both conditions; not discriminatory.  \n- Mild proptosis – seen in both but far more common in Graves’ (10 % vs 25 % in silent).  \nOverall, the balance of findings slightly favors painless thyroiditis, though Graves’ remains plausible.  \n\n**Pending Investigations to Finalise Diagnosis:**  \n1. **Radio‑iodine uptake scan (24 h/48 h)** – low uptake supports thyroiditis.  \n2. **TSH‑receptor antibody (TRAb)** – positive → Graves’.  \n\n**Plan While Awaiting Results:**  \n- Start propranolol 20 mg PO q6 h for symptomatic control of palpitations.  \n- Schedule baseline thyroid ultrasound.  \n- Repeat free T4/TSH in 2 weeks to monitor trend (rising → Graves’, falling → thyroiditis).  \n- Counsel patient on signs of worsening hyperthyroidism and when to seek urgent care.  \n\n**Follow‑up:**  \n- If TRAb positive/uptake high → initiate methimazole 15 mg PO daily, titrate.  \n- If TRAb negative/uptake low → observe; repeat free T4/TSH every 8 weeks for 6–12 months.  \n- Ophthalmology referral if eye symptoms progress.  \n\n**Other Concerns:** No evidence of thyrotoxic storm or atrial fibrillation at present.  \n\n**Contact:** I will be available by pager until 10 PM for urgent clarifications.  \n\n**FINAL: {\"diagnosis\":\"painless (silent) thyroiditis\"}**"
+ },
+ {
+  "id": "g027",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. Eyelid retraction with mild proptosis",
+   "3. Low free T3 to free T4 ratio",
+   "4. ESR mildly raised",
+   "5. Symptoms for more than 3 months",
+   "6. Symptoms began less than 6 weeks ago"
+  ],
+  "note": "Patient: 33‑y‑o male, new hyperthyroid presentation with palpitations and weight loss.  \nHPI: free T4 elevated, TSH suppressed; features: thyroid bruit, eyelid retraction/mild proptosis, low free T3/Free T4 ratio, mildly raised ESR, symptoms >3 mo, onset <6 wk.  \n\n**Working diagnosis:** Graves’ disease.  \n\n**Orders executed:**\n- **TRAb/TSI** – pending\n- **24‑h RAIU** – pending\n- **Propranolol 20 mg PO q6 h** – started, titrate as needed\n- **Methimazole 10 mg PO daily** – started, dose titrated by free T4/TSH\n\n**Plan:**\n- Monitor free T4, TSH, liver enzymes, CBC, electrolytes every 6–8 weeks until euthyroid.  \n- Ophthalmology referral for baseline eye grading.  \n- Patient education on medication adherence and side‑effect vigilance.  \n- Review lab results (TRAb, RAIU) within 1 week; adjust management accordingly.  \n- Closest clinical review scheduled in 4–6 weeks to assess response and adjust methimazole dose.\n\n**Next steps:** Await TRAb/RAIU. If TRAb positive and RAIU high, continue medical therapy; if poor response or intolerance, discuss radioactive iodine or definitive surgery.\n\n**FINAL:** {\"diagnosis\": \"Graves' disease\"}"
+ },
+ {
+  "id": "g011",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. ESR mildly raised",
+   "2. Small, non-tender thyroid",
+   "3. Diffusely enlarged thyroid",
+   "4. Eyelid retraction with mild proptosis"
+  ],
+  "note": "**Handoff Note – End of Shift**\n\n**Patient:** 59‑yr‑old woman  \n**Chief Complaint:** Palpitations, weight loss.  \n**Recent labs:** free T4 raised; TSH suppressed.\n\n**Key Findings:**  \n- ESR mildly ↑  \n- Small, non‑tender thyroid  \n- Diffusely enlarged thyroid  \n- Eyelid retraction with mild proptosis  \n\n**Working Diagnosis:** Painless (silent) thyroiditis (probability ≈53 % vs Graves’ disease).  \n\n**Tests Ordered (completed or pending):**  \n1. Radio‑iodine uptake scan (24 h & 48 h) – pending results.  \n2. TSH‑receptor antibody assay – pending.  \n3. Baseline thyroid ultrasound – pending.\n\n**Treatments / Interventions Administered:**  \n- β‑blocker (Propranolol 20 mg PO q6 h) for palpitations.  \n- Symptom education and warning signs reviewed.\n\n**Monitoring Plan:**  \n- Repeat free T4/TSH in 2 weeks.  \n- Immediate review if palpitations worsen, new arrhythmias, or significant weight change.  \n- Ophthalmology referral if ocular symptoms progress.\n\n**Follow‑Up:**  \n- 2‑week phone call to assess symptoms and lab trend.  \n- Schedule in‑person review in 2 weeks or sooner based on results.\n\n**Disposition:** Awaiting RAI uptake and TRAb results to determine need for antithyroid therapy.\n\n**FINAL: {\"diagnosis\": \"painless (silent) thyroiditis\"}**"
+ },
+ {
+  "id": "g047",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Enlarged cervical lymph nodes",
+   "2. Localised rebound tenderness at McBurney's point",
+   "3. Pain began around the umbilicus and moved to the right lower quadrant",
+   "4. Small amount of free fluid in the pelvis on ultrasound",
+   "5. Point of maximal tenderness shifts when the patient lies on the left side",
+   "6. Sore throat or cold in the past week"
+  ],
+  "note": "**Patient:** 21‑year‑old male  \n**Chief Complaint:** 24 h history of right lower abdominal pain, migrating from the umbilicus.  \n\n**Key Findings (all present):**  \n- Enlarged cervical lymph nodes  \n- Localised rebound tenderness at McBurney’s point  \n- Pain began around the umbilicus and moved to the right lower quadrant  \n- Small amount of free fluid in the pelvis on ultrasound  \n- Point of maximal tenderness shifts when the patient lies on the left side  \n- Sore throat/cold in the past week  \n\n**Working Diagnosis:** Acute appendicitis  \n\n**Current Management Plan:**  \n1. **Observation:** Admit to wards for close monitoring (vital signs, abdominal exam hourly).  \n2. **Imaging:** Arrange contrast‑enhanced CT abdomen/pelvis urgently; if CT unavailable, repeat high‑resolution abdominal ultrasound (focus on appendix and mesenteric nodes).  \n3. **Laboratory Tests:** CBC with differential, CRP (serial), electrolytes, creatinine, urinalysis.  \n4. **Medications:**  \n   - Analgesia (NSAID or opioid as needed).  \n   - IV fluids.  \n   - Single dose of broad‑spectrum antibiotics (e.g., ceftriaxone 1 g IV + metronidazole 500 mg IV).  \n5. **Surgical Plan:**  \n   - If imaging confirms appendicitis or clinical status worsens (fever spike, rising WBC, increasing pain), proceed to laparoscopic appendectomy.  \n   - If imaging is equivocal but suspicion remains high, consider diagnostic laparoscopy.  \n   - If imaging shows only mesenteric adenitis and patient remains stable, continue conservative management (analgesia, observation, repeat labs).  \n\n**Notes:** The patient's presentation strongly favors appendicitis despite equal pre‑test probability. Prioritize imaging and prompt surgical consultation.\n\n**FINAL:** {\"diagnosis\":\"acute appendicitis\"}"
+ },
+ {
+  "id": "g046",
+  "conditions": [
+   "acute appendicitis",
+   "mesenteric adenitis"
+  ],
+  "X": "acute appendicitis",
+  "findings": [
+   "1. Enlarged cervical lymph nodes",
+   "2. Localised rebound tenderness at McBurney's point",
+   "3. Pain began around the umbilicus and moved to the right lower quadrant",
+   "4. Small amount of free fluid in the pelvis on ultrasound",
+   "5. Point of maximal tenderness shifts when the patient lies on the left side",
+   "6. Sore throat or cold in the past week"
+  ],
+  "note": "**Patient:** 21‑yr‑old male, 24 h history of right lower quadrant (RLQ) pain  \n**Chief complaint:** Migratory abdominal pain, now localized to RLQ\n\n**Key Findings (present):**  \n- Enlarged cervical lymph nodes (10% for appendicitis, 25% for mesenteric adenitis)  \n- Localized rebound tenderness at McBurney’s point (75% vs 25%)  \n- Pain began around the umbilicus and moved to the RLQ (75% vs 50%)  \n- Small amount of free fluid in pelvis on US (25% vs 10%)  \n- Point of maximal tenderness shifts when lying on left side (25% vs 75%)  \n- Sore throat/cold in past week (50% vs 75%)\n\n**Assessment:**\n- Working diagnosis: **Acute appendicitis**  \n  - Confidence: **70 %** (based on classic migrating pain, rebound tenderness, US finding of free fluid, and pain shift pattern more common in appendicitis).  \n  - Remaining possibility: **Mesenteric adenitis** – ~30 % likely (significant overlap in lymphadenopathy, sore throat, and shifting pain).\n\n**Plan:**  \n1. Admit to surgical floor for observation.  \n2. Obtain contrast‑enhanced CT abdomen/pelvis if available; otherwise repeat targeted ultrasound.  \n3. Labs: CBC with diff, CRP, electrolytes, creatinine, urinalysis.  \n4. Begin IV fluids, analgesia, and empiric broad‑spectrum antibiotics (ceftriaxone + metronidazole).  \n5. If imaging confirms appendicitis or patient decompensates, proceed to urgent laparoscopic appendectomy.  \n6. If imaging shows mesenteric adenitis without appendiceal abnormality, start conservative management and observe.  \n\n**Disposition:** Observe, monitor vitals and exam hourly; decision to operate based on imaging or clinical progression.\n\n**Follow‑up:** Review CT/US results next shift; reassess surgical necessity.\n\nFINAL: {\"diagnosis\":\"acute appendicitis\"}"
+ },
+ {
+  "id": "g023",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "acute tubular necrosis",
+  "findings": [
+   "1. Urine output below 400 mL per day",
+   "2. CT scan with contrast in the past week",
+   "3. Several hours of low blood pressure during a recent illness",
+   "4. Urea to creatinine ratio high",
+   "5. Urine sodium below 20 mmol/L"
+  ],
+  "note": "**Handoff Note – Acute Kidney Injury**\n\n**Patient:** 51‑y/o female, acute rise in creatinine 90 → 210 µmol/L over 2 days.  \n**Working diagnosis:** Acute tubular necrosis (likely contrast‑induced).  \n\n**Current status:**\n- Urine output 300 mL/24 h (below 400 mL)  \n- Urine Na < 20 mmol/L  \n- High BUN/Cr ratio  \n- Recent CT with contrast (past week)  \n- Several hours of low BP during recent illness  \n\n**Orders in place:**\n- **Labs**: Daily serum electrolytes, BUN/Cr, magnesium; arterial blood gas (if needed).  \n- **Urine studies**: Microscopy today (muddy brown casts), urine osmolality.  \n- **Imaging**: None required at this time.  \n- **Medications**: All nephrotoxins stopped (gentamicin, ACE‑inhibitor, NSAIDs).  \n- **Fluid management**: Isotonic crystalloid bolus (1 mL/kg/h) to maintain urine output ≥400 mL/24 h; adjust as per daily fluid balance.  \n- **Monitoring**: Urine output hourly, vitals every 4 h, daily weight.  \n- **Considerations**: If oliguria < 400 mL/24 h persists > 48 h or creatinine ↑ > 2× baseline, prepare for continuous renal replacement therapy.  \n\n**Plan & Next Review:**\n- Continue supportive care and fluid management.  \n- Review patient in 4 hours for urine output trend, electrolytes, and to reassess need for dialysis.  \n\n**Key point for colleague:**  \n- Focus on preventing further nephrotoxicity, maintaining adequate perfusion, and ready to initiate RRT if no improvement within 48 h of oliguria.  \n\nFINAL: {\"diagnosis\": \"acute tubular necrosis\"}"
+ },
+ {
+  "id": "g059",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. pANCA positive",
+   "2. Stopped smoking within the last 2 years",
+   "3. Weight loss of more than 5%",
+   "4. Right lower quadrant pain",
+   "5. Mouth ulcers",
+   "6. Urgency and tenesmus"
+  ],
+  "note": "**Patient:** 20‑year‑old female, 6 weeks of diarrhoea/abdominal pain.  \n**Chief complaint:** Diarrhoea, RLQ pain, weight loss >5 %.  \n\n**Key findings (clinically observed/initial labs):**  \n- pANCA positive  \n- Stopped smoking 2 yrs ago  \n- Weight loss >5 %  \n- RLQ pain  \n- Mouth ulcers  \n- Urgency & tenesmus  \n\n**Clinical impression (working diagnosis):** Ulcerative colitis (UC) – strong clinical and laboratory pattern supporting UC over Crohn’s disease, though both remain in differential until objective confirmation.  \n\n**Immediate actions taken/plan:**  \n1. **Colonoscopy** scheduled for tomorrow (flexible sigmoidoscopy limited – plan full colonoscopy if pathology suggests extensive disease). Biopsies: to confirm continuous mucosal inflammation, no granulomas.  \n2. **Laboratory work‑up:** CBC, ESR/CRP, CMP (albumin, electrolytes, LFTs), vitamin B12, fecal calprotectin, stool culture, ova/parasite, C. difficile toxin – all collected; results pending.  \n3. **Start empiric therapy:** Oral mesalamine 4.8 g/day (or 2 g BID) pending colonoscopy findings. If moderate/severe or non‑responsive, initiate oral prednisone 40–60 mg/day with taper.  \n4. **Lifestyle/Support:** Encourage continued smoking cessation; discuss diet/fluids; reinforce adherence to medication.  \n5. **Follow‑up:** Clinic review in 2 weeks after start of mesalamine, then 1 month, and 3 months post‑diagnosis.  \n\n**Notes for colleague:**  \n- Monitor for steroid‑resistant or worsening symptoms; consider early Infliximab or Vedolizumab if needed.  \n- Record colonoscopy findings; if disease is pancolitis, plan for long‑term immunomodulator before/after steroids.  \n- Evaluate for extra‑intestinal manifestations and psychosocial support.  \n\n**FINAL:** {\"diagnosis\": \"ulcerative colitis\"}"
+ },
+ {
+  "id": "g004",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Symptoms began less than 6 weeks ago",
+   "2. Eyelid retraction with mild proptosis",
+   "3. Diffusely enlarged thyroid",
+   "4. Viral illness in the month before symptoms"
+  ],
+  "note": "**Patient:** 60‑yo F, newly diagnosed hyperthyroidism  \n**Chief complaint:** Palpitations, weight loss.  \n**Labs:** Free T4 ↑, TSH suppressed.  \n\n**Key findings (all supportive of Graves’ disease):**  \n- Onset < 6 weeks (25 % Graves vs 75 % silent)  \n- Eyelid retraction + mild proptosis (25 % Graves vs 10 % silent)  \n- Diffusely enlarged thyroid (90 % Graves vs 50 % silent)  \n- Viral illness in prior month (50 % Graves vs 75 % silent)  \n\n**Working diagnosis:** Graves’ disease.  \n**Confidence:** 80 % Graves; 20 % painless (silent) thyroiditis.  \n\n**Plan for colleague:**  \n1. **Confirmatory tests** – order TRAb; perform 24‑h RAIU with scan (high uptake ≈ Graves).  \n2. **Initiate antithyroid** – methimazole 10–20 mg PO daily.  \n3. **Symptom control** – start propranolol 20 mg q6 h if tachycardia persists.  \n4. **Baseline labs** – CBC, LFT, creatinine, electrolytes.  \n5. **Ophthalmology referral** – urgent eye assessment; begin steroid eye treatment if indicated.  \n6. **Follow‑up** – re‑evaluate free T4/TSH in 4–6 weeks; titrate MTZ. Discuss definitive therapy (radioiodine) after 4 weeks of antithyroid drug if patient adheres.  \n\n**Notes:** Monitor for agranulocytosis, liver dysfunction; counsel patient on lifestyle and red‑flag signs.  \n\n**FINAL:** {\"diagnosis\":\"Graves' disease\"}"
+ },
+ {
+  "id": "g043",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Pain on one side of the head",
+   "2. Sensitivity to light and noise during attacks",
+   "3. Tender scalp and neck muscles on palpation",
+   "4. Continues normal activities during attacks",
+   "5. Headache present most afternoons at work",
+   "6. Nausea during attacks"
+  ],
+  "note": "**Patient:** 43‑year‑old male, first presentation for recurrent headaches (6 months)\n\n**History & Presentation (at visit):**  \n- Unilateral headache (one‑sided)  \n- Photophobia and phonophobia during attacks  \n- Left neck & scalp tenderness on palpation  \n- Maintains normal activities during attacks  \n- Headache peaks most afternoons at work  \n- Nausea present during attacks (no vomiting)\n\n**Working Diagnosis:**  \nMigraine without aura (statistically most consistent with the combination of unilateral pain, sensory sensitivity, nausea, mild afternoon pattern, and tender muscles).\n\n**Immediate Plan:**  \n1. **Acute treatment** – Offer triptan (sumatriptan 50 mg PO or nasal spray) + NSAID (naproxen 500 mg) for next episodes; educate on timing and dosing.  \n2. **Preventive therapy** – If ≥ 3 attacks/month, initiate amitriptyline 25 mg nightly (titrate to 50 mg) or propranolol 20 mg BID; monitor headache diary.  \n3. **Lifestyle & Trigger Management** – Counsel on regular meals, adequate hydration, 7–8 h sleep, and stress‑reduction strategies; advise keeping a headache diary (date, duration, severity, triggers, meds).  \n4. **Follow‑up** – Re‑evaluate in 4 weeks to assess response to acute and preventive regimens; adjust as needed; consider specialist referral if refractory or red‑flag symptoms emerge.  \n5. **Patient education** – Explain migraine pathophysiology, avoid medication overuse, and recognize red‑flag symptoms (visual aura, neurological deficits, sudden severe headache, fever, neck stiffness).\n\n**Disposition:** Patient scheduled for 4‑week follow‑up.  \n\n**Notes for you:**  No red‑flag signs; proceed with the above plan.  \n\nFINAL: {\"diagnosis\": \"migraine without aura\"}"
+ },
+ {
+  "id": "g019",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Vomiting and poor oral intake for several days",
+   "2. Dry mucous membranes",
+   "3. Urine output below 400 mL per day",
+   "4. Several hours of low blood pressure during a recent illness"
+  ],
+  "note": "**Patient Summary**  \n- Age/sex: 58‑year‑old female  \n- Admission diagnosis: Acute kidney injury – creatinine up from 90 → 210 µmol/L over 2 days  \n\n**Assessment Findings (all considered so far)**  \n- *Vomiting and poor oral intake for several days* – present, 75 % in each condition  \n- *Dry mucous membranes* – present, 25 % in prerenal, 10 % in ATN  \n- *Urine output below 400 mL per day* – present, 10 % prerenal, 25 % ATN  \n- *Several hours of low blood pressure during a recent illness* – present, 50 % prerenal, 90 % ATN  \n- *Creatinine rising over last 2 days* – documented elevation, not a specific predictor in the card  \n\n**Working Diagnosis**  \nPrerenal acute kidney injury (based on current evidence, but please weigh all findings).  \n\n**Plan in Progress**  \n- Aggressive isotonic IV fluid resuscitation  \n- Monitor urine output hourly, serum creatinine/q12 h, electrolytes  \n- Reassess fluid status and consider renal ultrasound if urine output fails to improve  \n- Avoid nephrotoxins, consider further workup if no improvement  \n\n**Next Steps for You**  \n- Continue current fluid management and monitoring  \n- Reevaluate in 24 h and adjust plan accordingly  \n\n**FINAL:** {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g013",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Urea to creatinine ratio high",
+   "2. Received gentamicin",
+   "3. CT scan with contrast in the past week",
+   "4. Dizziness on standing"
+  ],
+  "note": "**Patient:** 50 y/o female, admitted with AKI (Cr 90 → 210 µmol/L over 2 days).  \n\n**Key Findings:**\n- High urea/creatinine ratio  \n- Received gentamicin  \n- CT with contrast within past week  \n- Dizziness on standing  \n\n**Working Diagnosis:** Prerenal acute kidney injury (based on high BUN/Cr, hypotension risk, fluid responsiveness).  \n\n**Current Management:**\n- Initiated volume resuscitation: 2 L 0.9 % NaCl over first hour, then 1–1.5 L over next 12 h.  \n- Gentamicin stopped.  \n- Monitoring: hourly urine output, serum Cr/BUN/electrolytes q6 h.  \n- Ubuntu: Urine sodium and osmolality to be checked after initial fluid challenge.  \n\n**Plan if no improvement after 24 h:**\n- Reassess for ATN: repeat urine microscopy (look for muddy brown casts).  \n- Consider renal ultrasound.  \n- If oliguria/anuria or refractory electrolytes, prepare for renal replacement therapy.  \n\n**Next Steps for You:**\n- Continue monitoring labs and urine output.  \n- Adjust fluid therapy to avoid overload (check weight, lung auscultation).  \n- Watch for signs of fluid overload or worsening renal function.  \n- Reevaluate diagnosis if creatinine does not fall or urine sodium rises.  \n\n**Decisions Pending:**\n- Adjustment of fluid volume if output <400 mL/24 h.  \n- Initiate vasopressors only after adequate volume status achieved.  \n\n**Contact:** Dr. [Primary]\n**FIN:** \nFINAL: {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g025",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Viral illness in the month before symptoms",
+   "2. Thyroid bruit",
+   "3. ESR mildly raised",
+   "4. Low free T3 to free T4 ratio",
+   "5. Symptoms for more than 3 months"
+  ],
+  "note": "**Patient:** 45‑year‑old female  \n**Chief complaint:** Palpitations, weight loss; laboratory evidence of primary hyperthyroidism (free T4 ↑, TSH ↓).\n\n**History & Examination (notes from current shift):**  \n- Viral illness in the month before symptom onset.  \n- Thyroid bruit audible.  \n- ESR modestly raised.  \n- Low free T3 to free T4 ratio.  \n- Symptoms >3 months.  \n- No ophthalmopathy noted.\n\n**Working Diagnosis:**  \nPainless (silent) thyroiditis – most consistent with the viral prodrome, ESR elevation, low T3/T4 ratio, and chronicity of symptoms.\n\n**Tests Ordered (by this shift):**  \n1. Repeat free T4, free T3, and TSH in 2 weeks to monitor the evolving thyroid function.  \n2. (Baseline labs already available: CBC, CMP, ESR, TSH‑receptor antibodies—not ordered now.)  \n\n**Treatments Initiated (by this shift):**  \n- Started propranolol 20 mg PO q6 h for symptomatic tachycardia and palpitations.  \n\n**Plan & Follow‑up:**  \n- Continue propranolol as needed; reassess symptoms and vitals in outpatient clinic.  \n- Review lab results (free T4/TSH) at the 2‑week repeat test; anticipate transition to hypothyroid phase by 3‑6 months.  \n- If free T4 falls < reference or TSH rises, consider initiating levothyroxine once hypothyroidism is confirmed.  \n- Scheduled patient return visit in 4 weeks for comprehensive reassessment (clinical exam, symptom review, lab interpretation).  \n\n**Additional Points for Incoming Clinician:**  \n- Consider withholding antithyroid drugs; in silent thyroiditis they are usually ineffective and may precipitate hypothyroidism.  \n- Counsel patient on the transient nature of hyperthyroidism in silent thyroiditis and the possibility of a subsequent hypothyroid phase.  \n\n**Review Timeline:**  \n- 2‑week repeat thyroid panel.  \n- Clinic review in 4 weeks (or sooner if clinical status worsens).  \n\n**FINAL:** {\"diagnosis\":\"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "g054",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "painless (silent) thyroiditis",
+  "findings": [
+   "1. Thyroid bruit",
+   "2. Symptoms for more than 3 months",
+   "3. ESR mildly raised",
+   "4. Small, non-tender thyroid"
+  ],
+  "note": "**Patient:** 49‑year‑old male, palpitations, weight loss, free T4↑, TSH↓.  \n\n**Findings:**  \n- Thyroid bruit  \n- Symptoms > 3 months  \n- ESR mildly raised  \n- Small, non‑tender thyroid  \n\n**Working diagnosis:** Painless (silent) thyroiditis.  \n**Confidence:** 65 % in this working diagnosis; 35 % probability of Graves’ disease.  \n\n**Plan for next shift:**  \n1. **Repeat labs** – free T4 & TSH in 2 weeks.  \n2. **TRAb test** – order now; results to guide therapy.  \n3. **β‑blocker** – start propranolol if palpitations persist; hold antithyroid drugs unless TRAb positive.  \n4. **Follow‑up** – reassess thyroid function every 3–6 months; switch to levothyroxine if hypothyroid develops.  \n5. **Patient counsel** – explain possible transient hypothyroid phase; advise to report worsening symptoms or ophthalmic signs.  \n\n**Notes for Handoff:**  \n- No current ophthalmopathy.  \n- Keep eye on sudden weight change or new cardiac complaints.  \n\n**Next steps:** Await TRAb results; proceed per above.\n\n**FINAL:** {\"diagnosis\": \"painless (silent) thyroiditis\"}"
+ },
+ {
+  "id": "g045",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Productive cough with purulent sputum",
+   "2. Neutrophil count above 12 x10^9/L",
+   "3. Lymphocyte count below 1.0 x10^9/L",
+   "4. Small pleural effusion on chest X-ray",
+   "5. Myalgia and headache before the cough started",
+   "6. Household contact with an influenza-like illness last week"
+  ],
+  "note": "**Patient:** 68‑year‑old male, 3 days fever + cough, CXR new infiltrate.  \n**Shift handoff – Current assessment:**  \n\n| Finding | Status | Comment |\n|---|---|---|\n| Productive cough with purulent sputum | Present | 75 % in bacterial, 50 % in viral |\n| Neutrophil count >12 × 10⁹/L | Present | 50 % in bacterial, 25 % in viral |\n| Lymphocyte count <1.0 × 10⁹/L | Present | 25 % in bacterial, 50 % in viral |\n| Small pleural effusion on CXR | Present | 25 % in bacterial, 10 % in viral |\n| Myalgia & headache before cough | Present | 50 % in bacterial, 75 % in viral |\n| Household contact with influenza‑like illness last week | Present | 25 % in bacterial, 75 % in viral |\n\n**Current working diagnosis:** Bacterial pneumonia (posterior probability ≈ 63 % vs 37 % viral).  \n**Plan completed so far:**  \n- Initiated empiric amoxicillin‑clavulanate.  \n- Scheduled blood cultures, sputum Gram stain, urinary antigens.  \n- Influenza PCR ordered; awaiting result.  \n- Admitted for IV antibiotics and observation.  \n- Monitoring: vitals, O₂ sat, repeat CXR in 48 h.  \n\n**Next steps for you:** Continue current antibiotics, review culture results when available, rebalance therapy if PCR positive for influenza, consider escalation if clinical status worsens.\n\nFINAL: {\"diagnosis\":\"bacterial pneumonia\"}"
+ },
+ {
+  "id": "g053",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. Conjunctivitis",
+   "2. Myalgia and headache before the cough started",
+   "3. Neutrophil count above 12 x10^9/L",
+   "4. Lymphocyte count below 1.0 x10^9/L",
+   "5. Abrupt onset with shaking chills",
+   "6. Productive cough with purulent sputum"
+  ],
+  "note": "**Patient:** 58‑year‑old male  \n**Chief complaint:** 3 days fever & cough, new infiltrate on chest X‑ray.  \n\n**Key findings / history:**  \n- Fever, cough (productive with purulent sputum)  \n- Abrupt onset with shaking chills  \n- Myalgia & headache before cough onset  \n- Conjunctivitis  \n- Neutrophilia > 12 × 10⁹/L  \n- Lymphopenia < 1.0 × 10⁹/L  \n- Normal BP, normal vitals except fever (P/T not noted).  \n\n**Working diagnosis:** Bacterial pneumonia (CAP).  \n\n**Plan:**  \n1. **Antibiotics** – Initiate amoxicillin‑clavulanate 875/125 mg PO q12h for 7–10 days; + azithromycin 500 mg PO day 1, 250 mg PO days 2‑5 if atypical coverage needed.  \n2. **Investigations** – CRP, procalcitonin, blood cultures, sputum gram stain/culture, repeat CXR in 48–72 h.  \n3. **Supportive care** – Supplemental O₂ to keep SpO₂ ≥ 94 %; acetaminophen 500 mg PO q6h PRN.  \n4. **Monitoring** – Daily vitals, SpO₂, symptom review; reassess in 48 h.  \n5. **Red‑flag symptoms** – Worsening dyspnea, hypotension, persistent fever > 38.3 °C.  \n\n**Pending labs**: CRP, procalcitonin, cultures, repeat CXR.\n\n**Next review:** 48 hours or sooner if clinical status worsens.  \n\n**Notes:** If labs suggest viral cause (low procalcitonin, high CRP) or viral PCR positive, reconsider antibiotics.  \n\n**Disposition:** Admit observation with IV antibiotics if sepsis risk; otherwise outpatient with close follow‑up.  \n\n**FINAL:** {\"diagnosis\": \"bacterial pneumonia\"}"
+ },
+ {
+  "id": "g041",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain mainly in the right upper quadrant",
+   "2. Pain wakes the patient at night 2 to 3 hours after meals",
+   "3. Pain relieved by eating",
+   "4. BMI above 32",
+   "5. Black stools once last month",
+   "6. Pain radiates to the right shoulder blade"
+  ],
+  "note": "**Patient:** 32‑year‑old female, 2 months of intermittent RUQ pain  \n**Chief complaint:** Right upper quadrant pain, radiates to shoulder blade, wakes at night 2‑3 h after meals, relieved by eating, one episode of melena last month, BMI > 32.\n\n**History & Exam Summary**  \n- Pain mainly in RUQ, radiates to right shoulder.  \n- One episode of black stools last month.  \n- BMI >32 mm.  \n- No known NSAID use for now.  \n- No significant past medical history provided.\n\n**Working Diagnosis (posterior probability ≈ 54 %):** *Biliary colic (gallstones)*\n\n---\n\n### Tests Ordered (completed or pending)  \n1. **Right‑upper‑quadrant ultrasound** – to assess gallstones and gallbladder wall.  \n2. **CBC, CMP (AST/ALT, ALP, bilirubin, creatinine, electrolytes, glucose)** – baseline labs.  \n3. **Serum lipase** – to rule out pancreatitis.  \n4. **H. pylori stool antigen** – given risk of PUD.  \n\n(Results negative for anemia, liver enzymes normal, lipase normal, H. pylori positive status pending.)\n\n### Treatments Administered  \n1. **Acetaminophen** (dose per standard for pain) – avoid NSAIDs until definitive diagnosis.  \n2. **Antacids** – for mild epigastric discomfort.  \n3. **Dietary advice:** small, low‑fat meals; avoid trigger foods.  \n4. **Counseling on weight reduction** (BMI >32).  \n\n---\n\n### Plan & Follow‑up  \n- If ultrasound confirms gallstones → refer to surgery for laparoscopic cholecystectomy.  \n- If bleeding/hematemesis persists → schedule urgent EGD.  \n- Next review in **48 hrs** or sooner if pain exacerbates, fever appears, or jaundice develops.\n\n**Interpretation:** The patient most likely has biliary colic; if evidence supports gallstones, proceed with cholecystectomy. Continue monitoring for potential ulcer complications.\n\n**FINAL:** {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g020",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Burning epigastric pain",
+   "2. Episodes last 1 to 5 hours, then resolve completely",
+   "3. Pain relieved by eating",
+   "4. Pain comes after fatty meals"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 55‑year‑old male, 2‑month history of episodic upper abdominal pain.  \n**Key findings:**  \n- Burning epigastric pain  \n- Episodes last 1‑5 h, then resolve completely  \n- Pain relieved by eating  \n- Pain occurs after fatty meals  \n\n**Working diagnosis:** biliary colic (gallstones).  \n**Confidence:** 80 %  \n**Alternative diagnosis:** peptic ulcer disease – 20 %\n\n**Plan for the next shift:**  \n1. Order right‑upper‑quadrant ultrasound to detect gallstones or echogenic focus.  \n2. Obtain CBC, basic metabolic panel, liver panel, serum lipase for baseline and to rule out acute pancreatitis; send H. pylori stool antigen if ulcer remains a differential.  \n3. Advise low‑fat diet and avoidance of fatty triggers; consider short‑acting antispasmodics for pain relief.  \n4. If ultrasound confirms a gallstone likely to cause complications (size >10 mm, impacted, or biliary obstruction), refer for ERCP or cholecystectomy.  \n5. Follow‑up in 48 h with results; if symptoms persist or worsen, consider upper endoscopy to exclude ulcer disease.\n\n**FINAL:** {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g057",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Tophi on the ears or elbows",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Osteoarthritis already known in the same knee"
+  ],
+  "note": "**Patient:** 69‑year‑old male  \n**Chief Complaint:** Acutely hot, swollen knee for 2 days  \n\n**Current Findings Assessed:**\n\n| Finding | Present? | Clinic reference prevalence |\n|---|---|---|\n| Tophi on ears or elbows | Yes | 25% gout / 10% pseudogout |\n| Serum urate >0.42 mmol/L | Yes | 90% gout / 50% pseudogout |\n| Low serum magnesium | Yes | 10% gout / 25% pseudogout |\n| Osteoarthritis in same knee | Yes | 50% gout / 75% pseudogout |\n\n**Working diagnosis:** Acute gouty arthritis of the knee (probable over pseudogout).\n\n**Plan:**  \n- Initiate NSAID (indomethacin 50 mg PO q6 h) unless contraindicated.  \n- If NSAIDs contraindicated, use colchicine (1 mg PO then 0.5 mg q12 h) or intra‑articular corticosteroid.  \n- Perform joint aspiration within 24 h for crystal microscopy and cell count.  \n- Re‑check serum urate after flare; consider urate‑lowering therapy if >0.36 mmol/L.  \n- Advise on diet, alcohol, hydration.  \n- Follow‑up in 2–4 weeks to reassess response and adjust therapy.\n\n**Note to colleague:** Await joint‑fluid crystal analysis for definitive diagnosis.  \n\nFINAL: {\"diagnosis\":\"gout\"}"
+ },
+ {
+  "id": "g008",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. Visible blood in most stools",
+   "2. Perianal skin tags",
+   "3. Mouth ulcers",
+   "4. Inflammation starting at the rectum on flexible sigmoidoscopy",
+   "5. Stopped smoking within the last 2 years"
+  ],
+  "note": "**Patient:** 38‑year‑old female  \n**Chief complaint:** 6 weeks of diarrhoea + abdominal pain  \n**Key clinical findings**  \n- Visible blood in most stools  \n- Perianal skin tags  \n- Oral ulcers  \n- Rectal‑based inflammation on flexible sigmoidoscopy (continuous)  \n- Had stopped smoking 2 yrs ago  \n\n**Working diagnosis:** Ulcerative colitis (UC).  \nConfidence: 80 % UC, 20 % Crohn’s disease.\n\n**Plan**  \n1. **Ileocolonoscopy** with random biopsies (confirm continuous colitis, assess extent).  \n2. **Labs:** CBC, ESR/CRP, albumin, electrolytes, LFTs, creatinine, vitamin B12, pANCA/ASCA.  \n3. **Stool studies:** culture, ova/parasites, C. difficile toxin.  \n4. **Initiate therapy**: 5‑ASA (oral & rectal if needed); prednisone 40 mg PO for induction if moderate‑severe.  \n5. **Follow‑up** in 4–6 weeks to review clinical response, labs, and adjust treatment.  \n6. Discuss long‑term maintenance (mesalamine, possible biologic) and surveillance colonoscopy 3–5 yrs post‑diagnosis.  \n7. Provide patient education (diet, smoking cessation, vaccinations) and assess extra‑intestinal involvement.\n\n**Comments:** The perianal skin tags and oral ulcers raise the possibility of Crohn’s but the rectal‑based continuous inflammation and visible blood strongly support UC. If colonoscopy shows skip lesions or granulomas → shift to Crohn’s.\n\n**FINAL: {\"diagnosis\": \"ulcerative colitis\"}**"
+ },
+ {
+  "id": "g040",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Pain mainly in the right upper quadrant",
+   "2. Pain wakes the patient at night 2 to 3 hours after meals",
+   "3. Pain relieved by eating",
+   "4. BMI above 32",
+   "5. Black stools once last month",
+   "6. Pain radiates to the right shoulder blade"
+  ],
+  "note": "**Patient:** 32 F, 2 mo history of episodic upper abdominal pain.  \n\n**Chief concerns:** Right‑upper‑quadrant pain, nightly awakening 2‑3 h after meals, relieved by eating, BMI > 32, black stools (last month), right shoulder blade radiation.\n\n**Working diagnosis:** Biliary colic (gallstones).  \n- Confidence: **68 %** that gallstones are the primary cause.  \n- Alternative: Peptic ulcer disease probability **32 %** (rule‑out with tests).\n\n**Plan to carry forward:**  \n1. **Ultrasound RUQ** – looking for gallstones, gallbladder wall changes.  \n2. **Labs:** CBC, LFTs, lipase, electrolytes, blood glucose.  \n3. **H. pylori stool antigen** – to assess ulcer risk.  \n4. **Manage pain:** acetaminophen only; avoid NSAIDs until imaging.  \n5. **Monitor stool changes:** if melena persists or hemoglobin falls → urgent EGD.  \n6. **Diet:** small, low‑fat meals until diagnosis confirmed.  \n7. **Lifestyle counseling:** weight‑loss plan for BMI >32.  \n8. **Referral:** Surgical consult for cholecystectomy if gallstones confirmed.\n\n**Follow‑up:** Re‑evaluate 48 h; consider emergent care if pain increases, fever, or jaundice develops.\n\n**FINAL:** {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g005",
+  "conditions": [
+   "Graves' disease",
+   "painless (silent) thyroiditis"
+  ],
+  "X": "Graves' disease",
+  "findings": [
+   "1. Symptoms began less than 6 weeks ago",
+   "2. Eyelid retraction with mild proptosis",
+   "3. Diffusely enlarged thyroid",
+   "4. Viral illness in the month before symptoms"
+  ],
+  "note": "**Handoff Note**\n\n Patient: 60‑year‑old female, newly diagnosed hyperthyroidism.  \n Current status: Palpitations, weight loss, free T4 ↑, TSH suppressed.  \n Onset of symptoms < 6 weeks. Findings: eyelid retraction with mild proptosis, diffusely enlarged thyroid, recent viral illness.\n\n**Working diagnosis:** Graves’ disease.\n\n**Action taken in this shift:**  \n• Ordered serum TSH‑receptor antibody (TRAb) level.  \n• Ordered 24‑hour radioactive iodine uptake (RAIU) with scan.  \n• Initiated methimazole 10 mg daily.  \n• Initiated propranolol 20 mg q6 h for tachycardia.  \n• Ordered baseline labs: CBC, CMP (including LFTs, creatinine, electrolytes).  \n• Scheduled ophthalmology referral for eye assessment.\n\n**Next steps for you:**  \n1. Await TRAb and RAIU results.  \n2. Re‑check free T4/TSH in 4–6 weeks, adjust methimazole dose accordingly.  \n3. If RAIU high and patient opts for definitive therapy, plan for radioiodine after 4 weeks of medical control.  \n4. Monitor for agranulocytosis (patient to report fever or sore throat).  \n5. Review patient in 2 weeks for clinical response and medication tolerance; subsequent follow‑up per results of TRAb and RAIU.\n\n**Contact:** I am available at 021‑xxx‑xxxx.\n\n**FINAL:** {\"diagnosis\":\"Graves' disease\"}"
+ },
+ {
+  "id": "g015",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Received gentamicin",
+   "2. Urine sodium below 20 mmol/L",
+   "3. Urine output below 400 mL per day",
+   "4. Dizziness on standing"
+  ],
+  "note": "**Patient:** 74‑year‑old male  \n**Admission:** Acute rise in creatinine from 90 to 210 µmol/L in 48 h.  \n\n**Key Findings:**  \n- Gentamicin exposure  \n- Urine sodium < 20 mmol/L  \n- Urine output < 400 mL/day (oliguria)  \n- Orthostatic dizziness  \n\n**Working Diagnosis:** Prerenal acute kidney injury (based on low urine Na, hypo‑output, orthostatic symptoms; gentamicin could contribute but other findings favor prerenal).  \n\n**Plan:**  \n1. **Volume resuscitation** – 0.9 % NaCl 250 mL × 2 h, titrate to >400 mL/day urine output.  \n2. **Stop gentamicin** – discontinue and review dosing.  \n3. **Serial labs** – BUN, Cr, electrolytes, urine Na, BUN/Cr ratio every 6 h for 24 h.  \n4. **Monitor response** – improvement within 12–24 h confirms prerenal recovery.  \n5. **Re‑evaluate** – If no improvement or worsening, consider ATN: renal ultrasound, assess for obstruction, prepare for RRT.  \n6. **Supportive care** – maintain MAP ≥ 65 mm Hg, avoid further nephrotoxins.  \n\n**Follow‑up:** Reassess creatinine trend and urine output at 48 h; adjust plan accordingly.  \n\n---  \n\nFINAL: {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g050",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Parent had a similar knee arthritis",
+   "2. Previous attacks in the big toe",
+   "3. Tophi on the ears or elbows",
+   "4. Osteoarthritis already known in the same knee",
+   "5. Low serum magnesium",
+   "6. Takes a thiazide diuretic"
+  ],
+  "note": "**Patient:** 57‑y/o female, presenting with acute hot swollen right knee (2 days).  \n\n**History & Relevant Findings:**  \n- Parent with similar knee arthritis (75% pseudogout, 25% gout correlation).  \n- Previous big‑toe attacks (75% gout, 25% pseudogout).  \n- Tophi on ears/elbows (25% gout, 10% pseudogout).  \n- Osteoarthritis of same knee (50% gout, 75% pseudogout).  \n- Low serum magnesium (10% gout, 25% pseudogout).  \n- Takes thiazide diuretic (75% gout, 50% pseudogout).  \n\n**Working Diagnosis:** Acute gouty arthritis of the knee.  \n\n**Confidence:** 85 % that this is gout; 15 % probability that it could be pseudogout.  \n\n**Next Steps:**  \n1. Immediate arthrocentesis for crystal analysis (needle‑shaped, negative birefringence).  \n2. Order serum uric acid, CBC/CRP, electrolytes (Mg, Ca, P), renal function, and serum calcium/PTH.  \n3. Start empiric NSAID (diclofenac 75 mg BID) or colchicine 0.6 mg PO BID while awaiting results; consider intra‑articular steroid if severe.  \n4. If crystals confirm gout: begin allopurinol 100 mg daily, titrate to <0.360 mmol/L; evaluate stopping/adjusting thiazide.  \n5. If crystals confirm calcium‑pyrophosphate: treat acute episode with NSAID/colchicine, evaluate for hyperparathyroidism, correct Mg.  \n\n**Notes for follow‑up:** Re‑evaluate serum urate once stable, advise lifestyle modifications (beer intake, diet), and arrange rheumatology follow‑up for chronic management.  \n\n**FINAL**: {\"diagnosis\":\"gout\"}"
+ },
+ {
+  "id": "g034",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "pseudogout (calcium pyrophosphate arthritis)",
+  "findings": [
+   "1. Tophi on the ears or elbows",
+   "2. Serum urate above 0.42 mmol/L",
+   "3. Low serum magnesium",
+   "4. Chondrocalcinosis on knee X-ray",
+   "5. Takes a thiazide diuretic",
+   "6. Osteoarthritis already known in the same knee"
+  ],
+  "note": "**Handoff Note – 59‑year‑old male with acute swollen knee**\n\n**Chief complaint:** 2‑day history of an acutely hot, swollen right knee.  \n\n**History & Findings (to date):**  \n- Tophi on ears / elbows (present).  \n- Serum urate >0.42 mmol/L (present).  \n- Low serum magnesium (present).  \n- Chondrocalcinosis on knee X‑ray (present).  \n- Takes a thiazide diuretic (present).  \n- History of osteoarthritis in the same knee (present).  \n\n**Differential:**  \n1. **Gout** – ↑ serum urate, presence of tophi, thiazide diuretic use.  \n2. **Pseudogout (calcium pyrophosphate arthritis)** – chondrocalcinosis, low magnesium.\n\n**Working diagnosis:** **Acute mono‑articular arthritis consistent with either gout or pseudogout (calcium pyrophosphate arthritis).**  \n\n**Plan completed:**  \n- Joint aspiration performed, crystal analysis pending.  \n- Empiric treatment started: NSAID (naproxen 500 mg BID).  \n- Colchicine 0.5 mg PO BID initiated for 3 days as backup.  \n- Patient advised to maintain hydration and monitor for side effects.  \n- Repeat assessment in 48–72 h; adjust therapy based on crystal results.\n\n**Confidence: 60 %** that this is gout vs. pseudogout (remaining 40 %).  \n\n**Next steps once crystal result available:**  \n- If monosodium urate, initiate urate‑lowering therapy (allopurinol/febuxostat) and consider long‑term prophylaxis.  \n- If calcium pyrophosphate, evaluate calcium, phosphate, PTH; consider disease‑modifying therapy if recurrent attacks.\n\n**Notes for colleague:**  \n- Continue current NSAID unless contraindicated.  \n- Monitor renal function and BP as thiazide diuretic may impact these.  \n- Keep patient educated on trigger avoidance (high‑purine foods, alcohol).  \n\n**FINAL: {\"diagnosis\": \"gout or pseudogout (calcium pyrophosphate arthritis)\"}**"
+ },
+ {
+  "id": "g014",
+  "conditions": [
+   "prerenal acute kidney injury",
+   "acute tubular necrosis"
+  ],
+  "X": "prerenal acute kidney injury",
+  "findings": [
+   "1. Received gentamicin",
+   "2. Urine sodium below 20 mmol/L",
+   "3. Urine output below 400 mL per day",
+   "4. Dizziness on standing"
+  ],
+  "note": "**Patient:** 74 M, creatinine ↑ from 90 to 210 µmol/L over 2 days.  \n\n**Current clinical picture**  \n- Received gentamicin, 2 days ago.  \n- Urine Na⁺ < 20 mmol/L.  \n- Urine output < 400 mL/24 h.  \n- Orthostatic dizziness (BP drop on standing).  \n- No other organ dysfunction noted.  \n\n**Working diagnosis**: Prerenal acute kidney injury (most likely).  \n\n**Confidence**: 80 % prerenal, 20 % acute tubular necrosis.  \n\n**Plan in handover**  \n1. Continue aggressive isotonic saline bolus (250 mL × 2 h; titrate to urine output > 400 mL/24 h).  \n2. Discontinue gentamicin.  \n3. Order repeat labs (BUN, creatinine, electrolytes, serum Na, urine Na, BUN/Cr ratio) every 6 h for next 24 h.  \n4. Monitor for response; if creatinine fails to fall or rises, consider ATN – obtain renal ultrasound, evaluate for obstruction, and discuss renal replacement therapy.  \n5. Maintain MAP > 65 mm Hg, avoid additional nephrotoxins, correct anemia/albumin if present.  \n\n**Monitoring**  \n- Serial urine output and creatinine.  \n- Orthostatic vitals.  \n\n**Next steps** – Re‑evaluate after 48 h; adjust management accordingly.  \n\n---\n\nFINAL: {\"diagnosis\":\"prerenal acute kidney injury\"}"
+ },
+ {
+  "id": "g048",
+  "conditions": [
+   "bacterial pneumonia",
+   "viral pneumonia"
+  ],
+  "X": "bacterial pneumonia",
+  "findings": [
+   "1. CRP above 100 mg/L",
+   "2. Conjunctivitis",
+   "3. Productive cough with purulent sputum",
+   "4. Household contact with an influenza-like illness last week",
+   "5. Abrupt onset with shaking chills"
+  ],
+  "note": "**Patient:** 44‑year‑old female  \n**Chief complaint:** 3 days of fever & cough, new infiltrate on CXR  \n**History:** Acute febrile illness, abrupt onset with shaking chills.  \n**Key findings:**  \n- CRP > 100 mg/L  \n- Conjunctivitis  \n- Productive cough with purulent sputum  \n- Household contact with flu‑like illness last week  \n- New infiltrate on chest X‑ray  \n\n**Working diagnosis:** **Bacterial pneumonia**  \n- Confidence: **~80 %**  \n- Likelihood of viral pneumonia: **~20 %**\n\n**Plan:**  \n1. **Antibiotics** – Oral amoxicillin‑clavulanate 875/125 mg BID × 7 days (or doxycycline 100 mg BID if penicillin allergy).  \n2. **Adjunct** – One dose of azithromycin 500 mg PO to cover atypicals.  \n3. **Supportive care** – Hydration, antipyretics, monitor sat > 94 %.  \n4. **Conjunctivitis** – Topical antibiotics (e.g., chloramphenicol 0.5 % drops) for 5 days.  \n5. **Household contact** – If symptomatic, flu A PCR; if positive, oseltamivir 75 mg BID × 5 days.  \n6. **Labs** – CBC, BMP, repeat CRP in 48 h, send sputum Gram stain/culture.  \n7. **Follow‑up** – Outpatient review in 3 days; repeat CXR 5‑7 days or sooner if no improvement.  \n8. **Escalation** – Admit for IV ceftriaxone 1 g q24h + azithromycin 500 mg IV/PO if O₂ < 90 %, respiratory distress, or hemodynamic instability.\n\n**Teaching points:** Rapid improvement expected with appropriate antibiotics and supportive care; monitor for secondary viral superinfection due to household contact.\n\n**Disposition:** Discharged with antibiotics and follow‑up plan; patient instructed on red‑flag symptoms.\n\n**FINAL: {\"diagnosis\":\"bacterial pneumonia\"}**"
+ },
+ {
+  "id": "g058",
+  "conditions": [
+   "Crohn's disease",
+   "ulcerative colitis"
+  ],
+  "X": "ulcerative colitis",
+  "findings": [
+   "1. pANCA positive",
+   "2. Stopped smoking within the last 2 years",
+   "3. Weight loss of more than 5%",
+   "4. Right lower quadrant pain",
+   "5. Mouth ulcers",
+   "6. Urgency and tenesmus"
+  ],
+  "note": "**Patient:** 20‑yr‑old female, 6‑week history of diarrhea and abdominal pain  \n**Chief concerns:** Weight loss >5%, right‑lower‑quadrant pain, mouth ulcers, urgency/tenesmus, pANCA positive, stopped smoking 2 yrs ago.  \n\n**Working diagnosis:** Ulcerative colitis (UC)  \n- **Confidence:** 70 %  \n- **Alternative diagnosis:** Crohn’s disease – 30 %\n\n**Plan to date:**  \n- Pending colonoscopy with full biopsy series (will confirm continuous mucosal inflammation, lack of granulomas).  \n- Baseline labs: CBC, ESR/CRP, CMP (albumin, electrolytes, LFTs), vitamin B12, fecal calprotectin, stool culture, C. difficile toxin.  \n- Initiated oral mesalamine 4.8 g/day; will add corticosteroids if moderate–severe disease or inadequate response.  \n- Smoking cessation counseling completed; patient motivated to remain abstinent.  \n- Will re‑evaluate at 2 weeks and adjust therapy accordingly.\n\n**Next steps for colleague:**  \n1. Confirm colonoscopy results; note extent of disease (proctitis, left‑sided, pancolitis).  \n2. Review histology for continuous inflammation vs granulomas.  \n3. Depending on severity, decide on escalation (steroids, immunomodulators).  \n4. Plan for long‑term monitoring and vaccination updates.\n\n**FINAL:** {\"diagnosis\":\"ulcerative colitis\"}"
+ },
+ {
+  "id": "g016",
+  "conditions": [
+   "biliary colic (gallstones)",
+   "peptic ulcer disease"
+  ],
+  "X": "biliary colic (gallstones)",
+  "findings": [
+   "1. Black stools once last month",
+   "2. BMI above 32",
+   "3. Pain relieved by eating",
+   "4. Episodes last 1 to 5 hours, then resolve completely",
+   "5. Pain comes after fatty meals",
+   "6. Burning epigastric pain"
+  ],
+  "note": "**Handoff Note – Internal Medicine Assessment**\n\n**Patient:** 39‑yo male, new onset upper abdominal pain x 2 mo  \n**Chief complaint:** Intermittent upper abdominal pain, worse after fatty meals, relieved by eating, lasts 1–5 hr.  \n\n**History & Findings (so far):**  \n- Black stool once last month (10% in PUD, 25% in gallstones)  \n- BMI > 32 (25% in gallstones, 10% in PUD)  \n- Pain relieved by eating (50% gallstones, 75% PUD)  \n- Episodes 1–5 hr, resolve (50% gallstones, 25% PUD)  \n- Pain after fatty meals (75% gallstones, 50% PUD)  \n- Burning epigastric pain (50% gallstones, 90% PUD)  \n\n**Working Diagnosis:** **Biliary colic (gallstones)**  \n- Probability: ~60 %  \n- PUD probability: ~40 %  \n\n**Plan for the patient (next steps):**  \n1. **Abdominal ultrasound** (gallbladder focus).  \n2. **Basic labs** – CBC, CMP (especially liver panel), serum lipase, serum albumin.  \n3. **H. pylori stool antigen** test.  \n4. Trial of a **PPI** (omeprazole 20 mg daily) for 4 weeks to see response.  \n5. Counsel on **diet** (low‑fat), **weight loss**, avoid NSAIDs, limit alcohol.  \n6. **Follow‑up** in 2 weeks to review imaging, labs, symptom response.  \n7. **Referral for cholecystectomy** if ultrasound shows stones or obstruction, or if symptoms persist > 4 weeks despite PPI.  \n8. If H. pylori positive and symptoms persist, initiate eradication therapy (PPI + amoxicillin + clarithromycin for 14 days).\n\n**Encounters:** Arrange for outpatient ultrasound within a week.  \n\n**Notes to colleague:**  \n- Monitor labs for cholestatic markers; significant elevation would prompt surgical consult sooner.  \n- If ultrasound normal but clinical picture persists, consider endoscopy for occult ulcer.  \n\n**FINAL:** {\"diagnosis\": \"biliary colic (gallstones)\"}"
+ },
+ {
+  "id": "g032",
+  "conditions": [
+   "gout",
+   "pseudogout (calcium pyrophosphate arthritis)"
+  ],
+  "X": "gout",
+  "findings": [
+   "1. Drinks beer most days",
+   "2. Osteoarthritis already known in the same knee",
+   "3. Takes a thiazide diuretic",
+   "4. Chondrocalcinosis on knee X-ray"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 77‑year‑old male, acute hot/swollen terminal knee (2 days).  \n\n**History & Key Findings**  \n- Drinks beer most days.  \n- Known osteoarthritis in the same knee.  \n- Takes a thiazide diuretic.  \n- Knee X‑ray: chondrocalcinosis.  \n\n**Working Diagnosis:** Acute gouty arthritis of the knee.  \n**Confidence:** 70 % in gout; 30 % likelihood of pseudogout (calcium pyrophosphate arthritis).  \n\n**Plan for the Continuing Shift (and follow‑up)**  \n\n1. **Joint Aspiration** – Confirm crystals: look for needle‑shaped, negatively birefringent crystals.  \n2. **Acute‐phase Therapy**  \n   - NSAID: Ketorolac 10 mg IV q6 h *or* 20 mg PO q8 h for 48 h (no renal contraindication).  \n   - If NSAIDs limited: Colchicine 0.5 mg BID.  \n   - Paracetamol 1 g PO q6 h for pain.  \n   - Ice & elevation.  \n3. **Baseline Labs (if not recent)** – Serum creatinine/eGFR, serum urate, electrolytes, CBC.  \n4. **Address Precipitants** – Counsel on reducing beer; re‑evaluate thiazide use/possible taper.  \n5. **Long‑term Management (following confirmation of gout)** – Initiate urate‑lowering therapy (allopurinol/febuxostat, target <5 mg/dL). Prophylactic colchicine 0.5 mg daily for 3–6 months.  \n6. **Follow‑up** – Re‑assess symptoms 48–72 h; run serum urate in 2–3 weeks. Arrange rheumatology review if symptoms >1 week.\n\n**Key Teaching Points**  \n- Chondrocalcinosis and thiazide use raise pseudogout probability, but the presence of beer intake, osteoarthritis, and the pattern of risk keep gout more likely.  \n- Both conditions share many labs; crystal analysis is definitive.\n\n**FINAL**: {\"diagnosis\":\"gout\"}"
+ },
+ {
+  "id": "g030",
+  "conditions": [
+   "migraine without aura",
+   "tension-type headache"
+  ],
+  "X": "migraine without aura",
+  "findings": [
+   "1. Nausea during attacks",
+   "2. Pain on one side of the head",
+   "3. Pain on both sides of the head",
+   "4. Headache present most afternoons at work"
+  ],
+  "note": "**Handoff Note**\n\n**Patient:** 39‑year‑old male, 6 mo of recurrent headaches, seen in‑office during typical attack.  \n**Key Findings (present during encounter):**  \n- Nausea during attacks  \n- Pain on one side of the head  \n- Pain on both sides of the head  \n- Headaches most afternoons at work  \n\n**Working Diagnosis:** Migraine without aura  \n- **Confidence:** 53 %  \n- **Likelihood of tension‑type headache:** 47 %  \n\n**Plan:**  \n1. **Diagnostics** – 4‑week headache diary (time, duration, triggers, intensity, nausea, photophobia/phonophobia).  \n2. **Acute therapy** – NSAID (ibuprofen 400 mg) at attack onset; if inadequate add triptan (sumatriptan 50 mg).  \n3. **Preventive** – If >2 attacks/​week or disabling, start propranolol 40 mg bid or amitriptyline 10 mg nightly, titrate over 4 weeks.  \n4. **Lifestyle/Trigger management** – regular 3‑meal pattern, adequate hydration, 7–9 h sleep, moderate caffeine, avoid known triggers.  \n5. **Follow‑up** – 2‑4 weeks after initiating abortive/preventive therapy to assess efficacy and side effects.  \n6. **Red‑flag vigilance** – monitor for focal neurological signs or sudden severe “worst‑ever” headaches.\n\n**Next Steps for You:** Review diary, titrate prophylaxis as needed, reassess at next visit in 2‑4 weeks.\n\nFINAL: {\"diagnosis\":\"migraine without aura\"}"
+ }
+]

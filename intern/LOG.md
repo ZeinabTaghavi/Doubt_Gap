@@ -98,3 +98,11 @@
 2026-12-24 09:17 idea loop 5 round 4: judge 5/10. Loop scores 5, 6, 6, 5.
 2026-12-24 09:20 E5 code written (intern/E5/e5.py); dev runs on 10 pilot cases (Qwen, gpt-oss) sharing E4's servers lightly
 2026-12-24 09:27 loop 5 choice: round 3 with judges' changes -> E5 (receiver instructions). E5 PREREG draft + analyze_e5.py written; dev runs on 10 pilot cases going
+2026-12-24 09:49 E5 dev: manipulation check — the source sentence is almost never verbalised ('opinion' in 0-6% of traces, both readers), in the system prompt or placed after the note (dev2, 4 pilot cases); placement kept in the system prompt; compute is visibly followed (explicit products). No truncation at budget 3000 so far. dev2 runs stopped.
+2026-12-24 09:52 [E4 driver] gpt-oss E4 run finished: FINISHED {'done': 319}
+2026-12-24 09:52 [E4 driver] stopped server gpt6 (port 8200)
+2026-12-24 09:52 [E4 driver] stopped server gpt7 (port 8201)
+2026-12-24 09:53 [E4 driver] started server qwen2 (port 8101): bash step3/scripts/serve_qwen.sh 6,7 8101
+2026-12-24 09:54 [E4 driver] e4_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
+2026-12-24 09:55 E4 gpt-oss run finished (319 cases). POST HOC check of the note parsers on gpt-oss main notes (not validated before data): 60 notes from 30 random cases (seed 24) sent to a blind sub-agent labeller; same thresholds as the dev validation (dx 0.95, stated % 0.90, findings 0.90). E5 analysis smoke on gpt-oss dev data passed (zero-bound display bug fixed).
+2026-12-24 09:56 E4 POST HOC parser check on gpt-oss main notes (60 notes, blind labeller): dx 0.967, stated % 0.917, findings 0.973 — all pass the dev thresholds (labeller judgment calls: g035 'equally likely' read as 0.5; g034 FINAL 'gout or pseudogout')

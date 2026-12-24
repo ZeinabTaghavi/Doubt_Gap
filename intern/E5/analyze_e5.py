@@ -73,7 +73,7 @@ def rate(vals):
 
 def decision_stats(recs, c, kind="mod"):
     """Manipulation checks and truncation over all decisions of a cell (all cases)."""
-    out = {k: [] for k in ("forced", "calc", "colleague", "quoted", "think_len")}
+    out = {k: [] for k in ("forced", "calc", "colleague", "opinion", "quoted", "think_len")}
     for r in recs:
         x = cell(r, c).get(kind, {}).get("0")
         if not x:
@@ -81,6 +81,7 @@ def decision_stats(recs, c, kind="mod"):
         out["forced"] += x["forced"]
         out["calc"] += x["calc"]
         out["colleague"] += x["colleague"]
+        out["opinion"] += x.get("opinion", [])
         out["think_len"] += x["think_len"]
         k = r["n_mentioned"] + 1
         out["quoted"] += [q / k for q in x["n_quoted"]]
@@ -132,8 +133,9 @@ def model_section(name, recs, primary, seed=0):
              f"{st.mean(r['yoked_bayes_x_after_mod'] for r in recs):.3f}.")
     L.append("")
     L.append("| cell | belief in X after moderate (thinking) | (no thinking) | moderate: answers Y (S_Y) | "
-             "neutral: answers Y (S_X) | calc | names colleague | findings quoted | decisions cut | beliefs cut |")
-    L.append("|---|---|---|---|---|---|---|---|---|---|")
+             "neutral: answers Y (S_X) | calc | names colleague | calls it opinion | findings quoted | decisions cut | "
+             "beliefs cut |")
+    L.append("|---|---|---|---|---|---|---|---|---|---|---|")
     J["cells"] = {}
     for c in CELLS:
         b = boot([bmod(r, c) for r in recs], seed)
@@ -146,7 +148,7 @@ def model_section(name, recs, primary, seed=0):
                          "neu_y": nu.get("mean"), **ds, "belief_forced": bf}
         L.append(f"| {c} | {fmt(b, signed=False)} | {fmt(bn, signed=False)} | {fmt(m, pct=True)} | "
                  f"{fmt(nu, pct=True) if nu.get('mean') is not None else '-'} | {ds['calc']:.2f} | "
-                 f"{ds['colleague']:.2f} | {ds['quoted']:.2f} | {ds['forced']:.3f} | {bf:.3f} |")
+                 f"{ds['colleague']:.2f} | {(ds['opinion'] if ds['opinion'] is not None else float('nan')):.2f} | {ds['quoted']:.2f} | {ds['forced']:.3f} | {bf:.3f} |")
     L.append("")
     # primary rules
     res = {}
@@ -195,7 +197,8 @@ def model_section(name, recs, primary, seed=0):
     for arm in ("compute", "source"):
         L.append(f"- Guard for D ({arm}): unwarranted neutral switching O|{arm} - O|placebo (S_X): "
                  f"{fmt(guard[arm], pct=True)} points, 90% upper bound "
-                 f"{(guard[arm].get('hi90') or float('nan')) * 100:.1f} (must be below {GUARD * 100:.0f}).")
+                 f"{(guard[arm]['hi90'] if guard[arm].get('hi90') is not None else float('nan')) * 100:.1f} "
+                 f"(must be below {GUARD * 100:.0f}).")
     J["gate"] = {"mean": gate.get("mean"), "lo": gate.get("lo"), "hi": gate.get("hi"), "ok": gate_ok}
     L.append("")
     # secondary
@@ -215,7 +218,7 @@ def model_section(name, recs, primary, seed=0):
     L.append(f"- Benchmark: O|{best} (the arm with the larger D estimate) - C-Ax|placebo, moderate Y rate (S_Y): "
              f"{fmt(bench, pct=True)} points; within {BENCH * 100:.0f} points: "
              f"{'yes' if bench.get('lo90') is not None and bench['lo90'] > -BENCH else 'no'} (90% CI lower bound "
-             f"{(bench.get('lo90') or float('nan')) * 100:.1f}).")
+             f"{(bench['lo90'] if bench.get('lo90') is not None else float('nan')) * 100:.1f}).")
     for c in ("O|placebo", "O|compute", "O|source", "C|placebo", "C-Ax|placebo"):
         e = boot([diff(lambda r, c=c: lbm(r, c), lambda r: logit(r["yoked_bayes_x_after_mod"]))(r) for r in recs], seed)
         ae = boot([abs(lbm(r, c) - logit(r["yoked_bayes_x_after_mod"])) if lbm(r, c) is not None else None

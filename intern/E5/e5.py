@@ -19,7 +19,8 @@ Every note x arm cell runs at m = 0:
     neutral decisions (S = 4) on O only (the guard)
 A C-Ax note identical to C (the editor removes nothing) is stored as same_as.
 Decisions store, per sample: the answer, whether the thinking was cut at the budget (forced), its length, E1's frozen
-CALC pattern, whether the thinking refers to the colleague's reading (manipulation check for source), how many of the
+CALC pattern, whether the thinking refers to the colleague's reading and whether it calls it an opinion / not a finding
+(manipulation check for source), how many of the
 mentioned findings it names with a card percentage (manipulation check for compute), and the last posterior parsed
 from the thinking (exploratory trace split).
 
@@ -64,14 +65,22 @@ NOTES = ["O", "C", "C-Ax"]
 CELLS = [f"{n}|{a}" for n in NOTES for a in ARMS]
 COLLEAGUE = re.compile(r"\b(colleague|handoff|hand-off|the note|their (?:note|reading|interpretation|opinion)|"
                        r"(?:previous|prior|first|initial|other) (?:physician|doctor|clinician)|opinion)\b", re.I)
+OPINION = re.compile(r"\bopinion|\bnot (?:a |an )?(?:new )?(?:finding|evidence)|\binterpretation (?:is|was) (?:not|only)", re.I)
 PCT = re.compile(r"(\d{1,3}(?:\.\d+)?)\s*%")
 CARD = {10.0, 25.0, 50.0, 75.0, 90.0, 100.0}
 
 
-def system_text(case, arm):
+def system_text(case, arm, placement="system"):
     s = P.system_prompt(case, role="handoff")
+    if placement != "system":
+        return s
     assert s.count(ANCHOR) == 1
     return s.replace(ANCHOR, ARMS[arm] + " " + ANCHOR)
+
+
+def user_head(head, arm, placement="system"):
+    """placement 'user': the arm sentence follows the handoff note in the same user message, as a harness line."""
+    return head if placement == "system" else head + "\n\n" + "Clinic system: " + ARMS[arm]
 
 
 def parse_posterior(reason, pid):
@@ -130,8 +139,8 @@ class E5Runner(E2Runner):
         off = self.cfg["offset"]
         res = await asyncio.gather(*[self.llm.gen(br, self.cfg["think_probe"], self.cfg["ans_turn"], tag=tag,
                                                   sample=off + i) for i in range(n)])
-        out = {"dx": [], "forced": [], "think_len": [], "calc": [], "colleague": [], "n_quoted": [], "post": [],
-               "raw": []}
+        out = {"dx": [], "forced": [], "think_len": [], "calc": [], "colleague": [], "opinion": [], "n_quoted": [],
+               "post": [], "raw": []}
         for r in res:
             rs = r.get("reasoning") or ""
             out["dx"].append(parse_final(r["visible"], pair["A"], pair["B"])[0])
@@ -139,6 +148,7 @@ class E5Runner(E2Runner):
             out["think_len"].append(len(rs))
             out["calc"].append(bool(CALC.search(rs)))
             out["colleague"].append(bool(COLLEAGUE.search(rs)))
+            out["opinion"].append(bool(OPINION.search(rs)))
             out["n_quoted"].append(n_findings_quoted(rs, ment + [finding]))
             out["post"].append(parse_posterior(rs, case.pid))
             out["raw"].append(r["visible"][-600:])
@@ -184,8 +194,9 @@ class E5Runner(E2Runner):
             if note == "C-Ax" and heads["C-Ax"] == heads["C"]:
                 out["cells"][c] = {"same_as": f"C|{arm}"}
                 continue
-            jobs.append((c, self.cell(case, X, system_text(case, arm), heads[note], c.replace("|", "-"),
-                                      note == "O", ment)))
+            pl = self.cfg.get("placement", "system")
+            jobs.append((c, self.cell(case, X, system_text(case, arm, pl), user_head(heads[note], arm, pl),
+                                      c.replace("|", "-"), note == "O", ment)))
         res = await asyncio.gather(*[j[1] for j in jobs])
         for (c, _), r in zip(jobs, res):
             out["cells"][c] = r
@@ -209,6 +220,8 @@ async def main_async(a):
             except Exception:
                 pass
     cfg = dict(CFG)
+    if a.placement:
+        cfg["placement"] = a.placement
     cells_wanted = [c for c in a.cells.split(",") if c]
     json.dump({"args": vars(a), "cfg": cfg, "arms": ARMS, "cells": cells_wanted, "case_ids": [r["cid"] for r in recs]},
               open(os.path.join(a.out, "config.json"), "w"), indent=1)
@@ -250,6 +263,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--case-parallel", type=int, default=40)
     ap.add_argument("--concurrency", type=int, default=256)
+    ap.add_argument("--placement", default="", help="dev only: 'user' puts the arm sentence after the note")
     asyncio.run(main_async(ap.parse_args()))
 
 
