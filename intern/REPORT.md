@@ -4,12 +4,12 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E3 is running** (started 23 Dec 22:53; gpt-oss part done, Qwen part about 8 h more). **E4 is pre-registered and queued**: its driver starts by itself when E3 ends.
+- Current: **E4 is running** (started 24 Dec 08:46, by itself after E3; about 12–16 h). It asks what a harness should tell the first agent to write in a handoff note.
 - Since the last update:
-  - E1 and E2 are written up (main table below). E1 outcome STOP; in Qwen the handoff harm is large and one carried line of doubt repairs it.
-  - Idea loop 3 chose E3; idea loop 4 chose E4 (scores 6, 5, 5, 6).
-  - E4: the first agent writes its own handoff note under four harness prompts (plain, a placebo instruction, state your confidence, list the evidence without arguing). Each is scored against forwarding the full record.
-  - E4 development: when asked for its confidence, gpt-oss often writes 70–90% against a private belief of about 50%. The note parsers passed a blind check (100%, 97%, 99%).
+  - **E3 done** (pre-registered). Holding the numbers equal, a handoff note's prose makes the next agent more sure of X and less willing to revise. The sentences arguing for X carry it, not the verdicts.
+  - Deleting those sentences restores revision, even next to the complete findings: +15 points in Qwen, +7 in gpt-oss. Forwarding the complete findings next to the note is not enough.
+  - E4 pre-registered and queued before E3 ended, so the GPUs did not sit idle.
+  - Next: idea loop 5 while E4 runs.
 - Needs Zeinab: nothing right now.
 
 ## Main table
