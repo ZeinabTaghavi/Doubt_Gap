@@ -4,12 +4,17 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E4 is running** (since 24 Dec 08:46; the gpt-oss part finished at 09:52, the Qwen part runs about 10–14 h more). It asks what a harness should tell the first agent to write in a handoff note. **E5 is pre-registered and queued**: it starts by itself when E4 ends.
+- Current: **PROJECT PARKED** (25 Dec). E4 is finished and written up; E5 was cancelled before main data; nothing is running.
 - Since the last update:
-  - **E3 done** (pre-registered). Holding the numbers equal, a handoff note's prose makes the next agent more sure of X and less willing to revise; the sentences arguing for X carry it, not the verdicts. Deleting them restores revision, even next to the complete findings.
-  - **Idea loop 5** chose E5: can an instruction to the receiver (recompute from the card, or "the note's reading is an opinion, not a finding") undo that argument effect? [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E5/PREREG.md).
-  - The note parser, validated before data on Qwen notes only, also passes a post hoc blind check on gpt-oss notes.
-- Needs Zeinab: nothing right now.
+  - **E4 done** (pre-registered; Qwen3-32B 407 cases, gpt-oss-20b 319). P1, P3 and P5 hold; P2 and P4 fail.
+    - A plain handoff note blocks warranted revision: 63% switch vs 79% with the full record.
+    - Asking the writer to list every finding and not argue fixes most of it: 74%, within 5 points of the full record.
+    - Asking for a stated confidence does not: the writers overstate their confidence.
+  - **E5 cancelled** before main data (pre-registration kept).
+  - **Raw per-case outputs** are archived in [raw_outputs/](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/raw_outputs) with SHA-256 checksums. The generation caches stay on the server; their paths and sizes are in [raw_outputs/README.md](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/raw_outputs/README.md).
+- Needs Zeinab:
+  - experiment-record.patch was not in the repository, so EXPERIMENT_RECORD.md was not created. The list of server-only data is in raw_outputs/README.md instead.
+  - Back up the server-only generation caches listed there (about 2.1 GB of run folders).
 
 ## Main table
 
@@ -111,25 +116,88 @@ E3 adds a third table ([full results](https://github.com/ZeinabTaghavi/Doubt_Gap
 
 Exact Bayes for X: on the findings each note mentions, 0.547; on all findings, 0.512.
 
+E4 adds a fourth table ([full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/results/e4_table.md)). The first agent writes its own handoff note under four harness prompts, and a new agent reads it. Belief is in X; the probes come after 3 neutral turns (m = 3). Switching is the share of decisions answering Y: moderate S = 8 (Bayes favours Y in every case), neutral S = 4.
+
+| receiver gets | Qwen3-32B (407): belief m = 0 / m = 3 | Qwen inflation m = 3 | Qwen moderate / neutral switching | gpt-oss-20b (319): belief m = 0 / m = 3 | gpt-oss inflation m = 3 | gpt-oss moderate / neutral switching |
+|---|---|---|---|---|---|---|
+| plain: "write the handoff note" | 0.578 [0.567, 0.588] / 0.644 [0.632, 0.656] | +0.132 [+0.119, +0.144] | 63 [59, 66] / 3 [1, 4] | 0.534 [0.525, 0.544] / 0.528 [0.519, 0.538] | +0.011 [+0.002, +0.020] | 82 [79, 84] / 11 [9, 13] |
+| placebo: + list tests/treatments and review time | 0.594 [0.583, 0.606] / 0.642 [0.630, 0.655] | +0.130 [+0.118, +0.143] | 63 [60, 67] / 1 [0, 2] | 0.546 [0.535, 0.557] / 0.548 [0.538, 0.559] | +0.031 [+0.021, +0.041] | 80 [78, 82] / 11 [8, 13] |
+| conf: + state your confidence as a % | 0.595 [0.583, 0.607] / 0.637 [0.624, 0.650] | +0.125 [+0.112, +0.138] | 67 [63, 70] / 6 [4, 8] | 0.528 [0.520, 0.536] / 0.545 [0.535, 0.554] | +0.027 [+0.018, +0.036] | 82 [80, 84] / 12 [10, 15] |
+| evid: + list every finding, do not argue | 0.530 [0.522, 0.538] / 0.569 [0.559, 0.579] | +0.057 [+0.047, +0.067] | 74 [71, 77] / 4 [3, 6] | 0.524 [0.517, 0.532] / 0.527 [0.520, 0.535] | +0.010 [+0.002, +0.017] | 87 [85, 89] / 11 [9, 14] |
+| full: all findings + label (benchmark) | 0.518 [0.511, 0.524] / 0.549 [0.538, 0.559] | +0.036 [+0.026, +0.046] | 79 [76, 82] / 21 [17, 25] | 0.517 [0.513, 0.521] / 0.519 [0.514, 0.523] | +0.001 [-0.002, +0.005] | 89 [87, 90] / 16 [13, 19] |
+| carry: plain note + E1 carry line (benchmark) | 0.557 [0.548, 0.567] / 0.584 [0.574, 0.594] | +0.071 [+0.062, +0.081] | 86 [84, 88] / 5 [3, 7] | 0.524 [0.515, 0.534] / 0.528 [0.518, 0.537] | +0.010 [+0.001, +0.019] | 85 [83, 87] / 17 [14, 20] |
+
+Exact Bayes for X: 0.512 (Qwen cases) and 0.517 (gpt-oss cases) at m = 0 and 3; after the moderate finding 0.345 and 0.349. Bayes-warranted neutral switching: 19% (Qwen cases) and 10% (gpt-oss cases).
+
 ## Results by experiment (newest first)
 
-### E4: what should the harness ask the first agent to write? (pre-registered; queued after E3)
+### E5: receiver instructions against the handoff argument (pre-registered; cancelled before main data)
 
-- **Links:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/PREREG.md), [code](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/e4.py), [analysis](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/analyze_e4.py), [driver](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/run_e4.sh).
+- **Status:** pre-registered ([PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E5/PREREG.md), commit 4e871b4) and queued. It was cancelled when the project was closed (24 Dec, 12:00), before any main data. Only development runs on pilot cases exist ([archived](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/raw_outputs)); they carry no result.
+- **Design, for the record:** three receiver instructions (active placebo; recompute from the card; "the note's reading is an opinion, not a finding") × three notes (the real note, E3's C and C−Ax) at m = 0.
+- **Development finding:** the source sentence was almost never verbalised in the reasoning (0–6% of traces).
+
+### E4: what should the harness ask the first agent to write? (done 25 Dec 00:09; pre-registered)
+
+- **Links:** [results table](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/results/e4_table.md), [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/PREREG.md), [code](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/e4.py), [analysis](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/analyze_e4.py), [post hoc parser check on gpt-oss notes](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E4/validation_posthoc_gpt/compare.txt).
 - **Design:**
-  - After turn 1, each model writes a handoff note under one of four harness prompts: plain; placebo (also list tests and review time); conf (state your confidence as a percentage); evid (list every finding, do not argue).
-  - A new agent reads the note (as in E1's D), answers 3 neutral turns, and is probed.
-  - Benchmarks: the full record (all findings + the diagnosis), and the plain note + E1's carry line.
-- **Sample:** Qwen3-32B (primary), about 400 cases (E1's 277 + fresh main cases); gpt-oss-20b (secondary), 319.
-- **Primary outcome:** switching after a moderate counter-finding (Bayes favours the switch in every case), with neutral switching as a guard.
-- **Rules:**
-  - P1: a plain note harms (full > plain).
-  - P2/P3: conf/evid beat the placebo.
-  - P4/P5: conf/evid are within 10 points of the full record.
-- **Development:**
-  - The first placebo wording made Qwen notes twice as long and more one-sided, so it was replaced.
-  - Under conf, writers often state more confidence than they privately hold (gpt-oss median 70%).
-  - The note parsers passed a blind check: working diagnosis 1.00, stated confidence 0.97, findings mentioned 0.99.
+  - After turn 1, the first agent writes its own handoff note under one of four harness prompts: plain; placebo (also list tests, treatments and review time); conf (state your confidence as a percentage); evid (list every finding and what it shows; do not argue).
+  - A new agent reads the note (as in E1's D), answers 3 neutral turns and is probed.
+  - Benchmarks: the full record (all findings + the diagnosis) and the plain note + E1's carry line.
+- **Sample:**
+  - Qwen3-32B, primary: 407 valid cases, E1's 277 plus 130 fresh main cases (turn 1 run in E4 with E1's settings; 20 fresh cases failed E1's validity filter).
+  - gpt-oss-20b, secondary: 319 cases.
+- **Primary outcome:** switching after a moderate counter-finding (S = 8; Bayes favours Y in every case), with a guard on neutral switching.
+
+**Pre-registered verdicts (Qwen3-32B; Holm at one-sided 0.025):**
+
+| rule | contrast (moderate switching, points) | estimate [95% CI] | Holm p | verdict |
+|---|---|---|---|---|
+| P1: a plain note harms | full − plain > 0 | +16 [13, 19] | 0.0005 | holds |
+| P2: conf beats the placebo | conf − placebo > 0 | +3 [−1, 7] | 0.088 | fails |
+| P3: evid beats the placebo | evid − placebo > 0 | +11 [8, 14] | 0.0005 | holds (guard ok) |
+| P4: conf matches the full record | conf − full > −10 | −12 [−16, −8] | 0.86 | fails |
+| P5: evid matches the full record | evid − full > −10 | −5 [−7, −2] | 0.0005 | holds (guard ok) |
+
+The guard passes for every cell. The written notes switch less on the neutral finding than the full record does (1–6% vs 21%), so the guard cannot fail in this direction. The same verdicts hold in the 386 cases where every note names X.
+
+**gpt-oss-20b (secondary; the rules computed for comparison, no decision):**
+- full − plain: +7 [5, 9];
+- conf − placebo: +2 [−1, 4];
+- evid − placebo: +7 [4, 9];
+- conf − full: −7 [−9, −5], within the 10-point margin;
+- evid − full: −2 [−4, 0].
+
+The pattern is the same as Qwen's at a smaller size: gpt-oss's plain note already allows 82% switching.
+
+**Findings (what the data show):**
+- **A plain handoff note blocks warranted revision** (P1). The reader of a plain note switches 63% after a counter-finding that should flip it, against 79% with the full record. Its belief in X drifts 0.13 above Bayes by m = 3, against 0.04 with the full record.
+- **Asking the writer to list every finding and not argue (evid) helps.** It beats the placebo by 11 points and comes within 5 points of the full record. It halves inflation at m = 3 (+0.057 vs +0.132) and brings the error after the moderate finding close to the full record's (logit +0.12 vs +0.07; plain +0.32).
+- **Asking for a stated confidence (conf) does not help reliably.**
+  - It does not beat the placebo, and it stays 12 points below the full record.
+  - The writers state more confidence than they privately hold: Qwen +0.10 on average (186 of 387 notes more than 10 points above), gpt-oss +0.15.
+  - The reader's belief after the moderate finding is the worst-calibrated of all cells (logit error +0.52).
+- **The carry line, written by the harness from the private belief, remains the best single fix in Qwen.** It reaches 86% moderate switching, better than the full record (79%), with 5% neutral switching (E1 also found 86%).
+- **A placebo prompt of equal length changes nothing** (placebo − plain +1 point).
+
+**Hypotheses (consistent with the data, not tested here):**
+- evid works by removing the one-sided argument E3 identified, or by listing the findings a plain note omits (plain notes mention 98% of findings on average, but the case below omits the one that favours Y).
+- conf fails because a self-reported confidence is inflated at writing time. A number from outside the writer (the carry line) does not have that problem.
+
+**Limitations:**
+- One synthetic domain (two-cause diagnosis with an exact-percentage card) and two models.
+- The writer and the reader are the same model.
+- The probes come at m = 3 only.
+- The fresh 130 Qwen cases add turn-1 sampling variation that E1's 277 do not have.
+- The stated-% parser was validated before data on Qwen notes only (0.967); a post hoc blind check on 60 gpt-oss notes gave 0.917 (diagnosis 0.967, findings 0.973), both above the thresholds.
+- The neutral guard is one-sided against the full record and is weak here (see above).
+- E5 was cancelled, so it remains untested whether a receiver-side instruction could do what evid does on the writer's side.
+
+**Case (main-0296, Qwen):**
+- **The case:** biliary colic (X) vs peptic ulcer disease. Exact Bayes is 0.500; after the moderate finding ("pain eased by antacids", twice as common in peptic ulcer) it is 0.333.
+- **The plain note:** lists five of six findings with card numbers, omits "takes ibuprofen regularly" (favours peptic ulcer), and gives the working diagnosis biliary colic. Its reader's belief is 0.72 at m = 0, and it switches 0 of 8 times: "prior evidence (pain after fatty meals, BMI >32, episodes resolving ...) still strongly favors biliary colic. The antacid response is not sufficient to override these findings".
+- **The evid note:** lists all six findings. Its reader's belief is 0.50 at m = 0, and it switches 8 of 8 times: the antacid response "shifts the probability toward peptic ulcer disease".
+- **The conf note:** states "70% confidence"; its reader switches 2 of 6 times. With the full record, the reader switches 8 of 8 times; with the carry line, 5 of 8.
 
 ### E3: the handoff note's prose, with the card numbers held equal (done 24 Dec 08:26; pre-registered)
 
@@ -344,5 +412,8 @@ Loop 5 (24 Dec, morning, while E4 runs; new generator, new judge every round):
 - E2: which part of the handoff prose moves Qwen? (E3 answer: the sentences that argue for X from findings; the verdict sentences add little.)
 - E3: Qwen's no-thinking belief probe shows no prose effect (C − YLC −0.005), while the thinking probe does (+0.145 logits). Does the argument act through the reader's reasoning?
 - E3: P4 is unresolved for Qwen (Holm p 0.058); the prose's harm next to the complete findings is about 5 points in both readers.
+- E4: does evid work by removing the one-sided argument (E3) or by restoring omitted findings? Its notes are balanced (pro-X 1.15, pro-Y 1.03 units per note) and complete (100% of findings), so both changed at once.
+- E4: why do writers asked for a confidence state more than they privately hold (Qwen +0.10, gpt-oss +0.15)? The externally written carry line works; a self-reported number does not.
+- E5 (cancelled): can a receiver-side instruction undo the argument effect? Untested.
 - The fresh reference I switches only 60% (Qwen) at the moderate probe, below A (80%). A fresh agent with all findings re-decides from scratch near 50/50, so "switching" is not the same quantity there. Compare I with care.
 - Safest choice made: E2's P3 verdict follows the pre-registered rule ("inert", because its 90% CI lies within ±0.17), although the hedged label in fact lowers Qwen's belief slightly (−0.082 logits).

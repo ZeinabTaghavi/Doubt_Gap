@@ -107,9 +107,19 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   with longer horizons (m = 10, 20)?
 - Generality: other model families (none of a third reasoning family is cached; Qwen3-8B, Qwen3-30B-A3B-Instruct,
   Llama-3.1-8B, gemma-2-9b are), other domains than diagnosis, cards without exact percentages.
+- E4 gpt-oss part (secondary writer/reader, 319 cases; DONE): full - plain moderate switching +7 points; evid - placebo
+  +7 (holds); conf - placebo +2 (fails); conf notes state X at private belief +0.15 on average (189/311 more than 10
+  points above); evid within 2 points of the full record; carry +4 vs plain but raises neutral switching (+7).
+  Qwen part (primary) still running.
+- E5 (pre-registered, QUEUED after E4; do not re-propose): receiver-side instructions in the handoff system prompt
+  (active placebo / compute: recompute each condition's probability from the card, finding by finding / source: the
+  note's interpretation is the colleague's opinion, not a finding) x notes O (real E1 note), C, C-Ax (E3's edits), at
+  m = 0, Qwen primary + gpt-oss secondary. Rules: D1/D2 (instruction raises moderate switching on the real note, with
+  a neutral guard), M1/M2 (instruction shrinks the argument effect, logit belief after moderate C - C-Ax). Dev: the
+  source sentence is almost never verbalised (possible weak manipulation).
 - Already settled or running (do not re-propose): the bare label effect (E2), the carry line fix in Qwen (E1),
   commitment vs reasoning shares in plain chat at m = 3 (E1: small, +0.02-0.03), dissecting the handoff prose
-  sentence by sentence and forwarding complete findings beside the note (E3), writer-side harness prompts (E4).
+  sentence by sentence and forwarding complete findings beside the note (E3), writer-side harness prompts (E4), receiver-side instructions against the argument (E5).
 - A good E5 should not depend on E4's outcome (or cover both outcomes). GPUs 4-7 are busy with E4 for ~14 h; E5's
   main run starts after E4; development can share E4's servers lightly.
 - Directions not yet tried: generality (another model family as writer AND reader;

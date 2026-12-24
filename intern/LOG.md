@@ -110,3 +110,10 @@
 2026-12-24 11:52 PROJECT CLOSING (Zeinab's instruction): E5 cancelled before main data — touched jobs/driver_e5.done, stopped job driver_e5; no run_e5.sh/e5.py process left; E5 never started (no intern/E5/runs)
 2026-12-25 00:04 [E4 driver] Qwen E4 run finished: FINISHED {'done': 427}
 2026-12-25 00:09 [E4 driver] E4 analysis written: intern/E4/results/e4_table.md
+2026-12-25 00:09 [E4 driver] pushed E4 results
+2026-12-25 00:09 [E4 driver] stopped server qwen (port 8100)
+2026-12-25 00:09 [E4 driver] stopped server qwen2 (port 8101)
+2026-12-25 00:09 [E4 driver] stopped server gpt6 (port 8200)
+2026-12-25 00:09 [E4 driver] stopped server gpt7 (port 8201)
+2026-12-25 00:09 [E4 driver] E4 driver done; GPUs 4-7 free
+2026-12-25 00:14 E4 finished (Qwen 427 ids, 407 valid; driver pushed 0c36fcc). E4 written up in REPORT (verdicts: P1, P3, P5 hold; P2, P4 fail). E5 recorded as cancelled before main data. experiment-record.patch not found in the repository: EXPERIMENT_RECORD.md not created; server-only data listed in raw_outputs/README.md. Raw per-case outputs archived to raw_outputs/ (8 xz archives, 63 MB, SHA-256, secret scan clean). step3/PREREG.md committed unchanged. PROJECT PARKED.
