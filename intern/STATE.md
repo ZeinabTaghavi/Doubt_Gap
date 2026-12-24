@@ -1,6 +1,6 @@
 # STATE (always current; read this first)
 
-Updated: 2026-12-24 03:15 CET
+Updated: 2026-12-24 05:35 CET
 
 ## Current experiment
 E3 running (pre-registered, commit 6fe6ca0): driver intern/E3/run_e3.sh started 22:53 as job driver_e3.

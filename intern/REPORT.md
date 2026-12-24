@@ -263,6 +263,7 @@ Loop 4 (23 Dec, night, while E3 runs; new generator, new judge every round):
 | 19 Dec 00:15 (Step 3) | agent session ended at hour 2 of 36; pre-registration and main run never started | later stages depended on the session | this run: one detached driver per experiment + watchdog + STATE.md | Step 3 main run (36 h) |
 | 21 Dec ~21:30 – 23 Dec 22:00 | agent session ended; no agent for ~48 h | session limit (outside my control) | the E1 and E2 drivers ran unattended, finished both experiments and pushed; resumed from STATE.md | none; ~29 h of idle GPUs after E2 ended (no E3 had been prepared) |
 | 23 Dec 22:43 | the watchdog restarted the three E3 servers while they were still loading | it checks servers every 15 min and does not know a server is still starting | the watchdog now skips servers started less than 40 min ago; restarted | ~5 min |
+| 24 Dec 03:40 | two watchdog loops were running (an old one from 21 Dec and the new one) | restarting the tmux session had not killed the old nohup loop; it ran the old logic that restarted loading servers | killed the old loop (my own process) | none |
 
 ## Open questions
 

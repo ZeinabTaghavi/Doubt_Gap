@@ -76,3 +76,4 @@
 2026-12-24 00:28 [E4 driver] driver started; waiting for E3 to finish
 2026-12-24 00:28 E4 driver started (job driver_e4); it waits for intern/E3/DONE and free GPUs 4-7
 2026-12-24 01:09 E4 smoke on fresh cases had been killed by my own 1-h timeout (shared servers are slow); restarted without timeout, resumes from cache
+2026-12-24 03:39 found a second, older watchdog process (pid 2152649, from an earlier session, still running the old loop without the 40-min server grace); killed it; the tmux dgi_watchdog one remains
