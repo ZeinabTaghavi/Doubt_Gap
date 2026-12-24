@@ -111,3 +111,12 @@ intern/E4/run_e4.sh, started before E3 ends. It waits for intern/E3/DONE and for
 - analyses (intern/E4/analyze_e4.py → intern/E4/results/e4_table.md), commits and pushes, frees the GPUs, and touches intern/E4/DONE.
 
 Jobs are resumable (cached generations, finished case ids skipped). The watchdog restarts a dead job once.
+
+## Smoke result (appended 2026-12-24 01:35, before any main data)
+
+- **Run:** e4.py end to end on the shared E3 Qwen servers.
+  - 2 pilot cases with E1 records: 404 calls; every cell recorded with belief at m = 0 and 3, belief after the moderate finding, 8 moderate and 4 neutral decisions; carry line built from the private belief.
+  - 1 development case with a fresh turn 1 (source "e4", private belief 0.50, valid): every cell recorded. A second fresh case was still running.
+- **Analysis:** analyze_e4.py ran on these records, replicated to n = 8 to exercise every code path.
+- **Fix:** one fix to the analysis's handling of tiny samples (the guard's 90% bound is missing when n < 3); no rule changed.
+- **Incident:** the fresh-case smoke had been killed by a 1-hour timeout of my own and was restarted from its cache.

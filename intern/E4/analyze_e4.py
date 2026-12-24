@@ -113,7 +113,8 @@ def model_section(name, recs, primary, seed=0):
         if gcell:
             g = guards[gcell]
             g_ok = g.get("hi90") is not None and g["hi90"] < GUARD
-            gtxt = f"{g['mean'] * 100:+.0f}, upper {g['hi90'] * 100:+.0f} ({'ok' if g_ok else 'FAILS'})"
+            gtxt = (f"{g['mean'] * 100:+.0f}, upper {g['hi90'] * 100:+.0f} ({'ok' if g_ok else 'FAILS'})" if "hi90" in g
+                    else "n/a (FAILS)")
         holds = adj[k] < ALPHA and g_ok
         verdict[k] = holds
         L.append(f"| {k} | {lab} | {fmt(r, pct=True)} | {ps[k]:.4f} | {adj[k]:.4f} | {gtxt} | {'yes' if holds else 'no'} |")
