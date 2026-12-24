@@ -76,13 +76,26 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   reported note) + prose +0.016 (unresolved). Exploratory zero-GPU: gpt-oss notes mention 2.9 of 5 findings,
   chosen for X; without turn-1 reasoning gpt-oss recomputes the posterior in 71% of decision samples vs 89% with it.
 
-- E3 (pre-registered, RUNNING now, results in ~12 h; do not re-propose): the handoff note's prose with the card numbers
-  held equal. Qwen's 277 E1 notes, read by Qwen3-32B and gpt-oss-20b. Cells: C (the note with one fixed card statement
-  per finding), YLC (statements only), C minus the X-argument sentences, minus the Y-argument sentences (mirror), minus
-  the committing verdict sentences, minus both; at m = 3 the same notes next to the complete findings
-  (FLC, C+F, YLC+F, C-Ax+F). Tests: does the prose raise belief and block revision beyond its numbers; which sentences
-  carry it; does the note still harm revision beside the complete findings; does deleting the X arguments repair it.
-  Editing is rule-based (validated: 93% agreement with an independent labeller; 2.7% of edited notes broken).
+- E3 (DONE, pre-registered; do not re-propose): the handoff note's prose with the card numbers held equal. Qwen's 277
+  E1 notes read by Qwen3-32B (primary) and gpt-oss-20b. Results (Qwen; gpt-oss in brackets):
+  - prose raises belief beyond its numbers: logit C - YLC +0.145 [+0.141]; and blocks revision: moderate switching
+    YLC - C +7 points [+13];
+  - the X-argument sentences carry it: logit C - (C-Ax) +0.189 [+0.141]; deleting the Y arguments raises belief
+    (+0.279 [+0.160]);
+  - committing verdict sentences add ~nothing (+0.053 unresolved [inert]);
+  - next to the complete findings the prose still harms: (YLC+F) - (C+F) +5 points (unresolved, Holm p 0.058) [+6, harms];
+    complete findings alone vs note + findings: 13 [8] points;
+  - deleting the X arguments repairs revision next to the complete findings: +15 [+7] points;
+  - the note's own number quoting inflates on top (original note vs C: +0.158 [+0.170] logits);
+  - the prose suppresses recomputing the posterior (Qwen: 13 points fewer decisions with a calculation);
+  - Qwen's NO-thinking belief probe shows no prose effect (C - YLC -0.005), its thinking probe does.
+- E4 (pre-registered, RUNNING now, results in ~14 h; do not re-propose): the first agent writes its own handoff note
+  under four harness prompts (plain; placebo = also list tests/treatments and review time; conf = state your
+  confidence as a percentage; evid = list every finding, do not argue). Receivers as in E1's D; benchmarks: the full
+  record (all findings + label) and plain + E1's carry line. Primary: moderate switching (S = 8), neutral guard;
+  Qwen ~400 cases (E1's 277 + fresh main-0327..0476), gpt-oss 319 (secondary). Rules: P1 full > plain; P2/P3 conf/evid
+  beat placebo; P4/P5 conf/evid within 10 points of full. Dev observation: under conf, gpt-oss writers state ~70%
+  (median) while their private belief is ~50%; Qwen states ~55-60% (some 85-99%).
 
 ## Open questions
 - Qwen's handoff inflation lives in the note's prose (its argument for X), not in the label or the listed findings.
@@ -96,12 +109,15 @@ come from: committing to an answer, losing the hidden reasoning, or losing the e
   Llama-3.1-8B, gemma-2-9b are), other domains than diagnosis, cards without exact percentages.
 - Already settled or running (do not re-propose): the bare label effect (E2), the carry line fix in Qwen (E1),
   commitment vs reasoning shares in plain chat at m = 3 (E1: small, +0.02-0.03), dissecting the handoff prose
-  sentence by sentence and forwarding complete findings beside the note (E3).
-- A good E4 should be complementary to E3 and not depend on its outcome, OR be an explicit follow-up whose design
-  covers both possible E3 outcomes. Directions not yet tried: generality (another model family as writer AND reader;
+  sentence by sentence and forwarding complete findings beside the note (E3), writer-side harness prompts (E4).
+- A good E5 should not depend on E4's outcome (or cover both outcomes). GPUs 4-7 are busy with E4 for ~14 h; E5's
+  main run starts after E4; development can share E4's servers lightly.
+- Directions not yet tried: generality (another model family as writer AND reader;
   cached: Qwen3-8B, Qwen3-30B-A3B, Llama-3.1-8B, gemma-2-9b; any open model that fits 4x48 GB can be downloaded),
-  a second domain beyond diagnosis, longer horizons, what the SENDER should write (e.g. harness prompts that ask
-  the first agent to write a calibrated handoff), compaction (G/H) mechanisms, and gpt-oss's decision-vs-belief gap.
+  a second domain beyond diagnosis, longer horizons, compaction (G/H) mechanisms (the same argument effect inside a
+  single agent's compacted summary?), gpt-oss's decision-vs-belief gap, the mechanism of the argument effect (does it
+  act through the reader's reasoning: thinking vs no-thinking readers; reasoning budget), an automatic note sanitiser
+  a harness could deploy (delete/neutralise one-sided arguments) tested on another model's notes.
 
 ## Related work (from the project doc; most read as abstracts only)
 - Kumaran et al. 2025, "How Overconfidence in Initial Choices and Underconfidence Under Criticism Modulate Change of

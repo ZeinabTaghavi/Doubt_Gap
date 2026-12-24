@@ -89,3 +89,12 @@
 2026-12-24 08:46 [E4 driver] started server qwen (port 8100): bash step3/scripts/serve_qwen.sh 4,5 8100
 2026-12-24 08:46 [E4 driver] started server gpt6 (port 8200): bash intern/serve_gptoss.sh 6 8200
 2026-12-24 08:46 [E4 driver] started server gpt7 (port 8201): bash intern/serve_gptoss.sh 7 8201
+2026-12-24 08:47 [E4 driver] started job e4_gpt
+2026-12-24 08:47 [E4 driver] started job e4_qwen
+2026-12-24 08:55 idea loop 5 round 1: reasoning scaffolds for the receiver (compute-first / consider-the-opposite / control) x E3 notes C vs C-Ax (generator); judging
+2026-12-24 08:59 idea loop 5 round 1: judge 5/10
+2026-12-24 09:06 idea loop 5 round 2: judge 6/10
+2026-12-24 09:11 idea loop 5 round 3: judge 6/10
+2026-12-24 09:17 idea loop 5 round 4: judge 5/10. Loop scores 5, 6, 6, 5.
+2026-12-24 09:20 E5 code written (intern/E5/e5.py); dev runs on 10 pilot cases (Qwen, gpt-oss) sharing E4's servers lightly
+2026-12-24 09:27 loop 5 choice: round 3 with judges' changes -> E5 (receiver instructions). E5 PREREG draft + analyze_e5.py written; dev runs on 10 pilot cases going

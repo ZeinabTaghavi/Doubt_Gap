@@ -311,6 +311,23 @@ Loop 4 (23 Dec, night, while E3 runs; new generator, new judge every round):
 | 3 | Writer prompts, tightened: plain, placebo, conf, evid, plainR, plain+carry; warranted Y rate at S = 8; non-inferiority to carry within 10 points; neutral guard; room check | 5/10 | the carry benchmark itself over-switches compared with full-information receivers, so a calibrated evid note fails the margin and guard by construction; gpt-oss has no room |
 | **4 (chosen)** | Writer prompts scored against the full record: plain, conf, evid (+ placebo after the judge); is the receiver as well calibrated as one given all findings? | 6/10 | right direction and feasible; Err underpowered, raw switching flatters full, evid passes by construction under its compliance rule, no placebo |
 
+Loop 5 (24 Dec, morning, while E4 runs; new generator, new judge every round):
+
+| round | the idea in one line | score | the judge's main reason |
+|---|---|---|---|
+| 1 | Reasoning scaffolds for the receiver (compute-first, consider-the-opposite, control prefill) × E3 notes C vs C−Ax: which scaffold cancels the argument effect? | 5/10 | ceiling (C−Ax at 84%) makes the interaction mechanical; displacement already doubtful (C−Ax recomputes less than C); prefill not deployable; cost optimistic |
+| 2 | A receiver-prompt instruction a harness can add ("re-derive from every finding; treat the colleague's reading as a hypothesis") vs placebo vs none, on E3 notes C and C−Ax | 6/10 | deployable and well powered, but the instruction bundles procedure, discount and decision rule; neutral guard miscalibrated (ties); placebo not neutral; P2 at ceiling |
+| 3 | 2×2 receiver instructions (compute from every finding × "the note's reading is opinion, not evidence") on the real E1 notes, with C, carry and C−Ax benchmarks | 6/10 | good deployment test, but the mechanism reading is confounded (compute also fixes the note's misquoted numbers; both hypotheses predict compute helps; C−Ax missing from instruction arms; P3 near-tautological) |
+| 4 | Same 2×2 (procedure × "opinion is not a finding") on C, C−Ax and O; mechanism = shrinking logit Δ(C − C−Ax) after the moderate finding; zero-GPU trace split (override ≤ 1%) | 5/10 | instructions not pure (compute implies only findings count; discount implies recomputing); no active placebo or manipulation check; interaction reading mechanical and unpowered; D bar too weak |
+
+**Chosen: round 3** (6/10, tied with round 2, which it supersedes), with the judges' changes:
+- three arms (an active, length-matched placebo; a calculation procedure; a pure source statement) instead of the 2×2;
+- the real note O for the deployment rules, and C vs C−Ax (numbers held equal) for the mechanism rules, on logit belief after the moderate finding (no ceiling);
+- a guard on unwarranted neutral switching;
+- a benchmark against C−Ax;
+- manipulation checks;
+- an exploratory trace split. See [E5 PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E5/PREREG.md).
+
 ## Incidents
 
 | time | what happened | cause | fix | lost work |
