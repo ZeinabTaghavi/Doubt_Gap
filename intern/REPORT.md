@@ -4,12 +4,11 @@ Code and results: https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern
 
 ## For Zeinab
 
-- Current: **E4 is running** (started 24 Dec 08:46, by itself after E3; about 12–16 h). It asks what a harness should tell the first agent to write in a handoff note.
+- Current: **E4 is running** (since 24 Dec 08:46; the gpt-oss part finished at 09:52, the Qwen part runs about 10–14 h more). It asks what a harness should tell the first agent to write in a handoff note. **E5 is pre-registered and queued**: it starts by itself when E4 ends.
 - Since the last update:
-  - **E3 done** (pre-registered). Holding the numbers equal, a handoff note's prose makes the next agent more sure of X and less willing to revise. The sentences arguing for X carry it, not the verdicts.
-  - Deleting those sentences restores revision, even next to the complete findings: +15 points in Qwen, +7 in gpt-oss. Forwarding the complete findings next to the note is not enough.
-  - E4 pre-registered and queued before E3 ended, so the GPUs did not sit idle.
-  - Next: idea loop 5 while E4 runs.
+  - **E3 done** (pre-registered). Holding the numbers equal, a handoff note's prose makes the next agent more sure of X and less willing to revise; the sentences arguing for X carry it, not the verdicts. Deleting them restores revision, even next to the complete findings.
+  - **Idea loop 5** chose E5: can an instruction to the receiver (recompute from the card, or "the note's reading is an opinion, not a finding") undo that argument effect? [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E5/PREREG.md).
+  - The note parser, validated before data on Qwen notes only, also passes a post hoc blind check on gpt-oss notes.
 - Needs Zeinab: nothing right now.
 
 ## Main table

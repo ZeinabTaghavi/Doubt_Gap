@@ -106,3 +106,4 @@
 2026-12-24 09:54 [E4 driver] e4_qwen restarted on two Qwen servers (8100, 8101); it resumes from its cache
 2026-12-24 09:55 E4 gpt-oss run finished (319 cases). POST HOC check of the note parsers on gpt-oss main notes (not validated before data): 60 notes from 30 random cases (seed 24) sent to a blind sub-agent labeller; same thresholds as the dev validation (dx 0.95, stated % 0.90, findings 0.90). E5 analysis smoke on gpt-oss dev data passed (zero-bound display bug fixed).
 2026-12-24 09:56 E4 POST HOC parser check on gpt-oss main notes (60 notes, blind labeller): dx 0.967, stated % 0.917, findings 0.973 — all pass the dev thresholds (labeller judgment calls: g035 'equally likely' read as 0.5; g034 FINAL 'gout or pseudogout')
+2026-12-24 09:57 [E5 driver] driver started; waiting for E4 to finish
