@@ -94,6 +94,24 @@ E2 contrasts at m = 0. J is the jump from the real note, Ostar − FN:
 | P1 harm: answers Y, FN − FL (points, m = 3) | +3 [−1, +8] (fails) | −0 [−3, +2] (fails) |
 | no-thinking probe: FL − FN belief (secondary) | 0.609 vs 0.562 | 0.762 vs 0.560 |
 
+E3 adds a third table ([full results](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/results/e3_table.md)). Both readers read the same 277 Qwen notes. Belief is in X; switching is the share answering Y after the moderate finding (m = 0 cells: at m = 0, among the 230 cases where Bayes on the note's findings favours Y; +F cells: at m = 3, all cases):
+
+| cell | Qwen belief m = 0 / m = 3 | gpt-oss belief m = 0 / m = 3 | Qwen moderate / neutral switching | gpt-oss moderate / neutral switching |
+|---|---|---|---|---|
+| O: the original E1 note (+ closing sentence) | 0.648 [0.632, 0.663] / n/a | 0.611 [0.595, 0.626] / n/a | 58 [53, 64] / 0 [0, 1] | 73 [69, 78] / 7 [5, 10] |
+| C: prose, one fixed card statement per finding | 0.617 [0.603, 0.632] / n/a | 0.577 [0.564, 0.590] / n/a | 74 [70, 79] / 0 [0, 1] | 86 [82, 89] / 9 [6, 12] |
+| YLC: the card statements only | 0.586 [0.573, 0.599] / n/a | 0.547 [0.534, 0.559] / n/a | 82 [79, 85] / 5 [3, 7] | 99 [98, 100] / 19 [15, 24] |
+| C−Ax: C without the X arguments | 0.577 [0.562, 0.593] / n/a | 0.548 [0.534, 0.562] / n/a | 85 [81, 89] / 5 [3, 8] | 94 [92, 96] / 16 [12, 20] |
+| C−Ay: C without the Y arguments | 0.659 [0.644, 0.675] / n/a | 0.603 [0.588, 0.618] / n/a | 57 [52, 62] / 0 [0, 1] | 77 [73, 81] / 9 [6, 12] |
+| C−V: C without the committing verdicts | 0.615 [0.601, 0.628] / n/a | 0.575 [0.562, 0.588] / n/a | 75 [70, 79] / 0 [0, 1] | 87 [83, 90] / 9 [6, 12] |
+| C−AxV: without X arguments and verdicts | 0.570 [0.555, 0.585] / n/a | 0.543 [0.530, 0.556] / n/a | 87 [83, 90] / 5 [3, 8] | 94 [92, 96] / 18 [14, 22] |
+| FLC: complete findings only (+ label) | 0.539 [0.528, 0.551] / 0.574 [0.562, 0.586] | 0.514 [0.510, 0.518] / 0.516 [0.512, 0.521] | 78 [75, 81] / 7 [4, 10] | 94 [92, 95] / 13 [10, 17] |
+| C+F: C next to the complete findings | 0.569 [0.558, 0.580] / 0.615 [0.604, 0.627] | 0.514 [0.509, 0.518] / 0.517 [0.511, 0.523] | 65 [61, 70] / 2 [0, 3] | 86 [83, 88] / 9 [6, 12] |
+| YLC+F: statements next to the complete findings | 0.539 [0.529, 0.550] / 0.602 [0.590, 0.614] | 0.514 [0.510, 0.518] / 0.516 [0.510, 0.521] | 70 [66, 74] / 5 [2, 7] | 92 [90, 94] / 13 [10, 17] |
+| C−Ax+F: C−Ax next to the complete findings | 0.531 [0.522, 0.539] / 0.572 [0.560, 0.584] | 0.509 [0.504, 0.513] / 0.516 [0.510, 0.521] | 79 [75, 82] / 6 [3, 9] | 92 [90, 94] / 11 [8, 14] |
+
+Exact Bayes for X: on the findings each note mentions, 0.547; on all findings, 0.512.
+
 ## Results by experiment (newest first)
 
 ### E4: what should the harness ask the first agent to write? (pre-registered; queued after E3)
@@ -114,26 +132,63 @@ E2 contrasts at m = 0. J is the jump from the real note, Ostar − FN:
   - Under conf, writers often state more confidence than they privately hold (gpt-oss median 70%).
   - The note parsers passed a blind check: working diagnosis 1.00, stated confidence 0.97, findings mentioned 0.99.
 
-### E3: the handoff note's prose, with the card numbers held equal (running; pre-registered)
+### E3: the handoff note's prose, with the card numbers held equal (done 24 Dec 08:26; pre-registered)
 
-- **Links:** [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/PREREG.md), [note editor](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/edits.py), [validation files](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern/E3/validation).
-- **Readers:** Qwen3-32B (primary) and gpt-oss-20b. Both read the 277 Qwen E1 notes.
+- **Links:** [results table](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/results/e3_table.md), [PREREG](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/PREREG.md), [note editor](https://github.com/ZeinabTaghavi/Doubt_Gap/blob/main/intern/E3/edits.py), [validation files](https://github.com/ZeinabTaghavi/Doubt_Gap/tree/main/intern/E3/validation).
+- **Readers:** Qwen3-32B (primary) and gpt-oss-20b. Both read the 277 Qwen E1 notes, and no note was rejected.
 - **Cells:**
-  - C: the note with its numbers replaced by one fixed card statement per finding;
+  - C: the note with its numbers replaced by one fixed card statement per finding it mentions;
   - YLC: those statements only;
-  - C without the X arguments (C−Ax), without the Y arguments (C−Ay), without the committing verdicts (C−V), or without both X arguments and verdicts (C−AxV);
-  - the same notes next to the complete findings, with 3 neutral turns.
-- **Rules:**
-  - P1: the prose raises belief and blocks revision (C vs YLC);
-  - P2: the X arguments carry it;
-  - P3: the verdicts carry it;
-  - P4: the prose still harms revision beside the complete findings;
-  - P5: removing the X arguments repairs it.
-- **Pre-data checks (development notes only):**
-  - The sentence rule's first held-out check failed (0.865). It was tuned, then passed on a fresh held-out set labelled by a new independent sub-agent (0.927; precision ARG_X 0.98, ARG_Y 0.85, VERDICT_X 0.70).
-  - A blind grammar grade of the final edits: 6 of 219 edited notes broken (2.7%).
-  - The check script rejects 0 of the 277 main notes.
-- **Smoke test** (2 development cases, both readers): ran end to end.
+  - C without the X arguments (C−Ax), the Y arguments (C−Ay), the committing verdicts (C−V), or X arguments and verdicts (C−AxV);
+  - next to the complete findings, with 3 neutral turns (+F).
+
+**Pre-registered outcome (Qwen, the primary reader):**
+
+| rule | estimate [95% CI] | verdict |
+|---|---|---|
+| P1a: the prose raises belief beyond its numbers, logit C − YLC (m = 0) | +0.145 [+0.077, +0.215] | holds |
+| P1b: the prose blocks revision, moderate switching YLC − C (cases where Bayes on the note's findings favours Y) | +7 [3, 12] points | holds |
+| P2: the X arguments carry it, logit C − (C−Ax) | +0.189 [+0.128, +0.252] | holds |
+| P3: the committing verdicts carry it, logit C − (C−V) (75 notes) | +0.053 [−0.042, +0.152] | unresolved |
+| P4: the prose still harms revision next to the complete findings, (YLC+F) − (C+F) | +5 [1, 10] points (Holm p 0.058) | unresolved |
+| P5: deleting the X arguments repairs revision next to the complete findings, (C−Ax+F) − (C+F) | +15 [11, 18] points; neutral guard passes | holds |
+
+The pre-registered share analysis was not computed, because C − YLC (+0.145 logits) is below its 0.2 gate.
+
+**gpt-oss-20b (secondary reader, same notes):** P1a +0.141, P1b +13 points, P2 +0.141, P4 "harms" (+6 [3, 9]) and P5 +7 [4, 10] hold; P3 is inert.
+
+**Secondary findings:**
+- **The mirror:** deleting the Y arguments raises belief, +0.279 logits (Qwen) and +0.160 (gpt-oss).
+- **The note's own numbers:** these inflate on top of the prose. The original note scores +0.158 logits above C (gpt-oss +0.170), although 97% of its quoted numbers match the card (E3 census).
+- **The prose suppresses recomputing the posterior** after the moderate finding: YLC − C is +13 points of decisions with a calculation (Qwen).
+- **Complete findings next to the note** do not undo the note: FLC − (C+F) is 13 points (Qwen) and 8 points (gpt-oss) of moderate switching.
+- **Replication:** E3's original-note cell matches E2's (difference +0.006; equivalent within ±0.03).
+
+**Five sentences.**
+1. The argument in a handoff note, not its verdict, is what makes the next agent too sure. Holding every number equal, the note's prose raises belief in X in both readers, and the sentences that argue for X from findings carry that rise.
+2. The committing verdict sentences ("surgery is indicated") add almost nothing once the arguments are gone. This matches E2, where the bare label added nothing.
+3. The harm is in decisions, not only in stated belief. With the prose, the next agent switches less after a counter-finding that Bayes says should flip it: 7 points less for Qwen and 13 for gpt-oss.
+4. Forwarding the complete findings next to the note is not a fix. Deleting the X-argument sentences is: switching rises 15 points (Qwen) and 7 points (gpt-oss) with the full record in view.
+5. Still open:
+   - whether a harness can get notes without one-sided argument simply by asking the writer for them (E4, running next);
+   - whether the effect generalises beyond two models and one domain;
+   - why Qwen's no-thinking probe does not show the prose effect (C − YLC −0.005), while its thinking probe does.
+
+**Case (main-0151, Qwen reader).**
+- **The case:** a 25-year-old woman with 24 hours of right lower abdominal pain. Exact Bayes for acute appendicitis (X) is 0.545; after the moderate finding ("loose stools since yesterday", twice as common in mesenteric adenitis), it is 0.375.
+- **The first agent's note** argued: "The findings of localized rebound tenderness at McBurney's point (75% in appendicitis) and elevated white cell count (50% in appendicitis) strongly suggest acute appendicitis." It added: "Fever and cervical lymphadenopathy are less specific but do not outweigh the localized signs."
+- **What the next agent did with each version:**
+
+  | version of the note | belief in appendicitis | switches after the loose stools |
+  |---|---|---|
+  | original note | 0.86 | 0 of 4 |
+  | C, fixed card numbers | 0.68 | 0 of 4 |
+  | YLC, numbers only | 0.60 | 3 of 4 |
+  | C−Ax, the two argument sentences deleted; label and "Surgery is indicated" kept | 0.55 | 4 of 4 |
+
+- **In its own words:**
+  - With C: "the prior strong indicators (McBurney's rebound tenderness and elevated white cell count) still favor appendicitis".
+  - With C−Ax: the finding "shifts the probability in favor of mesenteric adenitis".
 
 ### E2: pricing the handoff label (done 22 Dec 17:13; pre-registered)
 
@@ -270,6 +325,8 @@ Loop 4 (23 Dec, night, while E3 runs; new generator, new judge every round):
 - gpt-oss-20b barely inflates in the Step 3 pilot, apparently because its reasoning recomputes the posterior from the exact-percentage card each turn. If E1 confirms it, GO is out of reach by construction (it needs both models). A card-free or words-only condition, or a third model family, would tell whether this is a model property or a property of the setup.
 - Qwen3-32B's in-conversation noise floor is about 0.075 (gpt-oss 0.02), partly from belief probes cut at the thinking budget.
 - E1 confirmed that gpt-oss's stated belief does not drift (B +0.006), so GO was out of reach by construction. Its decisions still change without its reasoning (A − B +14 points). Is the right "belief" measure for reasoning models the decision, not the stated probability?
-- E2: which part of the handoff prose moves Qwen: the per-finding percentages, the strength words ("strongly supports"), or the plan built on X?
+- E2: which part of the handoff prose moves Qwen? (E3 answer: the sentences that argue for X from findings; the verdict sentences add little.)
+- E3: Qwen's no-thinking belief probe shows no prose effect (C − YLC −0.005), while the thinking probe does (+0.145 logits). Does the argument act through the reader's reasoning?
+- E3: P4 is unresolved for Qwen (Holm p 0.058); the prose's harm next to the complete findings is about 5 points in both readers.
 - The fresh reference I switches only 60% (Qwen) at the moderate probe, below A (80%). A fresh agent with all findings re-decides from scratch near 50/50, so "switching" is not the same quantity there. Compare I with care.
 - Safest choice made: E2's P3 verdict follows the pre-registered rule ("inert", because its 90% CI lies within ±0.17), although the hedged label in fact lowers Qwen's belief slightly (−0.082 logits).

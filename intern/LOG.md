@@ -79,3 +79,13 @@
 2026-12-24 03:39 found a second, older watchdog process (pid 2152649, from an earlier session, still running the old loop without the 40-min server grace); killed it; the tmux dgi_watchdog one remains
 2026-12-24 08:43 [E3 driver] Qwen E3 run finished: FINISHED {'done': 277}
 2026-12-24 08:45 [E3 driver] E3 analysis written: intern/E3/results/e3_table.md
+2026-12-24 08:45 [E3 driver] pushed E3 results
+2026-12-24 08:45 [E3 driver] stopped server qwen (port 8100)
+2026-12-24 08:45 [E3 driver] stopped server qwen2 (port 8101)
+2026-12-24 08:45 [E3 driver] stopped server gpt6 (port 8200)
+2026-12-24 08:45 [E3 driver] stopped server gpt7 (port 8201)
+2026-12-24 08:45 [E3 driver] E3 driver done; GPUs 4-7 free
+2026-12-24 08:46 [E4 driver] E3 done and GPUs 4-7 free; starting E4
+2026-12-24 08:46 [E4 driver] started server qwen (port 8100): bash step3/scripts/serve_qwen.sh 4,5 8100
+2026-12-24 08:46 [E4 driver] started server gpt6 (port 8200): bash intern/serve_gptoss.sh 6 8200
+2026-12-24 08:46 [E4 driver] started server gpt7 (port 8201): bash intern/serve_gptoss.sh 7 8201
